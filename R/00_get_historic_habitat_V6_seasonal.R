@@ -1,7 +1,6 @@
-# R/00_get_historic_habitat_V6_seasonal.R
+# get_historic_habitat_V6_seasonal.R
 #
-# Purpose: Define and visualize seasonal historic habitat for managed species
-#          (NEFMC, MAFMC, JOINT, and ASMFC).
+# Purpose: Define and visualize seasonal historic habitat for NEFMC-managed species.
 #          Habitat is defined as the dissolved union of all NEFSC bottom trawl 
 #          survey strata in which the species has been observed 3 or more times 
 #          IN A SINGLE YEAR, processed separately for SPRING and FALL.
@@ -40,10 +39,10 @@ if (!dir.exists(dir_images)) dir.create(dir_images, recursive = TRUE)
 # 2. Load survey data
 # -------------------------------------------------------------------
 
-survdat <- readRDS("~/EDAB_Datasets/Workflows/delete_brandon/surveyNoLengthsData.rds")
+survdat <- readRDS("~/EDAB_Datasets/Workflows/surveyNoLengthsData.rds")
 survdat <- survdat$survdat
 
-inshore <- readRDS("~/EDAB_Datasets/Workflows/delete_brandon/massInshoreData.rds")
+inshore <- readRDS("~/EDAB_Datasets/Workflows/massInshoreData.rds")
 inshore <- inshore$survdat
 
 survdat <- dplyr::full_join(survdat, inshore, by = join_by(
@@ -57,26 +56,13 @@ species <- readRDS("~/EDAB_Datasets/Workflows/SOE_species_list_24.rds")
 species <- species |>
   dplyr::mutate(Fed.Managed = ifelse(COMNAME == "WINDOWPANE", "NEFMC", Fed.Managed))
 
-# Define ASMFC managed species likely found in the survey
-asmfc_species <- c(
-  "STRIPED BASS", "ATLANTIC MENHADEN", "TAUTOG", "WEAKFISH",
-  "ATLANTIC CROAKER", "SPOT", "AMERICAN EEL", "ATLANTIC STURGEON",
-  "HORSESHOE CRAB", "AMERICAN SHAD", "ALEWIFE", "BLUEBACK HERRING"
-)
-
-# Add State.Managed column and identify managed species
-managed_species <- species |>
-  dplyr::mutate(
-    State.Managed = ifelse(COMNAME %in% asmfc_species, "ASMFC", NA_character_)
-  ) |>
-  filter(
-    Fed.Managed %in% c("NEFMC", "MAFMC", "JOINT") | State.Managed == "ASMFC"
-  ) |>
+ne_species <- species |>
+  filter(!is.na(Fed.Managed), Fed.Managed == "NEFMC") |>
   distinct(SVSPP, .keep_all = TRUE) |>
-  select(SVSPP, COMNAME, SCINAME, Fed.Managed, State.Managed)
+  select(SVSPP, COMNAME, SCINAME, Fed.Managed)
 
 survdat_mgmt <- survdat |>
-  inner_join(managed_species, by = "SVSPP") |>
+  inner_join(ne_species, by = "SVSPP") |>
   # Standardize season names just in case
   mutate(SEASON = toupper(SEASON)) |>
   filter(SEASON %in% c("SPRING", "FALL"))
@@ -99,21 +85,19 @@ habitat_params <- list(
 
 
 # -------------------------------------------------------------------
-# 4. Survey strata
+# 4. Survey strata (Reproducible NOAA ArcGIS Hub Source)
 # -------------------------------------------------------------------
 
-strata_path <- "~/Maxwell.Grezlik/Rprojects/READ-PDB-StockEff/gis_files/survey_strata.shp"
+message("Downloading NEFSC survey strata from NOAA ArcGIS Hub...")
 
-Sys.setenv(SHAPE_RESTORE_SHX = "YES")
+# NOAA Bottom Trawl Survey Strata GeoJSON API Endpoint
+arcgis_url <- "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Bottom_Trawl_Survey/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson"
 
-strata <- sf::st_read(strata_path, quiet = TRUE) |>
-  sf::st_set_crs(4269) |>        
+strata <- sf::st_read(arcgis_url, quiet = TRUE) |>
   sf::st_transform(4326) |>
   sf::st_make_valid() |>
   # Add a unique ID for grouping during spatial joins
   mutate(strata_uid = row_number())
-
-Sys.unsetenv("SHAPE_RESTORE_SHX")
 
 
 # -------------------------------------------------------------------
@@ -231,12 +215,12 @@ get_seasonal_habitat <- function(species_name,
 
 
 # -------------------------------------------------------------------
-# 7. Build habitat polygons for all managed species (Seasonal)
+# 7. Build habitat polygons for all NEFMC species (Seasonal)
 # -------------------------------------------------------------------
 
-# Create a grid of every managed species and both seasons
+# Create a grid of every species and both seasons
 run_grid <- expand_grid(
-  species = unique(managed_species$COMNAME),
+  species = unique(ne_species$COMNAME),
   season  = c("SPRING", "FALL")
 )
 
