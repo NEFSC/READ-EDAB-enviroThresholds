@@ -60,10 +60,8 @@ params <- list(
   low_sd_flag     = 3,           # flag species whose baseline SD is below this
   
   # --- SOE export (issue #25) -----------------------------------------
-  # Report assignment by manager (whole-footprint S; JOINT in both reports)
-  soe_reports    = list(NE = c("NEFMC", "JOINT"), MA = c("MAFMC", "JOINT")),
-  soe_mean_label = "Managed species mean",
-  soe_var_sep    = " - ",
+  # Report assignment by manager (whole-footprint S). JOINT and ASMFC species
+  # appear in both reports; ASMFC species can be included or excluded in plots.
   soe_reports    = list(NE = c("NEFMC", "JOINT", "ASMFC"),
                         MA = c("MAFMC", "JOINT", "ASMFC")),
   soe_optional_managers = "ASMFC",   # exported, but plots can include or exclude

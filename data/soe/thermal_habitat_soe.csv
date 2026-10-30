@@ -1,71 +1,875 @@
 Time,Var,Value,EPU,Units,Manager
-1959,Managed species mean (incl. ASMFC) - Anomaly,-3.1837248840637544,MA,percentage points,All
-1960,Managed species mean (incl. ASMFC) - Anomaly,-6.7136691179323424,MA,percentage points,All
-1961,Managed species mean (incl. ASMFC) - Anomaly,-6.476164327251022,MA,percentage points,All
-1962,Managed species mean (incl. ASMFC) - Anomaly,-5.933725738551148,MA,percentage points,All
-1963,Managed species mean (incl. ASMFC) - Anomaly,-3.3148341893104116,MA,percentage points,All
-1964,Managed species mean (incl. ASMFC) - Anomaly,-2.6921905320963178,MA,percentage points,All
-1965,Managed species mean (incl. ASMFC) - Anomaly,-7.584759911666604,MA,percentage points,All
-1966,Managed species mean (incl. ASMFC) - Anomaly,-5.074939931795819,MA,percentage points,All
-1967,Managed species mean (incl. ASMFC) - Anomaly,-3.7287643587815946,MA,percentage points,All
-1968,Managed species mean (incl. ASMFC) - Anomaly,-5.660085377924751,MA,percentage points,All
-1969,Managed species mean (incl. ASMFC) - Anomaly,-4.885119795706985,MA,percentage points,All
-1970,Managed species mean (incl. ASMFC) - Anomaly,-2.1313386132723204,MA,percentage points,All
-1971,Managed species mean (incl. ASMFC) - Anomaly,-3.4778168745114106,MA,percentage points,All
-1972,Managed species mean (incl. ASMFC) - Anomaly,-0.9663780825793069,MA,percentage points,All
-1973,Managed species mean (incl. ASMFC) - Anomaly,-3.2485936934067774,MA,percentage points,All
-1974,Managed species mean (incl. ASMFC) - Anomaly,2.524280232320779,MA,percentage points,All
-1975,Managed species mean (incl. ASMFC) - Anomaly,1.714860056596526,MA,percentage points,All
-1976,Managed species mean (incl. ASMFC) - Anomaly,7.37573452077189,MA,percentage points,All
-1977,Managed species mean (incl. ASMFC) - Anomaly,-0.4043938173514491,MA,percentage points,All
-1978,Managed species mean (incl. ASMFC) - Anomaly,-2.104809176956958,MA,percentage points,All
-1979,Managed species mean (incl. ASMFC) - Anomaly,-2.230605881939032,MA,percentage points,All
-1980,Managed species mean (incl. ASMFC) - Anomaly,-0.34709037255876574,MA,percentage points,All
-1981,Managed species mean (incl. ASMFC) - Anomaly,-0.012576768534522387,MA,percentage points,All
-1982,Managed species mean (incl. ASMFC) - Anomaly,-3.7319399235190422,MA,percentage points,All
-1983,Managed species mean (incl. ASMFC) - Anomaly,-0.8221607989553611,MA,percentage points,All
-1984,Managed species mean (incl. ASMFC) - Anomaly,1.1449108125529377,MA,percentage points,All
-1985,Managed species mean (incl. ASMFC) - Anomaly,0.47965715685583915,MA,percentage points,All
-1986,Managed species mean (incl. ASMFC) - Anomaly,0.7703480278094268,MA,percentage points,All
-1987,Managed species mean (incl. ASMFC) - Anomaly,-1.0372944333653784,MA,percentage points,All
-1988,Managed species mean (incl. ASMFC) - Anomaly,1.749149342642785,MA,percentage points,All
-1989,Managed species mean (incl. ASMFC) - Anomaly,-0.23864419729768044,MA,percentage points,All
-1990,Managed species mean (incl. ASMFC) - Anomaly,2.097512181743608,MA,percentage points,All
-1991,Managed species mean (incl. ASMFC) - Anomaly,1.393214859862701,MA,percentage points,All
-1992,Managed species mean (incl. ASMFC) - Anomaly,-2.332363825341079,MA,percentage points,All
-1993,Managed species mean (incl. ASMFC) - Anomaly,1.8761851960748266,MA,percentage points,All
-1994,Managed species mean (incl. ASMFC) - Anomaly,3.958918429072895,MA,percentage points,All
-1995,Managed species mean (incl. ASMFC) - Anomaly,0.3961388508356258,MA,percentage points,All
-1996,Managed species mean (incl. ASMFC) - Anomaly,-0.34670876237505865,MA,percentage points,All
-1997,Managed species mean (incl. ASMFC) - Anomaly,2.1215251940875737,MA,percentage points,All
-1998,Managed species mean (incl. ASMFC) - Anomaly,-3.7917846564644138,MA,percentage points,All
-1999,Managed species mean (incl. ASMFC) - Anomaly,-1.3185222711964926,MA,percentage points,All
-2000,Managed species mean (incl. ASMFC) - Anomaly,4.21828044666233,MA,percentage points,All
-2001,Managed species mean (incl. ASMFC) - Anomaly,-0.5049829888983126,MA,percentage points,All
-2002,Managed species mean (incl. ASMFC) - Anomaly,1.0197721909183393,MA,percentage points,All
-2003,Managed species mean (incl. ASMFC) - Anomaly,1.3507131991283372,MA,percentage points,All
-2004,Managed species mean (incl. ASMFC) - Anomaly,-6.817316263408839,MA,percentage points,All
-2005,Managed species mean (incl. ASMFC) - Anomaly,0.762381315420172,MA,percentage points,All
-2006,Managed species mean (incl. ASMFC) - Anomaly,3.493887752137529,MA,percentage points,All
-2007,Managed species mean (incl. ASMFC) - Anomaly,-5.4262272877604545,MA,percentage points,All
-2008,Managed species mean (incl. ASMFC) - Anomaly,-2.5278789807396507,MA,percentage points,All
-2009,Managed species mean (incl. ASMFC) - Anomaly,-4.319243337190704,MA,percentage points,All
-2010,Managed species mean (incl. ASMFC) - Anomaly,2.921739945738275,MA,percentage points,All
-2011,Managed species mean (incl. ASMFC) - Anomaly,3.460732824969303,MA,percentage points,All
-2012,Managed species mean (incl. ASMFC) - Anomaly,3.764010246221744,MA,percentage points,All
-2013,Managed species mean (incl. ASMFC) - Anomaly,3.96191867075051,MA,percentage points,All
-2014,Managed species mean (incl. ASMFC) - Anomaly,-2.2784637582086846,MA,percentage points,All
-2015,Managed species mean (incl. ASMFC) - Anomaly,-1.9315017109636288,MA,percentage points,All
-2016,Managed species mean (incl. ASMFC) - Anomaly,1.4960742323494927,MA,percentage points,All
-2017,Managed species mean (incl. ASMFC) - Anomaly,1.112922524118229,MA,percentage points,All
-2018,Managed species mean (incl. ASMFC) - Anomaly,3.69062309280062,MA,percentage points,All
-2019,Managed species mean (incl. ASMFC) - Anomaly,-0.22154932641760539,MA,percentage points,All
-2020,Managed species mean (incl. ASMFC) - Anomaly,5.814395597778761,MA,percentage points,All
-2021,Managed species mean (incl. ASMFC) - Anomaly,1.6707737450328977,MA,percentage points,All
-2022,Managed species mean (incl. ASMFC) - Anomaly,4.285070884473933,MA,percentage points,All
-2023,Managed species mean (incl. ASMFC) - Anomaly,5.065203982386547,MA,percentage points,All
-2024,Managed species mean (incl. ASMFC) - Anomaly,0.22929945762917825,MA,percentage points,All
-2025,Managed species mean (incl. ASMFC) - Anomaly,-1.2733326126947062,MA,percentage points,All
+1959,Alewife - Anomaly,7.259902770913072,MA,percentage points,ASMFC
+1960,Alewife - Anomaly,3.536719468869933,MA,percentage points,ASMFC
+1961,Alewife - Anomaly,10.257377314084934,MA,percentage points,ASMFC
+1962,Alewife - Anomaly,4.0410737496259515,MA,percentage points,ASMFC
+1963,Alewife - Anomaly,3.2535769263230634,MA,percentage points,ASMFC
+1964,Alewife - Anomaly,9.368665852856125,MA,percentage points,ASMFC
+1965,Alewife - Anomaly,15.287538054923871,MA,percentage points,ASMFC
+1966,Alewife - Anomaly,14.775426037193455,MA,percentage points,ASMFC
+1967,Alewife - Anomaly,11.109102302999787,MA,percentage points,ASMFC
+1968,Alewife - Anomaly,13.34102781058074,MA,percentage points,ASMFC
+1969,Alewife - Anomaly,-4.274147275999006,MA,percentage points,ASMFC
+1970,Alewife - Anomaly,6.680052411624786,MA,percentage points,ASMFC
+1971,Alewife - Anomaly,-0.6854822613873921,MA,percentage points,ASMFC
+1972,Alewife - Anomaly,-0.7244679526914695,MA,percentage points,ASMFC
+1973,Alewife - Anomaly,-2.583158308431095,MA,percentage points,ASMFC
+1974,Alewife - Anomaly,-10.084136875658515,MA,percentage points,ASMFC
+1975,Alewife - Anomaly,-8.05698905986685,MA,percentage points,ASMFC
+1976,Alewife - Anomaly,0.1574653695503514,MA,percentage points,ASMFC
+1977,Alewife - Anomaly,-5.532765763509197,MA,percentage points,ASMFC
+1978,Alewife - Anomaly,-2.513686213286718,MA,percentage points,ASMFC
+1979,Alewife - Anomaly,5.391135492039666,MA,percentage points,ASMFC
+1980,Alewife - Anomaly,3.928737567697979,MA,percentage points,ASMFC
+1981,Alewife - Anomaly,3.566417535723147,MA,percentage points,ASMFC
+1982,Alewife - Anomaly,-0.8191564689774111,MA,percentage points,ASMFC
+1983,Alewife - Anomaly,0.23753204024741592,MA,percentage points,ASMFC
+1984,Alewife - Anomaly,4.391284706295295,MA,percentage points,ASMFC
+1985,Alewife - Anomaly,-8.94101459026389,MA,percentage points,ASMFC
+1986,Alewife - Anomaly,-7.690889037913635,MA,percentage points,ASMFC
+1987,Alewife - Anomaly,3.784194133995939,MA,percentage points,ASMFC
+1988,Alewife - Anomaly,4.598896850373052,MA,percentage points,ASMFC
+1989,Alewife - Anomaly,-1.3685154221166158,MA,percentage points,ASMFC
+1990,Alewife - Anomaly,5.4355986128377225,MA,percentage points,ASMFC
+1991,Alewife - Anomaly,-8.250519985185932,MA,percentage points,ASMFC
+1992,Alewife - Anomaly,3.507290039197386,MA,percentage points,ASMFC
+1993,Alewife - Anomaly,-1.936009628989268,MA,percentage points,ASMFC
+1994,Alewife - Anomaly,-9.308342889912325,MA,percentage points,ASMFC
+1995,Alewife - Anomaly,-7.397335861120659,MA,percentage points,ASMFC
+1996,Alewife - Anomaly,20.265092987227717,MA,percentage points,ASMFC
+1997,Alewife - Anomaly,-2.5190517855268837,MA,percentage points,ASMFC
+1998,Alewife - Anomaly,16.080959377020662,MA,percentage points,ASMFC
+1999,Alewife - Anomaly,-12.389611609368295,MA,percentage points,ASMFC
+2000,Alewife - Anomaly,-0.01981523305130395,MA,percentage points,ASMFC
+2001,Alewife - Anomaly,-7.4864097845151605,MA,percentage points,ASMFC
+2002,Alewife - Anomaly,-7.3024667728539185,MA,percentage points,ASMFC
+2003,Alewife - Anomaly,-1.7667442261021904,MA,percentage points,ASMFC
+2004,Alewife - Anomaly,12.599106114909304,MA,percentage points,ASMFC
+2005,Alewife - Anomaly,3.81970703931421,MA,percentage points,ASMFC
+2006,Alewife - Anomaly,-4.6275622104683976,MA,percentage points,ASMFC
+2007,Alewife - Anomaly,17.840393111212194,MA,percentage points,ASMFC
+2008,Alewife - Anomaly,4.348668553094669,MA,percentage points,ASMFC
+2009,Alewife - Anomaly,-8.589355870003523,MA,percentage points,ASMFC
+2010,Alewife - Anomaly,-6.668143075566789,MA,percentage points,ASMFC
+2011,Alewife - Anomaly,0.17222088621045373,MA,percentage points,ASMFC
+2012,Alewife - Anomaly,-10.056812039800207,MA,percentage points,ASMFC
+2013,Alewife - Anomaly,-12.760242455255977,MA,percentage points,ASMFC
+2014,Alewife - Anomaly,-11.914746890664517,MA,percentage points,ASMFC
+2015,Alewife - Anomaly,-11.503823922395526,MA,percentage points,ASMFC
+2016,Alewife - Anomaly,-13.386299178788867,MA,percentage points,ASMFC
+2017,Alewife - Anomaly,-10.245301305868956,MA,percentage points,ASMFC
+2018,Alewife - Anomaly,-5.2318684006223535,MA,percentage points,ASMFC
+2019,Alewife - Anomaly,-5.4397225664357265,MA,percentage points,ASMFC
+2020,Alewife - Anomaly,-5.215884604359196,MA,percentage points,ASMFC
+2021,Alewife - Anomaly,-14.23107084764736,MA,percentage points,ASMFC
+2022,Alewife - Anomaly,-11.57145019566353,MA,percentage points,ASMFC
+2023,Alewife - Anomaly,4.7225734832234565,MA,percentage points,ASMFC
+2024,Alewife - Anomaly,8.276780429366,MA,percentage points,ASMFC
+2025,Alewife - Anomaly,9.685055042439515,MA,percentage points,ASMFC
+1959,Alewife - Percent suitable,75.2009324473951,MA,percent,ASMFC
+1960,Alewife - Percent suitable,71.47774914535196,MA,percent,ASMFC
+1961,Alewife - Percent suitable,78.19840699056697,MA,percent,ASMFC
+1962,Alewife - Percent suitable,71.98210342610798,MA,percent,ASMFC
+1963,Alewife - Percent suitable,71.1946066028051,MA,percent,ASMFC
+1964,Alewife - Percent suitable,77.30969552933816,MA,percent,ASMFC
+1965,Alewife - Percent suitable,83.2285677314059,MA,percent,ASMFC
+1966,Alewife - Percent suitable,82.71645571367549,MA,percent,ASMFC
+1967,Alewife - Percent suitable,79.05013197948182,MA,percent,ASMFC
+1968,Alewife - Percent suitable,81.28205748706277,MA,percent,ASMFC
+1969,Alewife - Percent suitable,63.666882400483026,MA,percent,ASMFC
+1970,Alewife - Percent suitable,74.62108208810682,MA,percent,ASMFC
+1971,Alewife - Percent suitable,67.25554741509464,MA,percent,ASMFC
+1972,Alewife - Percent suitable,67.21656172379056,MA,percent,ASMFC
+1973,Alewife - Percent suitable,65.35787136805094,MA,percent,ASMFC
+1974,Alewife - Percent suitable,57.856892800823516,MA,percent,ASMFC
+1975,Alewife - Percent suitable,59.88404061661518,MA,percent,ASMFC
+1976,Alewife - Percent suitable,68.09849504603238,MA,percent,ASMFC
+1977,Alewife - Percent suitable,62.408263912972835,MA,percent,ASMFC
+1978,Alewife - Percent suitable,65.42734346319531,MA,percent,ASMFC
+1979,Alewife - Percent suitable,73.3321651685217,MA,percent,ASMFC
+1980,Alewife - Percent suitable,71.86976724418001,MA,percent,ASMFC
+1981,Alewife - Percent suitable,71.50744721220518,MA,percent,ASMFC
+1982,Alewife - Percent suitable,67.12187320750462,MA,percent,ASMFC
+1983,Alewife - Percent suitable,68.17856171672945,MA,percent,ASMFC
+1984,Alewife - Percent suitable,72.33231438277733,MA,percent,ASMFC
+1985,Alewife - Percent suitable,59.00001508621814,MA,percent,ASMFC
+1986,Alewife - Percent suitable,60.250140638568396,MA,percent,ASMFC
+1987,Alewife - Percent suitable,71.72522381047797,MA,percent,ASMFC
+1988,Alewife - Percent suitable,72.53992652685508,MA,percent,ASMFC
+1989,Alewife - Percent suitable,66.57251425436542,MA,percent,ASMFC
+1990,Alewife - Percent suitable,73.37662828931975,MA,percent,ASMFC
+1991,Alewife - Percent suitable,59.6905096912961,MA,percent,ASMFC
+1992,Alewife - Percent suitable,71.44831971567942,MA,percent,ASMFC
+1993,Alewife - Percent suitable,66.00502004749276,MA,percent,ASMFC
+1994,Alewife - Percent suitable,58.63268678656971,MA,percent,ASMFC
+1995,Alewife - Percent suitable,60.54369381536137,MA,percent,ASMFC
+1996,Alewife - Percent suitable,88.20612266370975,MA,percent,ASMFC
+1997,Alewife - Percent suitable,65.42197789095515,MA,percent,ASMFC
+1998,Alewife - Percent suitable,84.0219890535027,MA,percent,ASMFC
+1999,Alewife - Percent suitable,55.55141806711374,MA,percent,ASMFC
+2000,Alewife - Percent suitable,67.92121444343073,MA,percent,ASMFC
+2001,Alewife - Percent suitable,60.45461989196687,MA,percent,ASMFC
+2002,Alewife - Percent suitable,60.63856290362811,MA,percent,ASMFC
+2003,Alewife - Percent suitable,66.17428545037984,MA,percent,ASMFC
+2004,Alewife - Percent suitable,80.54013579139134,MA,percent,ASMFC
+2005,Alewife - Percent suitable,71.76073671579624,MA,percent,ASMFC
+2006,Alewife - Percent suitable,63.313467466013634,MA,percent,ASMFC
+2007,Alewife - Percent suitable,85.78142278769423,MA,percent,ASMFC
+2008,Alewife - Percent suitable,72.2896982295767,MA,percent,ASMFC
+2009,Alewife - Percent suitable,59.35167380647851,MA,percent,ASMFC
+2010,Alewife - Percent suitable,61.27288660091524,MA,percent,ASMFC
+2011,Alewife - Percent suitable,68.11325056269249,MA,percent,ASMFC
+2012,Alewife - Percent suitable,57.884217636681825,MA,percent,ASMFC
+2013,Alewife - Percent suitable,55.180787221226055,MA,percent,ASMFC
+2014,Alewife - Percent suitable,56.026282785817514,MA,percent,ASMFC
+2015,Alewife - Percent suitable,56.437205754086506,MA,percent,ASMFC
+2016,Alewife - Percent suitable,54.554730497693164,MA,percent,ASMFC
+2017,Alewife - Percent suitable,57.695728370613075,MA,percent,ASMFC
+2018,Alewife - Percent suitable,62.70916127585968,MA,percent,ASMFC
+2019,Alewife - Percent suitable,62.501307110046305,MA,percent,ASMFC
+2020,Alewife - Percent suitable,62.725145072122835,MA,percent,ASMFC
+2021,Alewife - Percent suitable,53.70995882883467,MA,percent,ASMFC
+2022,Alewife - Percent suitable,56.3695794808185,MA,percent,ASMFC
+2023,Alewife - Percent suitable,72.66360315970549,MA,percent,ASMFC
+2024,Alewife - Percent suitable,76.21781010584803,MA,percent,ASMFC
+2025,Alewife - Percent suitable,77.62608471892155,MA,percent,ASMFC
+1959,American Shad - Anomaly,5.125151063340681,MA,percentage points,ASMFC
+1960,American Shad - Anomaly,-3.211483548967337,MA,percentage points,ASMFC
+1961,American Shad - Anomaly,2.371283208570617,MA,percentage points,ASMFC
+1962,American Shad - Anomaly,-4.309543734122059,MA,percentage points,ASMFC
+1963,American Shad - Anomaly,-1.302177915267535,MA,percentage points,ASMFC
+1964,American Shad - Anomaly,3.062749430544386,MA,percentage points,ASMFC
+1965,American Shad - Anomaly,7.984104423007963,MA,percentage points,ASMFC
+1966,American Shad - Anomaly,11.578041048004067,MA,percentage points,ASMFC
+1967,American Shad - Anomaly,8.820285242797539,MA,percentage points,ASMFC
+1968,American Shad - Anomaly,9.214068112820883,MA,percentage points,ASMFC
+1969,American Shad - Anomaly,-10.906999439563734,MA,percentage points,ASMFC
+1970,American Shad - Anomaly,9.085369100528354,MA,percentage points,ASMFC
+1971,American Shad - Anomaly,-1.1794438306925343,MA,percentage points,ASMFC
+1972,American Shad - Anomaly,-6.050704946478021,MA,percentage points,ASMFC
+1973,American Shad - Anomaly,-8.257938080916844,MA,percentage points,ASMFC
+1974,American Shad - Anomaly,-7.039499451112107,MA,percentage points,ASMFC
+1975,American Shad - Anomaly,-8.49888522697853,MA,percentage points,ASMFC
+1976,American Shad - Anomaly,6.638457459665872,MA,percentage points,ASMFC
+1977,American Shad - Anomaly,-5.69001942989658,MA,percentage points,ASMFC
+1978,American Shad - Anomaly,-3.0388818830088553,MA,percentage points,ASMFC
+1979,American Shad - Anomaly,3.3788439636581984,MA,percentage points,ASMFC
+1980,American Shad - Anomaly,6.144364428037505,MA,percentage points,ASMFC
+1981,American Shad - Anomaly,3.701864560968403,MA,percentage points,ASMFC
+1982,American Shad - Anomaly,-5.877490099326366,MA,percentage points,ASMFC
+1983,American Shad - Anomaly,-4.370380149916059,MA,percentage points,ASMFC
+1984,American Shad - Anomaly,4.245456702921544,MA,percentage points,ASMFC
+1985,American Shad - Anomaly,-9.697194728157683,MA,percentage points,ASMFC
+1986,American Shad - Anomaly,-10.50041243335879,MA,percentage points,ASMFC
+1987,American Shad - Anomaly,-1.5746748777346653,MA,percentage points,ASMFC
+1988,American Shad - Anomaly,3.3161806767162005,MA,percentage points,ASMFC
+1989,American Shad - Anomaly,-3.0787345728836613,MA,percentage points,ASMFC
+1990,American Shad - Anomaly,5.783290794214508,MA,percentage points,ASMFC
+1991,American Shad - Anomaly,-2.878229704832364,MA,percentage points,ASMFC
+1992,American Shad - Anomaly,2.347654829396859,MA,percentage points,ASMFC
+1993,American Shad - Anomaly,5.3248835299302755,MA,percentage points,ASMFC
+1994,American Shad - Anomaly,-8.456538649502505,MA,percentage points,ASMFC
+1995,American Shad - Anomaly,-6.860735842096588,MA,percentage points,ASMFC
+1996,American Shad - Anomaly,14.29241413692904,MA,percentage points,ASMFC
+1997,American Shad - Anomaly,-3.648711824314887,MA,percentage points,ASMFC
+1998,American Shad - Anomaly,15.026601662575928,MA,percentage points,ASMFC
+1999,American Shad - Anomaly,-11.982688165897102,MA,percentage points,ASMFC
+2000,American Shad - Anomaly,5.7105385011678464,MA,percentage points,ASMFC
+2001,American Shad - Anomaly,-9.575445285660265,MA,percentage points,ASMFC
+2002,American Shad - Anomaly,-2.4615868307619593,MA,percentage points,ASMFC
+2003,American Shad - Anomaly,5.34802483858212,MA,percentage points,ASMFC
+2004,American Shad - Anomaly,9.075834735811796,MA,percentage points,ASMFC
+2005,American Shad - Anomaly,6.015456999330723,MA,percentage points,ASMFC
+2006,American Shad - Anomaly,-5.848283086032708,MA,percentage points,ASMFC
+2007,American Shad - Anomaly,14.815403339780133,MA,percentage points,ASMFC
+2008,American Shad - Anomaly,7.3789646983437365,MA,percentage points,ASMFC
+2009,American Shad - Anomaly,-7.544013734821519,MA,percentage points,ASMFC
+2010,American Shad - Anomaly,-4.1018238291534885,MA,percentage points,ASMFC
+2011,American Shad - Anomaly,-0.22376163125024107,MA,percentage points,ASMFC
+2012,American Shad - Anomaly,-2.840229294101121,MA,percentage points,ASMFC
+2013,American Shad - Anomaly,-11.366319886758944,MA,percentage points,ASMFC
+2014,American Shad - Anomaly,-8.284967318552106,MA,percentage points,ASMFC
+2015,American Shad - Anomaly,-13.704071265705196,MA,percentage points,ASMFC
+2016,American Shad - Anomaly,-12.161943836495297,MA,percentage points,ASMFC
+2017,American Shad - Anomaly,-8.750245937174782,MA,percentage points,ASMFC
+2018,American Shad - Anomaly,-0.5728547342263113,MA,percentage points,ASMFC
+2019,American Shad - Anomaly,-14.398440685616976,MA,percentage points,ASMFC
+2020,American Shad - Anomaly,6.132081797213516,MA,percentage points,ASMFC
+2021,American Shad - Anomaly,-14.978080742379362,MA,percentage points,ASMFC
+2022,American Shad - Anomaly,-9.56916338643957,MA,percentage points,ASMFC
+2023,American Shad - Anomaly,2.4865279393531665,MA,percentage points,ASMFC
+2024,American Shad - Anomaly,4.723795175977116,MA,percentage points,ASMFC
+2025,American Shad - Anomaly,7.425655106706756,MA,percentage points,ASMFC
+1959,American Shad - Percent suitable,88.06911828076436,MA,percent,ASMFC
+1960,American Shad - Percent suitable,79.73248366845634,MA,percent,ASMFC
+1961,American Shad - Percent suitable,85.3152504259943,MA,percent,ASMFC
+1962,American Shad - Percent suitable,78.63442348330162,MA,percent,ASMFC
+1963,American Shad - Percent suitable,81.64178930215614,MA,percent,ASMFC
+1964,American Shad - Percent suitable,86.00671664796806,MA,percent,ASMFC
+1965,American Shad - Percent suitable,90.92807164043164,MA,percent,ASMFC
+1966,American Shad - Percent suitable,94.52200826542774,MA,percent,ASMFC
+1967,American Shad - Percent suitable,91.76425246022121,MA,percent,ASMFC
+1968,American Shad - Percent suitable,92.15803533024456,MA,percent,ASMFC
+1969,American Shad - Percent suitable,72.03696777785994,MA,percent,ASMFC
+1970,American Shad - Percent suitable,92.02933631795203,MA,percent,ASMFC
+1971,American Shad - Percent suitable,81.76452338673114,MA,percent,ASMFC
+1972,American Shad - Percent suitable,76.89326227094566,MA,percent,ASMFC
+1973,American Shad - Percent suitable,74.68602913650683,MA,percent,ASMFC
+1974,American Shad - Percent suitable,75.90446776631157,MA,percent,ASMFC
+1975,American Shad - Percent suitable,74.44508199044515,MA,percent,ASMFC
+1976,American Shad - Percent suitable,89.58242467708955,MA,percent,ASMFC
+1977,American Shad - Percent suitable,77.2539477875271,MA,percent,ASMFC
+1978,American Shad - Percent suitable,79.90508533441482,MA,percent,ASMFC
+1979,American Shad - Percent suitable,86.32281118108187,MA,percent,ASMFC
+1980,American Shad - Percent suitable,89.08833164546118,MA,percent,ASMFC
+1981,American Shad - Percent suitable,86.64583177839208,MA,percent,ASMFC
+1982,American Shad - Percent suitable,77.06647711809731,MA,percent,ASMFC
+1983,American Shad - Percent suitable,78.57358706750762,MA,percent,ASMFC
+1984,American Shad - Percent suitable,87.18942392034522,MA,percent,ASMFC
+1985,American Shad - Percent suitable,73.246772489266,MA,percent,ASMFC
+1986,American Shad - Percent suitable,72.44355478406489,MA,percent,ASMFC
+1987,American Shad - Percent suitable,81.36929233968901,MA,percent,ASMFC
+1988,American Shad - Percent suitable,86.26014789413988,MA,percent,ASMFC
+1989,American Shad - Percent suitable,79.86523264454001,MA,percent,ASMFC
+1990,American Shad - Percent suitable,88.72725801163818,MA,percent,ASMFC
+1991,American Shad - Percent suitable,80.06573751259131,MA,percent,ASMFC
+1992,American Shad - Percent suitable,85.29162204682054,MA,percent,ASMFC
+1993,American Shad - Percent suitable,88.26885074735395,MA,percent,ASMFC
+1994,American Shad - Percent suitable,74.48742856792117,MA,percent,ASMFC
+1995,American Shad - Percent suitable,76.08323137532709,MA,percent,ASMFC
+1996,American Shad - Percent suitable,97.23638135435272,MA,percent,ASMFC
+1997,American Shad - Percent suitable,79.29525539310879,MA,percent,ASMFC
+1998,American Shad - Percent suitable,97.9705688799996,MA,percent,ASMFC
+1999,American Shad - Percent suitable,70.96127905152657,MA,percent,ASMFC
+2000,American Shad - Percent suitable,88.65450571859152,MA,percent,ASMFC
+2001,American Shad - Percent suitable,73.36852193176341,MA,percent,ASMFC
+2002,American Shad - Percent suitable,80.48238038666172,MA,percent,ASMFC
+2003,American Shad - Percent suitable,88.2919920560058,MA,percent,ASMFC
+2004,American Shad - Percent suitable,92.01980195323547,MA,percent,ASMFC
+2005,American Shad - Percent suitable,88.9594242167544,MA,percent,ASMFC
+2006,American Shad - Percent suitable,77.09568413139097,MA,percent,ASMFC
+2007,American Shad - Percent suitable,97.75937055720381,MA,percent,ASMFC
+2008,American Shad - Percent suitable,90.32293191576741,MA,percent,ASMFC
+2009,American Shad - Percent suitable,75.39995348260216,MA,percent,ASMFC
+2010,American Shad - Percent suitable,78.84214338827019,MA,percent,ASMFC
+2011,American Shad - Percent suitable,82.72020558617344,MA,percent,ASMFC
+2012,American Shad - Percent suitable,80.10373792332256,MA,percent,ASMFC
+2013,American Shad - Percent suitable,71.57764733066473,MA,percent,ASMFC
+2014,American Shad - Percent suitable,74.65899989887157,MA,percent,ASMFC
+2015,American Shad - Percent suitable,69.23989595171848,MA,percent,ASMFC
+2016,American Shad - Percent suitable,70.78202338092838,MA,percent,ASMFC
+2017,American Shad - Percent suitable,74.1937212802489,MA,percent,ASMFC
+2018,American Shad - Percent suitable,82.37111248319736,MA,percent,ASMFC
+2019,American Shad - Percent suitable,68.5455265318067,MA,percent,ASMFC
+2020,American Shad - Percent suitable,89.07604901463719,MA,percent,ASMFC
+2021,American Shad - Percent suitable,67.96588647504431,MA,percent,ASMFC
+2022,American Shad - Percent suitable,73.3748038309841,MA,percent,ASMFC
+2023,American Shad - Percent suitable,85.43049515677684,MA,percent,ASMFC
+2024,American Shad - Percent suitable,87.66776239340079,MA,percent,ASMFC
+2025,American Shad - Percent suitable,90.36962232413043,MA,percent,ASMFC
+1959,Atlantic Croaker - Anomaly,-0.700704491988347,MA,percentage points,ASMFC
+1960,Atlantic Croaker - Anomaly,2.9832556954735594,MA,percentage points,ASMFC
+1961,Atlantic Croaker - Anomaly,6.386440111922482,MA,percentage points,ASMFC
+1962,Atlantic Croaker - Anomaly,3.722477692373289,MA,percentage points,ASMFC
+1963,Atlantic Croaker - Anomaly,11.874287171805008,MA,percentage points,ASMFC
+1964,Atlantic Croaker - Anomaly,12.24160932904941,MA,percentage points,ASMFC
+1965,Atlantic Croaker - Anomaly,-30.81040994612973,MA,percentage points,ASMFC
+1966,Atlantic Croaker - Anomaly,-17.420247440771533,MA,percentage points,ASMFC
+1967,Atlantic Croaker - Anomaly,-21.397885636967388,MA,percentage points,ASMFC
+1968,Atlantic Croaker - Anomaly,-14.03632281641066,MA,percentage points,ASMFC
+1969,Atlantic Croaker - Anomaly,-11.790648479791734,MA,percentage points,ASMFC
+1970,Atlantic Croaker - Anomaly,-8.04147682704884,MA,percentage points,ASMFC
+1971,Atlantic Croaker - Anomaly,-10.173600865179445,MA,percentage points,ASMFC
+1972,Atlantic Croaker - Anomaly,-10.639507008142346,MA,percentage points,ASMFC
+1973,Atlantic Croaker - Anomaly,-10.910226964610217,MA,percentage points,ASMFC
+1974,Atlantic Croaker - Anomaly,0.6122529412015894,MA,percentage points,ASMFC
+1975,Atlantic Croaker - Anomaly,-1.239804059215686,MA,percentage points,ASMFC
+1976,Atlantic Croaker - Anomaly,-23.27541504249728,MA,percentage points,ASMFC
+1977,Atlantic Croaker - Anomaly,-10.852126378537378,MA,percentage points,ASMFC
+1978,Atlantic Croaker - Anomaly,-0.2247159329847932,MA,percentage points,ASMFC
+1979,Atlantic Croaker - Anomaly,-11.19888698262897,MA,percentage points,ASMFC
+1980,Atlantic Croaker - Anomaly,-30.96449485001795,MA,percentage points,ASMFC
+1981,Atlantic Croaker - Anomaly,-21.334803546354728,MA,percentage points,ASMFC
+1982,Atlantic Croaker - Anomaly,-2.2337017670830335,MA,percentage points,ASMFC
+1983,Atlantic Croaker - Anomaly,4.712276274500425,MA,percentage points,ASMFC
+1984,Atlantic Croaker - Anomaly,-10.705823622556785,MA,percentage points,ASMFC
+1985,Atlantic Croaker - Anomaly,7.728464602181475,MA,percentage points,ASMFC
+1986,Atlantic Croaker - Anomaly,9.972568207166262,MA,percentage points,ASMFC
+1987,Atlantic Croaker - Anomaly,-6.3094639629782705,MA,percentage points,ASMFC
+1988,Atlantic Croaker - Anomaly,0.2870593217435129,MA,percentage points,ASMFC
+1989,Atlantic Croaker - Anomaly,-0.5195397994431517,MA,percentage points,ASMFC
+1990,Atlantic Croaker - Anomaly,3.461708299036374,MA,percentage points,ASMFC
+1991,Atlantic Croaker - Anomaly,2.641025114302977,MA,percentage points,ASMFC
+1992,Atlantic Croaker - Anomaly,3.2736686843241642,MA,percentage points,ASMFC
+1993,Atlantic Croaker - Anomaly,-16.158834486087194,MA,percentage points,ASMFC
+1994,Atlantic Croaker - Anomaly,0.4048496568229467,MA,percentage points,ASMFC
+1995,Atlantic Croaker - Anomaly,9.822492813398497,MA,percentage points,ASMFC
+1996,Atlantic Croaker - Anomaly,-18.96962224947947,MA,percentage points,ASMFC
+1997,Atlantic Croaker - Anomaly,-11.21524077377493,MA,percentage points,ASMFC
+1998,Atlantic Croaker - Anomaly,-15.39857081507229,MA,percentage points,ASMFC
+1999,Atlantic Croaker - Anomaly,22.409387814029998,MA,percentage points,ASMFC
+2000,Atlantic Croaker - Anomaly,-0.31546922555155277,MA,percentage points,ASMFC
+2001,Atlantic Croaker - Anomaly,10.13128669532243,MA,percentage points,ASMFC
+2002,Atlantic Croaker - Anomaly,9.386656492589438,MA,percentage points,ASMFC
+2003,Atlantic Croaker - Anomaly,-8.734512689849922,MA,percentage points,ASMFC
+2004,Atlantic Croaker - Anomaly,-9.838653773743971,MA,percentage points,ASMFC
+2005,Atlantic Croaker - Anomaly,-6.876953306839297,MA,percentage points,ASMFC
+2006,Atlantic Croaker - Anomaly,10.511236593302868,MA,percentage points,ASMFC
+2007,Atlantic Croaker - Anomaly,-10.27152437492424,MA,percentage points,ASMFC
+2008,Atlantic Croaker - Anomaly,1.1814113022326467,MA,percentage points,ASMFC
+2009,Atlantic Croaker - Anomaly,11.782911101605634,MA,percentage points,ASMFC
+2010,Atlantic Croaker - Anomaly,-8.623530122401277,MA,percentage points,ASMFC
+2011,Atlantic Croaker - Anomaly,18.464437997225545,MA,percentage points,ASMFC
+2012,Atlantic Croaker - Anomaly,1.443249499483187,MA,percentage points,ASMFC
+2013,Atlantic Croaker - Anomaly,-1.503246422293543,MA,percentage points,ASMFC
+2014,Atlantic Croaker - Anomaly,19.648204914388813,MA,percentage points,ASMFC
+2015,Atlantic Croaker - Anomaly,20.626847203903452,MA,percentage points,ASMFC
+2016,Atlantic Croaker - Anomaly,8.268349391545016,MA,percentage points,ASMFC
+2017,Atlantic Croaker - Anomaly,8.82042609964489,MA,percentage points,ASMFC
+2018,Atlantic Croaker - Anomaly,1.4755373164632033,MA,percentage points,ASMFC
+2019,Atlantic Croaker - Anomaly,17.206418179133507,MA,percentage points,ASMFC
+2020,Atlantic Croaker - Anomaly,13.246887229010412,MA,percentage points,ASMFC
+2021,Atlantic Croaker - Anomaly,6.164641008941885,MA,percentage points,ASMFC
+2022,Atlantic Croaker - Anomaly,12.821957078910913,MA,percentage points,ASMFC
+2023,Atlantic Croaker - Anomaly,13.65750795820037,MA,percentage points,ASMFC
+2024,Atlantic Croaker - Anomaly,7.288214220618073,MA,percentage points,ASMFC
+2025,Atlantic Croaker - Anomaly,15.814628932703954,MA,percentage points,ASMFC
+1959,Atlantic Croaker - Percent suitable,72.13447508620627,MA,percent,ASMFC
+1960,Atlantic Croaker - Percent suitable,75.81843527366817,MA,percent,ASMFC
+1961,Atlantic Croaker - Percent suitable,79.2216196901171,MA,percent,ASMFC
+1962,Atlantic Croaker - Percent suitable,76.5576572705679,MA,percent,ASMFC
+1963,Atlantic Croaker - Percent suitable,84.70946674999962,MA,percent,ASMFC
+1964,Atlantic Croaker - Percent suitable,85.07678890724402,MA,percent,ASMFC
+1965,Atlantic Croaker - Percent suitable,42.02476963206488,MA,percent,ASMFC
+1966,Atlantic Croaker - Percent suitable,55.41493213742308,MA,percent,ASMFC
+1967,Atlantic Croaker - Percent suitable,51.437293941227225,MA,percent,ASMFC
+1968,Atlantic Croaker - Percent suitable,58.79885676178395,MA,percent,ASMFC
+1969,Atlantic Croaker - Percent suitable,61.04453109840288,MA,percent,ASMFC
+1970,Atlantic Croaker - Percent suitable,64.79370275114577,MA,percent,ASMFC
+1971,Atlantic Croaker - Percent suitable,62.66157871301517,MA,percent,ASMFC
+1972,Atlantic Croaker - Percent suitable,62.19567257005227,MA,percent,ASMFC
+1973,Atlantic Croaker - Percent suitable,61.924952613584395,MA,percent,ASMFC
+1974,Atlantic Croaker - Percent suitable,73.4474325193962,MA,percent,ASMFC
+1975,Atlantic Croaker - Percent suitable,71.59537551897893,MA,percent,ASMFC
+1976,Atlantic Croaker - Percent suitable,49.55976453569733,MA,percent,ASMFC
+1977,Atlantic Croaker - Percent suitable,61.983053199657235,MA,percent,ASMFC
+1978,Atlantic Croaker - Percent suitable,72.61046364520982,MA,percent,ASMFC
+1979,Atlantic Croaker - Percent suitable,61.63629259556564,MA,percent,ASMFC
+1980,Atlantic Croaker - Percent suitable,41.87068472817666,MA,percent,ASMFC
+1981,Atlantic Croaker - Percent suitable,51.500376031839885,MA,percent,ASMFC
+1982,Atlantic Croaker - Percent suitable,70.60147781111158,MA,percent,ASMFC
+1983,Atlantic Croaker - Percent suitable,77.54745585269504,MA,percent,ASMFC
+1984,Atlantic Croaker - Percent suitable,62.12935595563783,MA,percent,ASMFC
+1985,Atlantic Croaker - Percent suitable,80.56364418037609,MA,percent,ASMFC
+1986,Atlantic Croaker - Percent suitable,82.80774778536087,MA,percent,ASMFC
+1987,Atlantic Croaker - Percent suitable,66.52571561521634,MA,percent,ASMFC
+1988,Atlantic Croaker - Percent suitable,73.12223889993813,MA,percent,ASMFC
+1989,Atlantic Croaker - Percent suitable,72.31563977875146,MA,percent,ASMFC
+1990,Atlantic Croaker - Percent suitable,76.29688787723099,MA,percent,ASMFC
+1991,Atlantic Croaker - Percent suitable,75.47620469249759,MA,percent,ASMFC
+1992,Atlantic Croaker - Percent suitable,76.10884826251878,MA,percent,ASMFC
+1993,Atlantic Croaker - Percent suitable,56.67634509210742,MA,percent,ASMFC
+1994,Atlantic Croaker - Percent suitable,73.24002923501756,MA,percent,ASMFC
+1995,Atlantic Croaker - Percent suitable,82.65767239159311,MA,percent,ASMFC
+1996,Atlantic Croaker - Percent suitable,53.86555732871514,MA,percent,ASMFC
+1997,Atlantic Croaker - Percent suitable,61.61993880441968,MA,percent,ASMFC
+1998,Atlantic Croaker - Percent suitable,57.43660876312232,MA,percent,ASMFC
+1999,Atlantic Croaker - Percent suitable,95.24456739222461,MA,percent,ASMFC
+2000,Atlantic Croaker - Percent suitable,72.51971035264306,MA,percent,ASMFC
+2001,Atlantic Croaker - Percent suitable,82.96646627351704,MA,percent,ASMFC
+2002,Atlantic Croaker - Percent suitable,82.22183607078405,MA,percent,ASMFC
+2003,Atlantic Croaker - Percent suitable,64.10066688834469,MA,percent,ASMFC
+2004,Atlantic Croaker - Percent suitable,62.99652580445064,MA,percent,ASMFC
+2005,Atlantic Croaker - Percent suitable,65.95822627135531,MA,percent,ASMFC
+2006,Atlantic Croaker - Percent suitable,83.34641617149748,MA,percent,ASMFC
+2007,Atlantic Croaker - Percent suitable,62.56365520327037,MA,percent,ASMFC
+2008,Atlantic Croaker - Percent suitable,74.01659088042726,MA,percent,ASMFC
+2009,Atlantic Croaker - Percent suitable,84.61809067980025,MA,percent,ASMFC
+2010,Atlantic Croaker - Percent suitable,64.21164945579334,MA,percent,ASMFC
+2011,Atlantic Croaker - Percent suitable,91.29961757542016,MA,percent,ASMFC
+2012,Atlantic Croaker - Percent suitable,74.2784290776778,MA,percent,ASMFC
+2013,Atlantic Croaker - Percent suitable,71.33193315590107,MA,percent,ASMFC
+2014,Atlantic Croaker - Percent suitable,92.48338449258343,MA,percent,ASMFC
+2015,Atlantic Croaker - Percent suitable,93.46202678209806,MA,percent,ASMFC
+2016,Atlantic Croaker - Percent suitable,81.10352896973963,MA,percent,ASMFC
+2017,Atlantic Croaker - Percent suitable,81.6556056778395,MA,percent,ASMFC
+2018,Atlantic Croaker - Percent suitable,74.31071689465782,MA,percent,ASMFC
+2019,Atlantic Croaker - Percent suitable,90.04159775732812,MA,percent,ASMFC
+2020,Atlantic Croaker - Percent suitable,86.08206680720502,MA,percent,ASMFC
+2021,Atlantic Croaker - Percent suitable,78.9998205871365,MA,percent,ASMFC
+2022,Atlantic Croaker - Percent suitable,85.65713665710553,MA,percent,ASMFC
+2023,Atlantic Croaker - Percent suitable,86.49268753639498,MA,percent,ASMFC
+2024,Atlantic Croaker - Percent suitable,80.12339379881269,MA,percent,ASMFC
+2025,Atlantic Croaker - Percent suitable,88.64980851089857,MA,percent,ASMFC
+1959,Blueback Herring - Anomaly,8.129437649149068,MA,percentage points,ASMFC
+1960,Blueback Herring - Anomaly,2.2068033875282964,MA,percentage points,ASMFC
+1961,Blueback Herring - Anomaly,6.919533448808721,MA,percentage points,ASMFC
+1962,Blueback Herring - Anomaly,-0.17770897441660338,MA,percentage points,ASMFC
+1963,Blueback Herring - Anomaly,1.6515573765627352,MA,percentage points,ASMFC
+1964,Blueback Herring - Anomaly,6.692449710762659,MA,percentage points,ASMFC
+1965,Blueback Herring - Anomaly,12.841276665840567,MA,percentage points,ASMFC
+1966,Blueback Herring - Anomaly,16.986808971316805,MA,percentage points,ASMFC
+1967,Blueback Herring - Anomaly,11.174569999512642,MA,percentage points,ASMFC
+1968,Blueback Herring - Anomaly,18.6566027479427,MA,percentage points,ASMFC
+1969,Blueback Herring - Anomaly,-5.9081303574932065,MA,percentage points,ASMFC
+1970,Blueback Herring - Anomaly,11.144200185127787,MA,percentage points,ASMFC
+1971,Blueback Herring - Anomaly,1.0136236093007227,MA,percentage points,ASMFC
+1972,Blueback Herring - Anomaly,-2.915269671970634,MA,percentage points,ASMFC
+1973,Blueback Herring - Anomaly,-4.984849470399368,MA,percentage points,ASMFC
+1974,Blueback Herring - Anomaly,-7.70064530064343,MA,percentage points,ASMFC
+1975,Blueback Herring - Anomaly,-5.524475030316069,MA,percentage points,ASMFC
+1976,Blueback Herring - Anomaly,0.9865570311202134,MA,percentage points,ASMFC
+1977,Blueback Herring - Anomaly,-4.6758628896008645,MA,percentage points,ASMFC
+1978,Blueback Herring - Anomaly,0.41932463267471576,MA,percentage points,ASMFC
+1979,Blueback Herring - Anomaly,4.6179010606904995,MA,percentage points,ASMFC
+1980,Blueback Herring - Anomaly,3.161892097170778,MA,percentage points,ASMFC
+1981,Blueback Herring - Anomaly,3.6235560696178197,MA,percentage points,ASMFC
+1982,Blueback Herring - Anomaly,-2.011963795526185,MA,percentage points,ASMFC
+1983,Blueback Herring - Anomaly,-2.90750835357035,MA,percentage points,ASMFC
+1984,Blueback Herring - Anomaly,5.545324373528587,MA,percentage points,ASMFC
+1985,Blueback Herring - Anomaly,-9.255084064729786,MA,percentage points,ASMFC
+1986,Blueback Herring - Anomaly,-7.295603148619335,MA,percentage points,ASMFC
+1987,Blueback Herring - Anomaly,0.045837581959006,MA,percentage points,ASMFC
+1988,Blueback Herring - Anomaly,1.5077637856204689,MA,percentage points,ASMFC
+1989,Blueback Herring - Anomaly,-0.06694228023879134,MA,percentage points,ASMFC
+1990,Blueback Herring - Anomaly,6.073717990086834,MA,percentage points,ASMFC
+1991,Blueback Herring - Anomaly,-6.956586551735981,MA,percentage points,ASMFC
+1992,Blueback Herring - Anomaly,0.9401893814923881,MA,percentage points,ASMFC
+1993,Blueback Herring - Anomaly,-1.795076583969177,MA,percentage points,ASMFC
+1994,Blueback Herring - Anomaly,-7.388779317158665,MA,percentage points,ASMFC
+1995,Blueback Herring - Anomaly,-5.695186925911628,MA,percentage points,ASMFC
+1996,Blueback Herring - Anomaly,19.50613253617223,MA,percentage points,ASMFC
+1997,Blueback Herring - Anomaly,-3.6124417320663724,MA,percentage points,ASMFC
+1998,Blueback Herring - Anomaly,14.91477490517407,MA,percentage points,ASMFC
+1999,Blueback Herring - Anomaly,-7.935291941549778,MA,percentage points,ASMFC
+2000,Blueback Herring - Anomaly,1.3658224625991835,MA,percentage points,ASMFC
+2001,Blueback Herring - Anomaly,-7.598023364036962,MA,percentage points,ASMFC
+2002,Blueback Herring - Anomaly,-2.864989541449276,MA,percentage points,ASMFC
+2003,Blueback Herring - Anomaly,-3.059503488220315,MA,percentage points,ASMFC
+2004,Blueback Herring - Anomaly,8.21354224695557,MA,percentage points,ASMFC
+2005,Blueback Herring - Anomaly,2.292938441462269,MA,percentage points,ASMFC
+2006,Blueback Herring - Anomaly,-6.432400223779581,MA,percentage points,ASMFC
+2007,Blueback Herring - Anomaly,18.45262947640147,MA,percentage points,ASMFC
+2008,Blueback Herring - Anomaly,5.70742036311502,MA,percentage points,ASMFC
+2009,Blueback Herring - Anomaly,-6.602449699804822,MA,percentage points,ASMFC
+2010,Blueback Herring - Anomaly,-4.191510117914731,MA,percentage points,ASMFC
+2011,Blueback Herring - Anomaly,1.1032475857147404,MA,percentage points,ASMFC
+2012,Blueback Herring - Anomaly,-4.20048774013182,MA,percentage points,ASMFC
+2013,Blueback Herring - Anomaly,-11.704922736516096,MA,percentage points,ASMFC
+2014,Blueback Herring - Anomaly,-9.423590325761083,MA,percentage points,ASMFC
+2015,Blueback Herring - Anomaly,-7.741908858732813,MA,percentage points,ASMFC
+2016,Blueback Herring - Anomaly,-10.480338460393327,MA,percentage points,ASMFC
+2017,Blueback Herring - Anomaly,-5.999162016844295,MA,percentage points,ASMFC
+2018,Blueback Herring - Anomaly,-2.6837862929643705,MA,percentage points,ASMFC
+2019,Blueback Herring - Anomaly,-10.63363227970919,MA,percentage points,ASMFC
+2020,Blueback Herring - Anomaly,-1.3611170172619893,MA,percentage points,ASMFC
+2021,Blueback Herring - Anomaly,-13.626450176327367,MA,percentage points,ASMFC
+2022,Blueback Herring - Anomaly,-9.134361375430302,MA,percentage points,ASMFC
+2023,Blueback Herring - Anomaly,3.2183335977439356,MA,percentage points,ASMFC
+2024,Blueback Herring - Anomaly,4.596680893239423,MA,percentage points,ASMFC
+2025,Blueback Herring - Anomaly,10.444043723357709,MA,percentage points,ASMFC
+1959,Blueback Herring - Percent suitable,86.35893628944072,MA,percent,ASMFC
+1960,Blueback Herring - Percent suitable,80.43630202781995,MA,percent,ASMFC
+1961,Blueback Herring - Percent suitable,85.14903208910037,MA,percent,ASMFC
+1962,Blueback Herring - Percent suitable,78.05178966587505,MA,percent,ASMFC
+1963,Blueback Herring - Percent suitable,79.88105601685439,MA,percent,ASMFC
+1964,Blueback Herring - Percent suitable,84.92194835105431,MA,percent,ASMFC
+1965,Blueback Herring - Percent suitable,91.07077530613222,MA,percent,ASMFC
+1966,Blueback Herring - Percent suitable,95.21630761160846,MA,percent,ASMFC
+1967,Blueback Herring - Percent suitable,89.4040686398043,MA,percent,ASMFC
+1968,Blueback Herring - Percent suitable,96.88610138823435,MA,percent,ASMFC
+1969,Blueback Herring - Percent suitable,72.32136828279845,MA,percent,ASMFC
+1970,Blueback Herring - Percent suitable,89.37369882541944,MA,percent,ASMFC
+1971,Blueback Herring - Percent suitable,79.24312224959237,MA,percent,ASMFC
+1972,Blueback Herring - Percent suitable,75.31422896832102,MA,percent,ASMFC
+1973,Blueback Herring - Percent suitable,73.24464916989228,MA,percent,ASMFC
+1974,Blueback Herring - Percent suitable,70.52885333964822,MA,percent,ASMFC
+1975,Blueback Herring - Percent suitable,72.70502360997558,MA,percent,ASMFC
+1976,Blueback Herring - Percent suitable,79.21605567141187,MA,percent,ASMFC
+1977,Blueback Herring - Percent suitable,73.55363575069079,MA,percent,ASMFC
+1978,Blueback Herring - Percent suitable,78.64882327296637,MA,percent,ASMFC
+1979,Blueback Herring - Percent suitable,82.84739970098215,MA,percent,ASMFC
+1980,Blueback Herring - Percent suitable,81.39139073746243,MA,percent,ASMFC
+1981,Blueback Herring - Percent suitable,81.85305470990947,MA,percent,ASMFC
+1982,Blueback Herring - Percent suitable,76.21753484476547,MA,percent,ASMFC
+1983,Blueback Herring - Percent suitable,75.3219902867213,MA,percent,ASMFC
+1984,Blueback Herring - Percent suitable,83.77482301382024,MA,percent,ASMFC
+1985,Blueback Herring - Percent suitable,68.97441457556187,MA,percent,ASMFC
+1986,Blueback Herring - Percent suitable,70.93389549167232,MA,percent,ASMFC
+1987,Blueback Herring - Percent suitable,78.27533622225066,MA,percent,ASMFC
+1988,Blueback Herring - Percent suitable,79.73726242591212,MA,percent,ASMFC
+1989,Blueback Herring - Percent suitable,78.16255636005286,MA,percent,ASMFC
+1990,Blueback Herring - Percent suitable,84.30321663037849,MA,percent,ASMFC
+1991,Blueback Herring - Percent suitable,71.27291208855567,MA,percent,ASMFC
+1992,Blueback Herring - Percent suitable,79.16968802178404,MA,percent,ASMFC
+1993,Blueback Herring - Percent suitable,76.43442205632248,MA,percent,ASMFC
+1994,Blueback Herring - Percent suitable,70.84071932313299,MA,percent,ASMFC
+1995,Blueback Herring - Percent suitable,72.53431171438002,MA,percent,ASMFC
+1996,Blueback Herring - Percent suitable,97.73563117646388,MA,percent,ASMFC
+1997,Blueback Herring - Percent suitable,74.61705690822528,MA,percent,ASMFC
+1998,Blueback Herring - Percent suitable,93.14427354546572,MA,percent,ASMFC
+1999,Blueback Herring - Percent suitable,70.29420669874187,MA,percent,ASMFC
+2000,Blueback Herring - Percent suitable,79.59532110289084,MA,percent,ASMFC
+2001,Blueback Herring - Percent suitable,70.63147527625469,MA,percent,ASMFC
+2002,Blueback Herring - Percent suitable,75.36450909884238,MA,percent,ASMFC
+2003,Blueback Herring - Percent suitable,75.16999515207134,MA,percent,ASMFC
+2004,Blueback Herring - Percent suitable,86.44304088724722,MA,percent,ASMFC
+2005,Blueback Herring - Percent suitable,80.52243708175392,MA,percent,ASMFC
+2006,Blueback Herring - Percent suitable,71.79709841651207,MA,percent,ASMFC
+2007,Blueback Herring - Percent suitable,96.68212811669312,MA,percent,ASMFC
+2008,Blueback Herring - Percent suitable,83.93691900340667,MA,percent,ASMFC
+2009,Blueback Herring - Percent suitable,71.62704894048683,MA,percent,ASMFC
+2010,Blueback Herring - Percent suitable,74.03798852237692,MA,percent,ASMFC
+2011,Blueback Herring - Percent suitable,79.33274622600639,MA,percent,ASMFC
+2012,Blueback Herring - Percent suitable,74.02901090015983,MA,percent,ASMFC
+2013,Blueback Herring - Percent suitable,66.52457590377556,MA,percent,ASMFC
+2014,Blueback Herring - Percent suitable,68.80590831453057,MA,percent,ASMFC
+2015,Blueback Herring - Percent suitable,70.48758978155884,MA,percent,ASMFC
+2016,Blueback Herring - Percent suitable,67.74916017989833,MA,percent,ASMFC
+2017,Blueback Herring - Percent suitable,72.23033662344736,MA,percent,ASMFC
+2018,Blueback Herring - Percent suitable,75.54571234732728,MA,percent,ASMFC
+2019,Blueback Herring - Percent suitable,67.59586636058246,MA,percent,ASMFC
+2020,Blueback Herring - Percent suitable,76.86838162302966,MA,percent,ASMFC
+2021,Blueback Herring - Percent suitable,64.60304846396429,MA,percent,ASMFC
+2022,Blueback Herring - Percent suitable,69.09513726486135,MA,percent,ASMFC
+2023,Blueback Herring - Percent suitable,81.44783223803559,MA,percent,ASMFC
+2024,Blueback Herring - Percent suitable,82.82617953353108,MA,percent,ASMFC
+2025,Blueback Herring - Percent suitable,88.67354236364936,MA,percent,ASMFC
+1959,Spot - Anomaly,-2.917068409758258,MA,percentage points,ASMFC
+1960,Spot - Anomaly,1.4432348496895884,MA,percentage points,ASMFC
+1961,Spot - Anomaly,8.253985370770003,MA,percentage points,ASMFC
+1962,Spot - Anomaly,3.5503640991465844,MA,percentage points,ASMFC
+1963,Spot - Anomaly,12.370427664041138,MA,percentage points,ASMFC
+1964,Spot - Anomaly,11.15083960871383,MA,percentage points,ASMFC
+1965,Spot - Anomaly,-29.504178952548287,MA,percentage points,ASMFC
+1966,Spot - Anomaly,-18.457579655906457,MA,percentage points,ASMFC
+1967,Spot - Anomaly,-20.30964297582424,MA,percentage points,ASMFC
+1968,Spot - Anomaly,-13.176432160442744,MA,percentage points,ASMFC
+1969,Spot - Anomaly,-9.540404418530372,MA,percentage points,ASMFC
+1970,Spot - Anomaly,-9.84152566190447,MA,percentage points,ASMFC
+1971,Spot - Anomaly,-7.307623757166745,MA,percentage points,ASMFC
+1972,Spot - Anomaly,-8.262054934147699,MA,percentage points,ASMFC
+1973,Spot - Anomaly,-8.823534573753257,MA,percentage points,ASMFC
+1974,Spot - Anomaly,-0.8684181674379943,MA,percentage points,ASMFC
+1975,Spot - Anomaly,4.48509708246754,MA,percentage points,ASMFC
+1976,Spot - Anomaly,-22.33195693229556,MA,percentage points,ASMFC
+1977,Spot - Anomaly,-7.26110026968631,MA,percentage points,ASMFC
+1978,Spot - Anomaly,-2.5375010728482152,MA,percentage points,ASMFC
+1979,Spot - Anomaly,-12.286352489802553,MA,percentage points,ASMFC
+1980,Spot - Anomaly,-27.80133229730749,MA,percentage points,ASMFC
+1981,Spot - Anomaly,-20.043759866110925,MA,percentage points,ASMFC
+1982,Spot - Anomaly,-1.4717096304618735,MA,percentage points,ASMFC
+1983,Spot - Anomaly,5.024173687109474,MA,percentage points,ASMFC
+1984,Spot - Anomaly,-9.144029472330757,MA,percentage points,ASMFC
+1985,Spot - Anomaly,11.598698255753241,MA,percentage points,ASMFC
+1986,Spot - Anomaly,9.176687896287426,MA,percentage points,ASMFC
+1987,Spot - Anomaly,-6.775448512218581,MA,percentage points,ASMFC
+1988,Spot - Anomaly,-2.0015022699888902,MA,percentage points,ASMFC
+1989,Spot - Anomaly,-1.0257819662685392,MA,percentage points,ASMFC
+1990,Spot - Anomaly,3.8909350198737727,MA,percentage points,ASMFC
+1991,Spot - Anomaly,0.7037792601725741,MA,percentage points,ASMFC
+1992,Spot - Anomaly,2.137902641939455,MA,percentage points,ASMFC
+1993,Spot - Anomaly,-14.639199794912088,MA,percentage points,ASMFC
+1994,Spot - Anomaly,1.4697429322175282,MA,percentage points,ASMFC
+1995,Spot - Anomaly,9.952710922477912,MA,percentage points,ASMFC
+1996,Spot - Anomaly,-15.668005416978396,MA,percentage points,ASMFC
+1997,Spot - Anomaly,-8.40773472319188,MA,percentage points,ASMFC
+1998,Spot - Anomaly,-13.92488469087241,MA,percentage points,ASMFC
+1999,Spot - Anomaly,20.75129720737994,MA,percentage points,ASMFC
+2000,Spot - Anomaly,-1.5228228071380556,MA,percentage points,ASMFC
+2001,Spot - Anomaly,10.41547299308288,MA,percentage points,ASMFC
+2002,Spot - Anomaly,7.935217840658886,MA,percentage points,ASMFC
+2003,Spot - Anomaly,-8.149838897369506,MA,percentage points,ASMFC
+2004,Spot - Anomaly,-9.226109804329063,MA,percentage points,ASMFC
+2005,Spot - Anomaly,-6.32363434915996,MA,percentage points,ASMFC
+2006,Spot - Anomaly,8.13818863018124,MA,percentage points,ASMFC
+2007,Spot - Anomaly,-8.565437148487412,MA,percentage points,ASMFC
+2008,Spot - Anomaly,0.8443266566563636,MA,percentage points,ASMFC
+2009,Spot - Anomaly,8.982117196355794,MA,percentage points,ASMFC
+2010,Spot - Anomaly,-9.385538556935437,MA,percentage points,ASMFC
+2011,Spot - Anomaly,15.210426900496266,MA,percentage points,ASMFC
+2012,Spot - Anomaly,0.8310768603543224,MA,percentage points,ASMFC
+2013,Spot - Anomaly,2.2343550547479865,MA,percentage points,ASMFC
+2014,Spot - Anomaly,22.09221658327464,MA,percentage points,ASMFC
+2015,Spot - Anomaly,26.36408424678178,MA,percentage points,ASMFC
+2016,Spot - Anomaly,10.350930089700192,MA,percentage points,ASMFC
+2017,Spot - Anomaly,8.886302916803494,MA,percentage points,ASMFC
+2018,Spot - Anomaly,0.5131583516780651,MA,percentage points,ASMFC
+2019,Spot - Anomaly,20.478405436535063,MA,percentage points,ASMFC
+2020,Spot - Anomaly,11.940115395876852,MA,percentage points,ASMFC
+2021,Spot - Anomaly,11.997309749198386,MA,percentage points,ASMFC
+2022,Spot - Anomaly,17.39681435103912,MA,percentage points,ASMFC
+2023,Spot - Anomaly,15.144704669032741,MA,percentage points,ASMFC
+2024,Spot - Anomaly,11.340624817642215,MA,percentage points,ASMFC
+2025,Spot - Anomaly,17.143303507142768,MA,percentage points,ASMFC
+1959,Spot - Percent suitable,59.56589361562428,MA,percent,ASMFC
+1960,Spot - Percent suitable,63.92619687507213,MA,percent,ASMFC
+1961,Spot - Percent suitable,70.73694739615254,MA,percent,ASMFC
+1962,Spot - Percent suitable,66.03332612452913,MA,percent,ASMFC
+1963,Spot - Percent suitable,74.85338968942368,MA,percent,ASMFC
+1964,Spot - Percent suitable,73.63380163409637,MA,percent,ASMFC
+1965,Spot - Percent suitable,32.978783072834254,MA,percent,ASMFC
+1966,Spot - Percent suitable,44.025382369476084,MA,percent,ASMFC
+1967,Spot - Percent suitable,42.1733190495583,MA,percent,ASMFC
+1968,Spot - Percent suitable,49.3065298649398,MA,percent,ASMFC
+1969,Spot - Percent suitable,52.94255760685217,MA,percent,ASMFC
+1970,Spot - Percent suitable,52.64143636347807,MA,percent,ASMFC
+1971,Spot - Percent suitable,55.175338268215796,MA,percent,ASMFC
+1972,Spot - Percent suitable,54.22090709123484,MA,percent,ASMFC
+1973,Spot - Percent suitable,53.659427451629284,MA,percent,ASMFC
+1974,Spot - Percent suitable,61.61454385794455,MA,percent,ASMFC
+1975,Spot - Percent suitable,66.96805910785008,MA,percent,ASMFC
+1976,Spot - Percent suitable,40.15100509308698,MA,percent,ASMFC
+1977,Spot - Percent suitable,55.22186175569623,MA,percent,ASMFC
+1978,Spot - Percent suitable,59.945460952534326,MA,percent,ASMFC
+1979,Spot - Percent suitable,50.19660953557999,MA,percent,ASMFC
+1980,Spot - Percent suitable,34.68162972807505,MA,percent,ASMFC
+1981,Spot - Percent suitable,42.439202159271616,MA,percent,ASMFC
+1982,Spot - Percent suitable,61.01125239492067,MA,percent,ASMFC
+1983,Spot - Percent suitable,67.50713571249202,MA,percent,ASMFC
+1984,Spot - Percent suitable,53.338932553051784,MA,percent,ASMFC
+1985,Spot - Percent suitable,74.08166028113578,MA,percent,ASMFC
+1986,Spot - Percent suitable,71.65964992166997,MA,percent,ASMFC
+1987,Spot - Percent suitable,55.70751351316396,MA,percent,ASMFC
+1988,Spot - Percent suitable,60.48145975539365,MA,percent,ASMFC
+1989,Spot - Percent suitable,61.457180059114,MA,percent,ASMFC
+1990,Spot - Percent suitable,66.37389704525631,MA,percent,ASMFC
+1991,Spot - Percent suitable,63.186741285555115,MA,percent,ASMFC
+1992,Spot - Percent suitable,64.620864667322,MA,percent,ASMFC
+1993,Spot - Percent suitable,47.84376223047045,MA,percent,ASMFC
+1994,Spot - Percent suitable,63.95270495760007,MA,percent,ASMFC
+1995,Spot - Percent suitable,72.43567294786045,MA,percent,ASMFC
+1996,Spot - Percent suitable,46.814956608404145,MA,percent,ASMFC
+1997,Spot - Percent suitable,54.07522730219066,MA,percent,ASMFC
+1998,Spot - Percent suitable,48.55807733451013,MA,percent,ASMFC
+1999,Spot - Percent suitable,83.23425923276248,MA,percent,ASMFC
+2000,Spot - Percent suitable,60.960139218244485,MA,percent,ASMFC
+2001,Spot - Percent suitable,72.89843501846542,MA,percent,ASMFC
+2002,Spot - Percent suitable,70.41817986604143,MA,percent,ASMFC
+2003,Spot - Percent suitable,54.333123128013035,MA,percent,ASMFC
+2004,Spot - Percent suitable,53.25685222105348,MA,percent,ASMFC
+2005,Spot - Percent suitable,56.15932767622258,MA,percent,ASMFC
+2006,Spot - Percent suitable,70.62115065556378,MA,percent,ASMFC
+2007,Spot - Percent suitable,53.91752487689513,MA,percent,ASMFC
+2008,Spot - Percent suitable,63.327288682038905,MA,percent,ASMFC
+2009,Spot - Percent suitable,71.46507922173834,MA,percent,ASMFC
+2010,Spot - Percent suitable,53.097423468447104,MA,percent,ASMFC
+2011,Spot - Percent suitable,77.693388925878807,MA,percent,ASMFC
+2012,Spot - Percent suitable,63.31403888573686,MA,percent,ASMFC
+2013,Spot - Percent suitable,64.71731708013053,MA,percent,ASMFC
+2014,Spot - Percent suitable,84.57517860865718,MA,percent,ASMFC
+2015,Spot - Percent suitable,88.84704627216432,MA,percent,ASMFC
+2016,Spot - Percent suitable,72.83389211508273,MA,percent,ASMFC
+2017,Spot - Percent suitable,71.36926494218604,MA,percent,ASMFC
+2018,Spot - Percent suitable,62.996120377060606,MA,percent,ASMFC
+2019,Spot - Percent suitable,82.9613674619176,MA,percent,ASMFC
+2020,Spot - Percent suitable,74.42307742125939,MA,percent,ASMFC
+2021,Spot - Percent suitable,74.48027177458093,MA,percent,ASMFC
+2022,Spot - Percent suitable,79.87977637642166,MA,percent,ASMFC
+2023,Spot - Percent suitable,77.62766669441528,MA,percent,ASMFC
+2024,Spot - Percent suitable,73.82358684302476,MA,percent,ASMFC
+2025,Spot - Percent suitable,79.62626553252531,MA,percent,ASMFC
+1959,Weakfish - Anomaly,-1.594572507150204,MA,percentage points,ASMFC
+1960,Weakfish - Anomaly,0.6980142059174881,MA,percentage points,ASMFC
+1961,Weakfish - Anomaly,1.9271591017093925,MA,percentage points,ASMFC
+1962,Weakfish - Anomaly,2.492919659571484,MA,percentage points,ASMFC
+1963,Weakfish - Anomaly,7.211752848641908,MA,percentage points,ASMFC
+1964,Weakfish - Anomaly,4.963885209686424,MA,percentage points,ASMFC
+1965,Weakfish - Anomaly,-27.52104443287176,MA,percentage points,ASMFC
+1966,Weakfish - Anomaly,-14.720070868842612,MA,percentage points,ASMFC
+1967,Weakfish - Anomaly,-17.125249132598462,MA,percentage points,ASMFC
+1968,Weakfish - Anomaly,-13.988710290153222,MA,percentage points,ASMFC
+1969,Weakfish - Anomaly,-1.8251515435118648,MA,percentage points,ASMFC
+1970,Weakfish - Anomaly,-4.475179144705791,MA,percentage points,ASMFC
+1971,Weakfish - Anomaly,-3.7408931205096962,MA,percentage points,ASMFC
+1972,Weakfish - Anomaly,-1.2119868830342568,MA,percentage points,ASMFC
+1973,Weakfish - Anomaly,-3.5518425671523772,MA,percentage points,ASMFC
+1974,Weakfish - Anomaly,5.0139597707656804,MA,percentage points,ASMFC
+1975,Weakfish - Anomaly,3.51339985071273,MA,percentage points,ASMFC
+1976,Weakfish - Anomaly,-16.933821581262137,MA,percentage points,ASMFC
+1977,Weakfish - Anomaly,-0.636299041952654,MA,percentage points,ASMFC
+1978,Weakfish - Anomaly,-0.8231263491414467,MA,percentage points,ASMFC
+1979,Weakfish - Anomaly,-9.133025174264333,MA,percentage points,ASMFC
+1980,Weakfish - Anomaly,-22.26926760680123,MA,percentage points,ASMFC
+1981,Weakfish - Anomaly,-14.164370090616174,MA,percentage points,ASMFC
+1982,Weakfish - Anomaly,4.030744431587621,MA,percentage points,ASMFC
+1983,Weakfish - Anomaly,6.110063062962681,MA,percentage points,ASMFC
+1984,Weakfish - Anomaly,-4.164117397019766,MA,percentage points,ASMFC
+1985,Weakfish - Anomaly,10.039288943861294,MA,percentage points,ASMFC
+1986,Weakfish - Anomaly,9.129527323913337,MA,percentage points,ASMFC
+1987,Weakfish - Anomaly,-3.8514492970077328,MA,percentage points,ASMFC
+1988,Weakfish - Anomaly,-1.0337782190923406,MA,percentage points,ASMFC
+1989,Weakfish - Anomaly,2.210436095639068,MA,percentage points,ASMFC
+1990,Weakfish - Anomaly,6.9399245859804495,MA,percentage points,ASMFC
+1991,Weakfish - Anomaly,5.8295632810496585,MA,percentage points,ASMFC
+1992,Weakfish - Anomaly,2.7389845983598917,MA,percentage points,ASMFC
+1993,Weakfish - Anomaly,-12.845357069074993,MA,percentage points,ASMFC
+1994,Weakfish - Anomaly,5.538289294571669,MA,percentage points,ASMFC
+1995,Weakfish - Anomaly,5.669754850779768,MA,percentage points,ASMFC
+1996,Weakfish - Anomaly,-16.237942645670174,MA,percentage points,ASMFC
+1997,Weakfish - Anomaly,-3.9683670364264145,MA,percentage points,ASMFC
+1998,Weakfish - Anomaly,-17.085518633365425,MA,percentage points,ASMFC
+1999,Weakfish - Anomaly,11.299218173742858,MA,percentage points,ASMFC
+2000,Weakfish - Anomaly,3.5767990337863296,MA,percentage points,ASMFC
+2001,Weakfish - Anomaly,7.397299321475003,MA,percentage points,ASMFC
+2002,Weakfish - Anomaly,2.150745432942884,MA,percentage points,ASMFC
+2003,Weakfish - Anomaly,-5.9675944424595,MA,percentage points,ASMFC
+2004,Weakfish - Anomaly,-7.443819970758412,MA,percentage points,ASMFC
+2005,Weakfish - Anomaly,-6.499473553579023,MA,percentage points,ASMFC
+2006,Weakfish - Anomaly,9.636341751287873,MA,percentage points,ASMFC
+2007,Weakfish - Anomaly,-14.996540046105146,MA,percentage points,ASMFC
+2008,Weakfish - Anomaly,-4.6809849316492915,MA,percentage points,ASMFC
+2009,Weakfish - Anomaly,5.362337227301637,MA,percentage points,ASMFC
+2010,Weakfish - Anomaly,-4.286060619161603,MA,percentage points,ASMFC
+2011,Weakfish - Anomaly,5.401686452127592,MA,percentage points,ASMFC
+2012,Weakfish - Anomaly,2.9329236172491875,MA,percentage points,ASMFC
+2013,Weakfish - Anomaly,4.579544982392761,MA,percentage points,ASMFC
+2014,Weakfish - Anomaly,11.399857874794861,MA,percentage points,ASMFC
+2015,Weakfish - Anomaly,10.914703369668317,MA,percentage points,ASMFC
+2016,Weakfish - Anomaly,6.425381390978075,MA,percentage points,ASMFC
+2017,Weakfish - Anomaly,5.230044714217087,MA,percentage points,ASMFC
+2018,Weakfish - Anomaly,-6.083154436668309,MA,percentage points,ASMFC
+2019,Weakfish - Anomaly,10.057013541519325,MA,percentage points,ASMFC
+2020,Weakfish - Anomaly,10.253217301976534,MA,percentage points,ASMFC
+2021,Weakfish - Anomaly,7.795185410701066,MA,percentage points,ASMFC
+2022,Weakfish - Anomaly,13.201410482278888,MA,percentage points,ASMFC
+2023,Weakfish - Anomaly,9.798122645112542,MA,percentage points,ASMFC
+2024,Weakfish - Anomaly,1.8319854116460448,MA,percentage points,ASMFC
+2025,Weakfish - Anomaly,9.002513903120388,MA,percentage points,ASMFC
+1959,Weakfish - Percent suitable,74.43446432607055,MA,percent,ASMFC
+1960,Weakfish - Percent suitable,76.72705103913825,MA,percent,ASMFC
+1961,Weakfish - Percent suitable,77.95619593493015,MA,percent,ASMFC
+1962,Weakfish - Percent suitable,78.52195649279224,MA,percent,ASMFC
+1963,Weakfish - Percent suitable,83.24078968186267,MA,percent,ASMFC
+1964,Weakfish - Percent suitable,80.99292204290718,MA,percent,ASMFC
+1965,Weakfish - Percent suitable,48.507992400348996,MA,percent,ASMFC
+1966,Weakfish - Percent suitable,61.308965964378146,MA,percent,ASMFC
+1967,Weakfish - Percent suitable,58.903787700622296,MA,percent,ASMFC
+1968,Weakfish - Percent suitable,62.040326543067536,MA,percent,ASMFC
+1969,Weakfish - Percent suitable,74.2038852897089,MA,percent,ASMFC
+1970,Weakfish - Percent suitable,71.55385768851497,MA,percent,ASMFC
+1971,Weakfish - Percent suitable,72.28814371271106,MA,percent,ASMFC
+1972,Weakfish - Percent suitable,74.8170499501865,MA,percent,ASMFC
+1973,Weakfish - Percent suitable,72.47719426606838,MA,percent,ASMFC
+1974,Weakfish - Percent suitable,81.04299660398644,MA,percent,ASMFC
+1975,Weakfish - Percent suitable,79.54243668393349,MA,percent,ASMFC
+1976,Weakfish - Percent suitable,59.09521525195862,MA,percent,ASMFC
+1977,Weakfish - Percent suitable,75.3927377912681,MA,percent,ASMFC
+1978,Weakfish - Percent suitable,75.20591048407931,MA,percent,ASMFC
+1979,Weakfish - Percent suitable,66.89601165895643,MA,percent,ASMFC
+1980,Weakfish - Percent suitable,53.75976922641953,MA,percent,ASMFC
+1981,Weakfish - Percent suitable,61.864666742604584,MA,percent,ASMFC
+1982,Weakfish - Percent suitable,80.05978126480838,MA,percent,ASMFC
+1983,Weakfish - Percent suitable,82.13909989618344,MA,percent,ASMFC
+1984,Weakfish - Percent suitable,71.86491943620099,MA,percent,ASMFC
+1985,Weakfish - Percent suitable,86.06832577708205,MA,percent,ASMFC
+1986,Weakfish - Percent suitable,85.1585641571341,MA,percent,ASMFC
+1987,Weakfish - Percent suitable,72.17758753621303,MA,percent,ASMFC
+1988,Weakfish - Percent suitable,74.99525861412842,MA,percent,ASMFC
+1989,Weakfish - Percent suitable,78.23947292885983,MA,percent,ASMFC
+1990,Weakfish - Percent suitable,82.96896141920121,MA,percent,ASMFC
+1991,Weakfish - Percent suitable,81.85860011427042,MA,percent,ASMFC
+1992,Weakfish - Percent suitable,78.76802143158065,MA,percent,ASMFC
+1993,Weakfish - Percent suitable,63.183679764145765,MA,percent,ASMFC
+1994,Weakfish - Percent suitable,81.56732612779243,MA,percent,ASMFC
+1995,Weakfish - Percent suitable,81.69879168400053,MA,percent,ASMFC
+1996,Weakfish - Percent suitable,59.791094187550584,MA,percent,ASMFC
+1997,Weakfish - Percent suitable,72.06066979679434,MA,percent,ASMFC
+1998,Weakfish - Percent suitable,58.94351819985533,MA,percent,ASMFC
+1999,Weakfish - Percent suitable,87.32825500696362,MA,percent,ASMFC
+2000,Weakfish - Percent suitable,79.60583586700709,MA,percent,ASMFC
+2001,Weakfish - Percent suitable,83.42633615469576,MA,percent,ASMFC
+2002,Weakfish - Percent suitable,78.17978226616364,MA,percent,ASMFC
+2003,Weakfish - Percent suitable,70.06144239076126,MA,percent,ASMFC
+2004,Weakfish - Percent suitable,68.58521686246235,MA,percent,ASMFC
+2005,Weakfish - Percent suitable,69.52956327964174,MA,percent,ASMFC
+2006,Weakfish - Percent suitable,85.66537858450863,MA,percent,ASMFC
+2007,Weakfish - Percent suitable,61.03249678711561,MA,percent,ASMFC
+2008,Weakfish - Percent suitable,71.34805190157147,MA,percent,ASMFC
+2009,Weakfish - Percent suitable,81.3913740605224,MA,percent,ASMFC
+2010,Weakfish - Percent suitable,71.74297621405915,MA,percent,ASMFC
+2011,Weakfish - Percent suitable,81.43072328534835,MA,percent,ASMFC
+2012,Weakfish - Percent suitable,78.96196045046995,MA,percent,ASMFC
+2013,Weakfish - Percent suitable,80.60858181561352,MA,percent,ASMFC
+2014,Weakfish - Percent suitable,87.42889470801562,MA,percent,ASMFC
+2015,Weakfish - Percent suitable,86.94374020288907,MA,percent,ASMFC
+2016,Weakfish - Percent suitable,82.45441822419883,MA,percent,ASMFC
+2017,Weakfish - Percent suitable,81.25908154743784,MA,percent,ASMFC
+2018,Weakfish - Percent suitable,69.94588239655245,MA,percent,ASMFC
+2019,Weakfish - Percent suitable,86.08605037474008,MA,percent,ASMFC
+2020,Weakfish - Percent suitable,86.28225413519729,MA,percent,ASMFC
+2021,Weakfish - Percent suitable,83.82422224392182,MA,percent,ASMFC
+2022,Weakfish - Percent suitable,89.23044731549965,MA,percent,ASMFC
+2023,Weakfish - Percent suitable,85.8271594783333,MA,percent,ASMFC
+2024,Weakfish - Percent suitable,77.8610222448668,MA,percent,ASMFC
+2025,Weakfish - Percent suitable,85.03155073634115,MA,percent,ASMFC
+1959,Managed species mean (incl. ASMFC) - Anomaly,-1.0334439228832206,MA,percentage points,All
+1960,Managed species mean (incl. ASMFC) - Anomaly,-3.7175091950507437,MA,percentage points,All
+1961,Managed species mean (incl. ASMFC) - Anomaly,-1.790366544790254,MA,percentage points,All
+1962,Managed species mean (incl. ASMFC) - Anomaly,-3.1261046808333024,MA,percentage points,All
+1963,Managed species mean (incl. ASMFC) - Anomaly,0.11944263618763751,MA,percentage points,All
+1964,Managed species mean (incl. ASMFC) - Anomaly,1.2848933637906037,MA,percentage points,All
+1965,Managed species mean (incl. ASMFC) - Anomaly,-7.9731445815277135,MA,percentage points,All
+1966,Managed species mean (incl. ASMFC) - Anomaly,-3.625438826685279,MA,percentage points,All
+1967,Managed species mean (incl. ASMFC) - Anomaly,-4.0635289867435045,MA,percentage points,All
+1968,Managed species mean (incl. ASMFC) - Anomaly,-3.536913773431863,MA,percentage points,All
+1969,Managed species mean (incl. ASMFC) - Anomaly,-5.818542466997485,MA,percentage points,All
+1970,Managed species mean (incl. ASMFC) - Anomaly,-1.047621629318836,MA,percentage points,All
+1971,Managed species mean (incl. ASMFC) - Anomaly,-3.553224310671825,MA,percentage points,All
+1972,Managed species mean (incl. ASMFC) - Anomaly,-2.4667357638910934,MA,percentage points,All
+1973,Managed species mean (incl. ASMFC) - Anomaly,-4.474842931208183,MA,percentage points,All
+1974,Managed species mean (incl. ASMFC) - Anomaly,0.32351970252018836,MA,percentage points,All
+1975,Managed species mean (incl. ASMFC) - Anomaly,0.11418400767302472,MA,percentage points,All
+1976,Managed species mean (incl. ASMFC) - Anomaly,1.1874144695000224,MA,percentage points,All
+1977,Managed species mean (incl. ASMFC) - Anomaly,-2.418256996668592,MA,percentage points,All
+1978,Managed species mean (incl. ASMFC) - Anomaly,-1.8604174117603058,MA,percentage points,All
+1979,Managed species mean (incl. ASMFC) - Anomaly,-2.5960276843561134,MA,percentage points,All
+1980,Managed species mean (incl. ASMFC) - Anomaly,-4.454437774175504,MA,percentage points,All
+1981,Managed species mean (incl. ASMFC) - Anomaly,-2.798553938882355,MA,percentage points,All
+1982,Managed species mean (incl. ASMFC) - Anomaly,-2.8564172853111045,MA,percentage points,All
+1983,Managed species mean (incl. ASMFC) - Anomaly,0.036534285736248506,MA,percentage points,All
+1984,Managed species mean (incl. ASMFC) - Anomaly,0.10107521352296844,MA,percentage points,All
+1985,Managed species mean (incl. ASMFC) - Anomaly,0.39185812420019017,MA,percentage points,All
+1986,Managed species mean (incl. ASMFC) - Anomaly,0.6559599428480958,MA,percentage points,All
+1987,Managed species mean (incl. ASMFC) - Anomaly,-1.5658718292273806,MA,percentage points,All
+1988,Managed species mean (incl. ASMFC) - Anomaly,1.510382098237491,MA,percentage points,All
+1989,Managed species mean (incl. ASMFC) - Anomaly,-0.389719994893031,MA,percentage points,All
+1990,Managed species mean (incl. ASMFC) - Anomaly,3.285018569966609,MA,percentage points,All
+1991,Managed species mean (incl. ASMFC) - Anomaly,0.31382375077487135,MA,percentage points,All
+1992,Managed species mean (incl. ASMFC) - Anomaly,-0.5236217549187905,MA,percentage points,All
+1993,Managed species mean (incl. ASMFC) - Anomaly,-1.455483879522136,MA,percentage points,All
+1994,Managed species mean (incl. ASMFC) - Anomaly,1.365525332360475,MA,percentage points,All
+1995,Managed species mean (incl. ASMFC) - Anomaly,0.5908180291177225,MA,percentage points,All
+1996,Managed species mean (incl. ASMFC) - Anomaly,-0.01743864222185243,MA,percentage points,All
+1997,Managed species mean (incl. ASMFC) - Anomaly,-0.7597684959016018,MA,percentage points,All
+1998,Managed species mean (incl. ASMFC) - Anomaly,-2.394030297448975,MA,percentage points,All
+1999,Managed species mean (incl. ASMFC) - Anomaly,0.5604430478982936,MA,percentage points,All
+2000,Managed species mean (incl. ASMFC) - Anomaly,3.1861160749022344,MA,percentage points,All
+2001,Managed species mean (incl. ASMFC) - Anomaly,-0.11035308208220007,MA,percentage points,All
+2002,Managed species mean (incl. ASMFC) - Anomaly,1.0650811581443405,MA,percentage points,All
+2003,Managed species mean (incl. ASMFC) - Anomaly,-0.5514398071334963,MA,percentage points,All
+2004,Managed species mean (incl. ASMFC) - Anomaly,-4.049578942827697,MA,percentage points,All
+2005,Managed species mean (incl. ASMFC) - Anomaly,0.0032409015456651424,MA,percentage points,All
+2006,Managed species mean (incl. ASMFC) - Anomaly,2.8947749359916615,MA,percentage points,All
+2007,Managed species mean (incl. ASMFC) - Anomaly,-2.3117092824829717,MA,percentage points,All
+2008,Managed species mean (incl. ASMFC) - Anomaly,-0.6561864478502102,MA,percentage points,All
+2009,Managed species mean (incl. ASMFC) - Anomaly,-2.4875554469546146,MA,percentage points,All
+2010,Managed species mean (incl. ASMFC) - Anomaly,-0.5024504289844112,MA,percentage points,All
+2011,Managed species mean (incl. ASMFC) - Anomaly,4.670974152513587,MA,percentage points,All
+2012,Managed species mean (incl. ASMFC) - Anomaly,1.609363960329437,MA,percentage points,All
+2013,Managed species mean (incl. ASMFC) - Anomaly,0.5686472027388305,MA,percentage points,All
+2014,Managed species mean (incl. ASMFC) - Anomaly,0.04577107846211037,MA,percentage points,All
+2015,Managed species mean (incl. ASMFC) - Anomaly,0.3525508539927329,MA,percentage points,All
+2016,Managed species mean (incl. ASMFC) - Anomaly,0.24855135750254487,MA,percentage points,All
+2017,Managed species mean (incl. ASMFC) - Anomaly,0.566955606997483,MA,percentage points,All
+2018,Managed species mean (incl. ASMFC) - Anomaly,1.520203920729133,MA,percentage points,All
+2019,Managed species mean (incl. ASMFC) - Anomaly,0.9409092725781218,MA,percentage points,All
+2020,Managed species mean (incl. ASMFC) - Anomaly,5.821203505015234,MA,percentage points,All
+2021,Managed species mean (incl. ASMFC) - Anomaly,-0.010670509198985823,MA,percentage points,All
+2022,Managed species mean (incl. ASMFC) - Anomaly,3.499744737464678,MA,percentage points,All
+2023,Managed species mean (incl. ASMFC) - Anomaly,6.22998813228323,MA,percentage points,All
+2024,Managed species mean (incl. ASMFC) - Anomaly,2.521942220298791,MA,percentage points,All
+2025,Managed species mean (incl. ASMFC) - Anomaly,3.5488671305327517,MA,percentage points,All
 1959,Managed species mean - Anomaly,-3.1837248840637544,MA,percentage points,Federal
 1960,Managed species mean - Anomaly,-6.7136691179323424,MA,percentage points,Federal
 1961,Managed species mean - Anomaly,-6.476164327251022,MA,percentage points,Federal
@@ -1473,73 +2277,877 @@ Time,Var,Value,EPU,Units,Manager
 2023,Summer Flounder - Percent suitable,95.00864109654393,MA,percent,MAFMC
 2024,Summer Flounder - Percent suitable,94.31155544591827,MA,percent,MAFMC
 2025,Summer Flounder - Percent suitable,92.89434535362852,MA,percent,MAFMC
-1959,Managed species mean (incl. ASMFC) - Anomaly,4.85603313021097,NE,percentage points,All
-1960,Managed species mean (incl. ASMFC) - Anomaly,-0.19568684734303451,NE,percentage points,All
-1961,Managed species mean (incl. ASMFC) - Anomaly,2.542106876294307,NE,percentage points,All
-1962,Managed species mean (incl. ASMFC) - Anomaly,-1.317442115956948,NE,percentage points,All
-1963,Managed species mean (incl. ASMFC) - Anomaly,0.6229404805550187,NE,percentage points,All
-1964,Managed species mean (incl. ASMFC) - Anomaly,4.980543310390693,NE,percentage points,All
-1965,Managed species mean (incl. ASMFC) - Anomaly,8.563036624177212,NE,percentage points,All
-1966,Managed species mean (incl. ASMFC) - Anomaly,9.181310743256658,NE,percentage points,All
-1967,Managed species mean (incl. ASMFC) - Anomaly,7.614451231610424,NE,percentage points,All
-1968,Managed species mean (incl. ASMFC) - Anomaly,6.151495159784044,NE,percentage points,All
-1969,Managed species mean (incl. ASMFC) - Anomaly,-3.7412143746624587,NE,percentage points,All
-1970,Managed species mean (incl. ASMFC) - Anomaly,5.062957410644345,NE,percentage points,All
-1971,Managed species mean (incl. ASMFC) - Anomaly,1.2035703637308839,NE,percentage points,All
-1972,Managed species mean (incl. ASMFC) - Anomaly,0.8282731859707638,NE,percentage points,All
-1973,Managed species mean (incl. ASMFC) - Anomaly,-1.3151977382499098,NE,percentage points,All
-1974,Managed species mean (incl. ASMFC) - Anomaly,-5.087242227246047,NE,percentage points,All
-1975,Managed species mean (incl. ASMFC) - Anomaly,-6.188116972701738,NE,percentage points,All
-1976,Managed species mean (incl. ASMFC) - Anomaly,1.8241236890872745,NE,percentage points,All
-1977,Managed species mean (incl. ASMFC) - Anomaly,-2.741382562650941,NE,percentage points,All
-1978,Managed species mean (incl. ASMFC) - Anomaly,-1.5127486828623056,NE,percentage points,All
-1979,Managed species mean (incl. ASMFC) - Anomaly,4.9371072774500595,NE,percentage points,All
-1980,Managed species mean (incl. ASMFC) - Anomaly,4.065313901642796,NE,percentage points,All
-1981,Managed species mean (incl. ASMFC) - Anomaly,4.214945159553622,NE,percentage points,All
-1982,Managed species mean (incl. ASMFC) - Anomaly,-0.9284980123184736,NE,percentage points,All
-1983,Managed species mean (incl. ASMFC) - Anomaly,0.21091330489752677,NE,percentage points,All
-1984,Managed species mean (incl. ASMFC) - Anomaly,3.853765428878966,NE,percentage points,All
-1985,Managed species mean (incl. ASMFC) - Anomaly,-8.164633114205756,NE,percentage points,All
-1986,Managed species mean (incl. ASMFC) - Anomaly,-7.321540181538997,NE,percentage points,All
-1987,Managed species mean (incl. ASMFC) - Anomaly,1.4952035045207204,NE,percentage points,All
-1988,Managed species mean (incl. ASMFC) - Anomaly,4.280508334236342,NE,percentage points,All
-1989,Managed species mean (incl. ASMFC) - Anomaly,-1.2936320559100052,NE,percentage points,All
-1990,Managed species mean (incl. ASMFC) - Anomaly,1.7575759837036948,NE,percentage points,All
-1991,Managed species mean (incl. ASMFC) - Anomaly,-6.966692695647874,NE,percentage points,All
-1992,Managed species mean (incl. ASMFC) - Anomaly,2.6848303385456482,NE,percentage points,All
-1993,Managed species mean (incl. ASMFC) - Anomaly,1.7624230341197267,NE,percentage points,All
-1994,Managed species mean (incl. ASMFC) - Anomaly,-2.9013533963425266,NE,percentage points,All
-1995,Managed species mean (incl. ASMFC) - Anomaly,-4.579209110899718,NE,percentage points,All
-1996,Managed species mean (incl. ASMFC) - Anomaly,11.32089941760806,NE,percentage points,All
-1997,Managed species mean (incl. ASMFC) - Anomaly,2.1439601324662187,NE,percentage points,All
-1998,Managed species mean (incl. ASMFC) - Anomaly,10.611009828959746,NE,percentage points,All
-1999,Managed species mean (incl. ASMFC) - Anomaly,-13.750637294435835,NE,percentage points,All
-2000,Managed species mean (incl. ASMFC) - Anomaly,2.33218213248343,NE,percentage points,All
-2001,Managed species mean (incl. ASMFC) - Anomaly,-3.836202064862173,NE,percentage points,All
-2002,Managed species mean (incl. ASMFC) - Anomaly,-5.652616158427797,NE,percentage points,All
-2003,Managed species mean (incl. ASMFC) - Anomaly,2.9206668359038486,NE,percentage points,All
-2004,Managed species mean (incl. ASMFC) - Anomaly,6.624049289682018,NE,percentage points,All
-2005,Managed species mean (incl. ASMFC) - Anomaly,4.693071430663934,NE,percentage points,All
-2006,Managed species mean (incl. ASMFC) - Anomaly,-1.3793559067837868,NE,percentage points,All
-2007,Managed species mean (incl. ASMFC) - Anomaly,9.671123980321696,NE,percentage points,All
-2008,Managed species mean (incl. ASMFC) - Anomaly,2.782039767969683,NE,percentage points,All
-2009,Managed species mean (incl. ASMFC) - Anomaly,-9.190699151214417,NE,percentage points,All
-2010,Managed species mean (incl. ASMFC) - Anomaly,-1.304494679500363,NE,percentage points,All
-2011,Managed species mean (incl. ASMFC) - Anomaly,-1.874658922873541,NE,percentage points,All
-2012,Managed species mean (incl. ASMFC) - Anomaly,-10.768157797537786,NE,percentage points,All
-2013,Managed species mean (incl. ASMFC) - Anomaly,-15.281106074498592,NE,percentage points,All
-2014,Managed species mean (incl. ASMFC) - Anomaly,-18.586748777963567,NE,percentage points,All
-2015,Managed species mean (incl. ASMFC) - Anomaly,-17.400607256470316,NE,percentage points,All
-2016,Managed species mean (incl. ASMFC) - Anomaly,-18.374056360410684,NE,percentage points,All
-2017,Managed species mean (incl. ASMFC) - Anomaly,-10.77872428055488,NE,percentage points,All
-2018,Managed species mean (incl. ASMFC) - Anomaly,-6.960860387461911,NE,percentage points,All
-2019,Managed species mean (incl. ASMFC) - Anomaly,-21.78955703958944,NE,percentage points,All
-2020,Managed species mean (incl. ASMFC) - Anomaly,-7.613696502485813,NE,percentage points,All
-2021,Managed species mean (incl. ASMFC) - Anomaly,-18.32228047856726,NE,percentage points,All
-2022,Managed species mean (incl. ASMFC) - Anomaly,-12.019798349339162,NE,percentage points,All
-2023,Managed species mean (incl. ASMFC) - Anomaly,-1.655364882143231,NE,percentage points,All
-2024,Managed species mean (incl. ASMFC) - Anomaly,2.5562140147004944,NE,percentage points,All
-2025,Managed species mean (incl. ASMFC) - Anomaly,2.1944819450550246,NE,percentage points,All
+1959,Alewife - Anomaly,7.259902770913072,NE,percentage points,ASMFC
+1960,Alewife - Anomaly,3.536719468869933,NE,percentage points,ASMFC
+1961,Alewife - Anomaly,10.257377314084934,NE,percentage points,ASMFC
+1962,Alewife - Anomaly,4.0410737496259515,NE,percentage points,ASMFC
+1963,Alewife - Anomaly,3.2535769263230634,NE,percentage points,ASMFC
+1964,Alewife - Anomaly,9.368665852856125,NE,percentage points,ASMFC
+1965,Alewife - Anomaly,15.287538054923871,NE,percentage points,ASMFC
+1966,Alewife - Anomaly,14.775426037193455,NE,percentage points,ASMFC
+1967,Alewife - Anomaly,11.109102302999787,NE,percentage points,ASMFC
+1968,Alewife - Anomaly,13.34102781058074,NE,percentage points,ASMFC
+1969,Alewife - Anomaly,-4.274147275999006,NE,percentage points,ASMFC
+1970,Alewife - Anomaly,6.680052411624786,NE,percentage points,ASMFC
+1971,Alewife - Anomaly,-0.6854822613873921,NE,percentage points,ASMFC
+1972,Alewife - Anomaly,-0.7244679526914695,NE,percentage points,ASMFC
+1973,Alewife - Anomaly,-2.583158308431095,NE,percentage points,ASMFC
+1974,Alewife - Anomaly,-10.084136875658515,NE,percentage points,ASMFC
+1975,Alewife - Anomaly,-8.05698905986685,NE,percentage points,ASMFC
+1976,Alewife - Anomaly,0.1574653695503514,NE,percentage points,ASMFC
+1977,Alewife - Anomaly,-5.532765763509197,NE,percentage points,ASMFC
+1978,Alewife - Anomaly,-2.513686213286718,NE,percentage points,ASMFC
+1979,Alewife - Anomaly,5.391135492039666,NE,percentage points,ASMFC
+1980,Alewife - Anomaly,3.928737567697979,NE,percentage points,ASMFC
+1981,Alewife - Anomaly,3.566417535723147,NE,percentage points,ASMFC
+1982,Alewife - Anomaly,-0.8191564689774111,NE,percentage points,ASMFC
+1983,Alewife - Anomaly,0.23753204024741592,NE,percentage points,ASMFC
+1984,Alewife - Anomaly,4.391284706295295,NE,percentage points,ASMFC
+1985,Alewife - Anomaly,-8.94101459026389,NE,percentage points,ASMFC
+1986,Alewife - Anomaly,-7.690889037913635,NE,percentage points,ASMFC
+1987,Alewife - Anomaly,3.784194133995939,NE,percentage points,ASMFC
+1988,Alewife - Anomaly,4.598896850373052,NE,percentage points,ASMFC
+1989,Alewife - Anomaly,-1.3685154221166158,NE,percentage points,ASMFC
+1990,Alewife - Anomaly,5.4355986128377225,NE,percentage points,ASMFC
+1991,Alewife - Anomaly,-8.250519985185932,NE,percentage points,ASMFC
+1992,Alewife - Anomaly,3.507290039197386,NE,percentage points,ASMFC
+1993,Alewife - Anomaly,-1.936009628989268,NE,percentage points,ASMFC
+1994,Alewife - Anomaly,-9.308342889912325,NE,percentage points,ASMFC
+1995,Alewife - Anomaly,-7.397335861120659,NE,percentage points,ASMFC
+1996,Alewife - Anomaly,20.265092987227717,NE,percentage points,ASMFC
+1997,Alewife - Anomaly,-2.5190517855268837,NE,percentage points,ASMFC
+1998,Alewife - Anomaly,16.080959377020662,NE,percentage points,ASMFC
+1999,Alewife - Anomaly,-12.389611609368295,NE,percentage points,ASMFC
+2000,Alewife - Anomaly,-0.01981523305130395,NE,percentage points,ASMFC
+2001,Alewife - Anomaly,-7.4864097845151605,NE,percentage points,ASMFC
+2002,Alewife - Anomaly,-7.3024667728539185,NE,percentage points,ASMFC
+2003,Alewife - Anomaly,-1.7667442261021904,NE,percentage points,ASMFC
+2004,Alewife - Anomaly,12.599106114909304,NE,percentage points,ASMFC
+2005,Alewife - Anomaly,3.81970703931421,NE,percentage points,ASMFC
+2006,Alewife - Anomaly,-4.6275622104683976,NE,percentage points,ASMFC
+2007,Alewife - Anomaly,17.840393111212194,NE,percentage points,ASMFC
+2008,Alewife - Anomaly,4.348668553094669,NE,percentage points,ASMFC
+2009,Alewife - Anomaly,-8.589355870003523,NE,percentage points,ASMFC
+2010,Alewife - Anomaly,-6.668143075566789,NE,percentage points,ASMFC
+2011,Alewife - Anomaly,0.17222088621045373,NE,percentage points,ASMFC
+2012,Alewife - Anomaly,-10.056812039800207,NE,percentage points,ASMFC
+2013,Alewife - Anomaly,-12.760242455255977,NE,percentage points,ASMFC
+2014,Alewife - Anomaly,-11.914746890664517,NE,percentage points,ASMFC
+2015,Alewife - Anomaly,-11.503823922395526,NE,percentage points,ASMFC
+2016,Alewife - Anomaly,-13.386299178788867,NE,percentage points,ASMFC
+2017,Alewife - Anomaly,-10.245301305868956,NE,percentage points,ASMFC
+2018,Alewife - Anomaly,-5.2318684006223535,NE,percentage points,ASMFC
+2019,Alewife - Anomaly,-5.4397225664357265,NE,percentage points,ASMFC
+2020,Alewife - Anomaly,-5.215884604359196,NE,percentage points,ASMFC
+2021,Alewife - Anomaly,-14.23107084764736,NE,percentage points,ASMFC
+2022,Alewife - Anomaly,-11.57145019566353,NE,percentage points,ASMFC
+2023,Alewife - Anomaly,4.7225734832234565,NE,percentage points,ASMFC
+2024,Alewife - Anomaly,8.276780429366,NE,percentage points,ASMFC
+2025,Alewife - Anomaly,9.685055042439515,NE,percentage points,ASMFC
+1959,Alewife - Percent suitable,75.2009324473951,NE,percent,ASMFC
+1960,Alewife - Percent suitable,71.47774914535196,NE,percent,ASMFC
+1961,Alewife - Percent suitable,78.19840699056697,NE,percent,ASMFC
+1962,Alewife - Percent suitable,71.98210342610798,NE,percent,ASMFC
+1963,Alewife - Percent suitable,71.1946066028051,NE,percent,ASMFC
+1964,Alewife - Percent suitable,77.30969552933816,NE,percent,ASMFC
+1965,Alewife - Percent suitable,83.2285677314059,NE,percent,ASMFC
+1966,Alewife - Percent suitable,82.71645571367549,NE,percent,ASMFC
+1967,Alewife - Percent suitable,79.05013197948182,NE,percent,ASMFC
+1968,Alewife - Percent suitable,81.28205748706277,NE,percent,ASMFC
+1969,Alewife - Percent suitable,63.666882400483026,NE,percent,ASMFC
+1970,Alewife - Percent suitable,74.62108208810682,NE,percent,ASMFC
+1971,Alewife - Percent suitable,67.25554741509464,NE,percent,ASMFC
+1972,Alewife - Percent suitable,67.21656172379056,NE,percent,ASMFC
+1973,Alewife - Percent suitable,65.35787136805094,NE,percent,ASMFC
+1974,Alewife - Percent suitable,57.856892800823516,NE,percent,ASMFC
+1975,Alewife - Percent suitable,59.88404061661518,NE,percent,ASMFC
+1976,Alewife - Percent suitable,68.09849504603238,NE,percent,ASMFC
+1977,Alewife - Percent suitable,62.408263912972835,NE,percent,ASMFC
+1978,Alewife - Percent suitable,65.42734346319531,NE,percent,ASMFC
+1979,Alewife - Percent suitable,73.3321651685217,NE,percent,ASMFC
+1980,Alewife - Percent suitable,71.86976724418001,NE,percent,ASMFC
+1981,Alewife - Percent suitable,71.50744721220518,NE,percent,ASMFC
+1982,Alewife - Percent suitable,67.12187320750462,NE,percent,ASMFC
+1983,Alewife - Percent suitable,68.17856171672945,NE,percent,ASMFC
+1984,Alewife - Percent suitable,72.33231438277733,NE,percent,ASMFC
+1985,Alewife - Percent suitable,59.00001508621814,NE,percent,ASMFC
+1986,Alewife - Percent suitable,60.250140638568396,NE,percent,ASMFC
+1987,Alewife - Percent suitable,71.72522381047797,NE,percent,ASMFC
+1988,Alewife - Percent suitable,72.53992652685508,NE,percent,ASMFC
+1989,Alewife - Percent suitable,66.57251425436542,NE,percent,ASMFC
+1990,Alewife - Percent suitable,73.37662828931975,NE,percent,ASMFC
+1991,Alewife - Percent suitable,59.6905096912961,NE,percent,ASMFC
+1992,Alewife - Percent suitable,71.44831971567942,NE,percent,ASMFC
+1993,Alewife - Percent suitable,66.00502004749276,NE,percent,ASMFC
+1994,Alewife - Percent suitable,58.63268678656971,NE,percent,ASMFC
+1995,Alewife - Percent suitable,60.54369381536137,NE,percent,ASMFC
+1996,Alewife - Percent suitable,88.20612266370975,NE,percent,ASMFC
+1997,Alewife - Percent suitable,65.42197789095515,NE,percent,ASMFC
+1998,Alewife - Percent suitable,84.0219890535027,NE,percent,ASMFC
+1999,Alewife - Percent suitable,55.55141806711374,NE,percent,ASMFC
+2000,Alewife - Percent suitable,67.92121444343073,NE,percent,ASMFC
+2001,Alewife - Percent suitable,60.45461989196687,NE,percent,ASMFC
+2002,Alewife - Percent suitable,60.63856290362811,NE,percent,ASMFC
+2003,Alewife - Percent suitable,66.17428545037984,NE,percent,ASMFC
+2004,Alewife - Percent suitable,80.54013579139134,NE,percent,ASMFC
+2005,Alewife - Percent suitable,71.76073671579624,NE,percent,ASMFC
+2006,Alewife - Percent suitable,63.313467466013634,NE,percent,ASMFC
+2007,Alewife - Percent suitable,85.78142278769423,NE,percent,ASMFC
+2008,Alewife - Percent suitable,72.2896982295767,NE,percent,ASMFC
+2009,Alewife - Percent suitable,59.35167380647851,NE,percent,ASMFC
+2010,Alewife - Percent suitable,61.27288660091524,NE,percent,ASMFC
+2011,Alewife - Percent suitable,68.11325056269249,NE,percent,ASMFC
+2012,Alewife - Percent suitable,57.884217636681825,NE,percent,ASMFC
+2013,Alewife - Percent suitable,55.180787221226055,NE,percent,ASMFC
+2014,Alewife - Percent suitable,56.026282785817514,NE,percent,ASMFC
+2015,Alewife - Percent suitable,56.437205754086506,NE,percent,ASMFC
+2016,Alewife - Percent suitable,54.554730497693164,NE,percent,ASMFC
+2017,Alewife - Percent suitable,57.695728370613075,NE,percent,ASMFC
+2018,Alewife - Percent suitable,62.70916127585968,NE,percent,ASMFC
+2019,Alewife - Percent suitable,62.501307110046305,NE,percent,ASMFC
+2020,Alewife - Percent suitable,62.725145072122835,NE,percent,ASMFC
+2021,Alewife - Percent suitable,53.70995882883467,NE,percent,ASMFC
+2022,Alewife - Percent suitable,56.3695794808185,NE,percent,ASMFC
+2023,Alewife - Percent suitable,72.66360315970549,NE,percent,ASMFC
+2024,Alewife - Percent suitable,76.21781010584803,NE,percent,ASMFC
+2025,Alewife - Percent suitable,77.62608471892155,NE,percent,ASMFC
+1959,American Shad - Anomaly,5.125151063340681,NE,percentage points,ASMFC
+1960,American Shad - Anomaly,-3.211483548967337,NE,percentage points,ASMFC
+1961,American Shad - Anomaly,2.371283208570617,NE,percentage points,ASMFC
+1962,American Shad - Anomaly,-4.309543734122059,NE,percentage points,ASMFC
+1963,American Shad - Anomaly,-1.302177915267535,NE,percentage points,ASMFC
+1964,American Shad - Anomaly,3.062749430544386,NE,percentage points,ASMFC
+1965,American Shad - Anomaly,7.984104423007963,NE,percentage points,ASMFC
+1966,American Shad - Anomaly,11.578041048004067,NE,percentage points,ASMFC
+1967,American Shad - Anomaly,8.820285242797539,NE,percentage points,ASMFC
+1968,American Shad - Anomaly,9.214068112820883,NE,percentage points,ASMFC
+1969,American Shad - Anomaly,-10.906999439563734,NE,percentage points,ASMFC
+1970,American Shad - Anomaly,9.085369100528354,NE,percentage points,ASMFC
+1971,American Shad - Anomaly,-1.1794438306925343,NE,percentage points,ASMFC
+1972,American Shad - Anomaly,-6.050704946478021,NE,percentage points,ASMFC
+1973,American Shad - Anomaly,-8.257938080916844,NE,percentage points,ASMFC
+1974,American Shad - Anomaly,-7.039499451112107,NE,percentage points,ASMFC
+1975,American Shad - Anomaly,-8.49888522697853,NE,percentage points,ASMFC
+1976,American Shad - Anomaly,6.638457459665872,NE,percentage points,ASMFC
+1977,American Shad - Anomaly,-5.69001942989658,NE,percentage points,ASMFC
+1978,American Shad - Anomaly,-3.0388818830088553,NE,percentage points,ASMFC
+1979,American Shad - Anomaly,3.3788439636581984,NE,percentage points,ASMFC
+1980,American Shad - Anomaly,6.144364428037505,NE,percentage points,ASMFC
+1981,American Shad - Anomaly,3.701864560968403,NE,percentage points,ASMFC
+1982,American Shad - Anomaly,-5.877490099326366,NE,percentage points,ASMFC
+1983,American Shad - Anomaly,-4.370380149916059,NE,percentage points,ASMFC
+1984,American Shad - Anomaly,4.245456702921544,NE,percentage points,ASMFC
+1985,American Shad - Anomaly,-9.697194728157683,NE,percentage points,ASMFC
+1986,American Shad - Anomaly,-10.50041243335879,NE,percentage points,ASMFC
+1987,American Shad - Anomaly,-1.5746748777346653,NE,percentage points,ASMFC
+1988,American Shad - Anomaly,3.3161806767162005,NE,percentage points,ASMFC
+1989,American Shad - Anomaly,-3.0787345728836613,NE,percentage points,ASMFC
+1990,American Shad - Anomaly,5.783290794214508,NE,percentage points,ASMFC
+1991,American Shad - Anomaly,-2.878229704832364,NE,percentage points,ASMFC
+1992,American Shad - Anomaly,2.347654829396859,NE,percentage points,ASMFC
+1993,American Shad - Anomaly,5.3248835299302755,NE,percentage points,ASMFC
+1994,American Shad - Anomaly,-8.456538649502505,NE,percentage points,ASMFC
+1995,American Shad - Anomaly,-6.860735842096588,NE,percentage points,ASMFC
+1996,American Shad - Anomaly,14.29241413692904,NE,percentage points,ASMFC
+1997,American Shad - Anomaly,-3.648711824314887,NE,percentage points,ASMFC
+1998,American Shad - Anomaly,15.026601662575928,NE,percentage points,ASMFC
+1999,American Shad - Anomaly,-11.982688165897102,NE,percentage points,ASMFC
+2000,American Shad - Anomaly,5.7105385011678464,NE,percentage points,ASMFC
+2001,American Shad - Anomaly,-9.575445285660265,NE,percentage points,ASMFC
+2002,American Shad - Anomaly,-2.4615868307619593,NE,percentage points,ASMFC
+2003,American Shad - Anomaly,5.34802483858212,NE,percentage points,ASMFC
+2004,American Shad - Anomaly,9.075834735811796,NE,percentage points,ASMFC
+2005,American Shad - Anomaly,6.015456999330723,NE,percentage points,ASMFC
+2006,American Shad - Anomaly,-5.848283086032708,NE,percentage points,ASMFC
+2007,American Shad - Anomaly,14.815403339780133,NE,percentage points,ASMFC
+2008,American Shad - Anomaly,7.3789646983437365,NE,percentage points,ASMFC
+2009,American Shad - Anomaly,-7.544013734821519,NE,percentage points,ASMFC
+2010,American Shad - Anomaly,-4.1018238291534885,NE,percentage points,ASMFC
+2011,American Shad - Anomaly,-0.22376163125024107,NE,percentage points,ASMFC
+2012,American Shad - Anomaly,-2.840229294101121,NE,percentage points,ASMFC
+2013,American Shad - Anomaly,-11.366319886758944,NE,percentage points,ASMFC
+2014,American Shad - Anomaly,-8.284967318552106,NE,percentage points,ASMFC
+2015,American Shad - Anomaly,-13.704071265705196,NE,percentage points,ASMFC
+2016,American Shad - Anomaly,-12.161943836495297,NE,percentage points,ASMFC
+2017,American Shad - Anomaly,-8.750245937174782,NE,percentage points,ASMFC
+2018,American Shad - Anomaly,-0.5728547342263113,NE,percentage points,ASMFC
+2019,American Shad - Anomaly,-14.398440685616976,NE,percentage points,ASMFC
+2020,American Shad - Anomaly,6.132081797213516,NE,percentage points,ASMFC
+2021,American Shad - Anomaly,-14.978080742379362,NE,percentage points,ASMFC
+2022,American Shad - Anomaly,-9.56916338643957,NE,percentage points,ASMFC
+2023,American Shad - Anomaly,2.4865279393531665,NE,percentage points,ASMFC
+2024,American Shad - Anomaly,4.723795175977116,NE,percentage points,ASMFC
+2025,American Shad - Anomaly,7.425655106706756,NE,percentage points,ASMFC
+1959,American Shad - Percent suitable,88.06911828076436,NE,percent,ASMFC
+1960,American Shad - Percent suitable,79.73248366845634,NE,percent,ASMFC
+1961,American Shad - Percent suitable,85.3152504259943,NE,percent,ASMFC
+1962,American Shad - Percent suitable,78.63442348330162,NE,percent,ASMFC
+1963,American Shad - Percent suitable,81.64178930215614,NE,percent,ASMFC
+1964,American Shad - Percent suitable,86.00671664796806,NE,percent,ASMFC
+1965,American Shad - Percent suitable,90.92807164043164,NE,percent,ASMFC
+1966,American Shad - Percent suitable,94.52200826542774,NE,percent,ASMFC
+1967,American Shad - Percent suitable,91.76425246022121,NE,percent,ASMFC
+1968,American Shad - Percent suitable,92.15803533024456,NE,percent,ASMFC
+1969,American Shad - Percent suitable,72.03696777785994,NE,percent,ASMFC
+1970,American Shad - Percent suitable,92.02933631795203,NE,percent,ASMFC
+1971,American Shad - Percent suitable,81.76452338673114,NE,percent,ASMFC
+1972,American Shad - Percent suitable,76.89326227094566,NE,percent,ASMFC
+1973,American Shad - Percent suitable,74.68602913650683,NE,percent,ASMFC
+1974,American Shad - Percent suitable,75.90446776631157,NE,percent,ASMFC
+1975,American Shad - Percent suitable,74.44508199044515,NE,percent,ASMFC
+1976,American Shad - Percent suitable,89.58242467708955,NE,percent,ASMFC
+1977,American Shad - Percent suitable,77.2539477875271,NE,percent,ASMFC
+1978,American Shad - Percent suitable,79.90508533441482,NE,percent,ASMFC
+1979,American Shad - Percent suitable,86.32281118108187,NE,percent,ASMFC
+1980,American Shad - Percent suitable,89.08833164546118,NE,percent,ASMFC
+1981,American Shad - Percent suitable,86.64583177839208,NE,percent,ASMFC
+1982,American Shad - Percent suitable,77.06647711809731,NE,percent,ASMFC
+1983,American Shad - Percent suitable,78.57358706750762,NE,percent,ASMFC
+1984,American Shad - Percent suitable,87.18942392034522,NE,percent,ASMFC
+1985,American Shad - Percent suitable,73.246772489266,NE,percent,ASMFC
+1986,American Shad - Percent suitable,72.44355478406489,NE,percent,ASMFC
+1987,American Shad - Percent suitable,81.36929233968901,NE,percent,ASMFC
+1988,American Shad - Percent suitable,86.26014789413988,NE,percent,ASMFC
+1989,American Shad - Percent suitable,79.86523264454001,NE,percent,ASMFC
+1990,American Shad - Percent suitable,88.72725801163818,NE,percent,ASMFC
+1991,American Shad - Percent suitable,80.06573751259131,NE,percent,ASMFC
+1992,American Shad - Percent suitable,85.29162204682054,NE,percent,ASMFC
+1993,American Shad - Percent suitable,88.26885074735395,NE,percent,ASMFC
+1994,American Shad - Percent suitable,74.48742856792117,NE,percent,ASMFC
+1995,American Shad - Percent suitable,76.08323137532709,NE,percent,ASMFC
+1996,American Shad - Percent suitable,97.23638135435272,NE,percent,ASMFC
+1997,American Shad - Percent suitable,79.29525539310879,NE,percent,ASMFC
+1998,American Shad - Percent suitable,97.9705688799996,NE,percent,ASMFC
+1999,American Shad - Percent suitable,70.96127905152657,NE,percent,ASMFC
+2000,American Shad - Percent suitable,88.65450571859152,NE,percent,ASMFC
+2001,American Shad - Percent suitable,73.36852193176341,NE,percent,ASMFC
+2002,American Shad - Percent suitable,80.48238038666172,NE,percent,ASMFC
+2003,American Shad - Percent suitable,88.2919920560058,NE,percent,ASMFC
+2004,American Shad - Percent suitable,92.01980195323547,NE,percent,ASMFC
+2005,American Shad - Percent suitable,88.9594242167544,NE,percent,ASMFC
+2006,American Shad - Percent suitable,77.09568413139097,NE,percent,ASMFC
+2007,American Shad - Percent suitable,97.75937055720381,NE,percent,ASMFC
+2008,American Shad - Percent suitable,90.32293191576741,NE,percent,ASMFC
+2009,American Shad - Percent suitable,75.39995348260216,NE,percent,ASMFC
+2010,American Shad - Percent suitable,78.84214338827019,NE,percent,ASMFC
+2011,American Shad - Percent suitable,82.72020558617344,NE,percent,ASMFC
+2012,American Shad - Percent suitable,80.10373792332256,NE,percent,ASMFC
+2013,American Shad - Percent suitable,71.57764733066473,NE,percent,ASMFC
+2014,American Shad - Percent suitable,74.65899989887157,NE,percent,ASMFC
+2015,American Shad - Percent suitable,69.23989595171848,NE,percent,ASMFC
+2016,American Shad - Percent suitable,70.78202338092838,NE,percent,ASMFC
+2017,American Shad - Percent suitable,74.1937212802489,NE,percent,ASMFC
+2018,American Shad - Percent suitable,82.37111248319736,NE,percent,ASMFC
+2019,American Shad - Percent suitable,68.5455265318067,NE,percent,ASMFC
+2020,American Shad - Percent suitable,89.07604901463719,NE,percent,ASMFC
+2021,American Shad - Percent suitable,67.96588647504431,NE,percent,ASMFC
+2022,American Shad - Percent suitable,73.3748038309841,NE,percent,ASMFC
+2023,American Shad - Percent suitable,85.43049515677684,NE,percent,ASMFC
+2024,American Shad - Percent suitable,87.66776239340079,NE,percent,ASMFC
+2025,American Shad - Percent suitable,90.36962232413043,NE,percent,ASMFC
+1959,Atlantic Croaker - Anomaly,-0.700704491988347,NE,percentage points,ASMFC
+1960,Atlantic Croaker - Anomaly,2.9832556954735594,NE,percentage points,ASMFC
+1961,Atlantic Croaker - Anomaly,6.386440111922482,NE,percentage points,ASMFC
+1962,Atlantic Croaker - Anomaly,3.722477692373289,NE,percentage points,ASMFC
+1963,Atlantic Croaker - Anomaly,11.874287171805008,NE,percentage points,ASMFC
+1964,Atlantic Croaker - Anomaly,12.24160932904941,NE,percentage points,ASMFC
+1965,Atlantic Croaker - Anomaly,-30.81040994612973,NE,percentage points,ASMFC
+1966,Atlantic Croaker - Anomaly,-17.420247440771533,NE,percentage points,ASMFC
+1967,Atlantic Croaker - Anomaly,-21.397885636967388,NE,percentage points,ASMFC
+1968,Atlantic Croaker - Anomaly,-14.03632281641066,NE,percentage points,ASMFC
+1969,Atlantic Croaker - Anomaly,-11.790648479791734,NE,percentage points,ASMFC
+1970,Atlantic Croaker - Anomaly,-8.04147682704884,NE,percentage points,ASMFC
+1971,Atlantic Croaker - Anomaly,-10.173600865179445,NE,percentage points,ASMFC
+1972,Atlantic Croaker - Anomaly,-10.639507008142346,NE,percentage points,ASMFC
+1973,Atlantic Croaker - Anomaly,-10.910226964610217,NE,percentage points,ASMFC
+1974,Atlantic Croaker - Anomaly,0.6122529412015894,NE,percentage points,ASMFC
+1975,Atlantic Croaker - Anomaly,-1.239804059215686,NE,percentage points,ASMFC
+1976,Atlantic Croaker - Anomaly,-23.27541504249728,NE,percentage points,ASMFC
+1977,Atlantic Croaker - Anomaly,-10.852126378537378,NE,percentage points,ASMFC
+1978,Atlantic Croaker - Anomaly,-0.2247159329847932,NE,percentage points,ASMFC
+1979,Atlantic Croaker - Anomaly,-11.19888698262897,NE,percentage points,ASMFC
+1980,Atlantic Croaker - Anomaly,-30.96449485001795,NE,percentage points,ASMFC
+1981,Atlantic Croaker - Anomaly,-21.334803546354728,NE,percentage points,ASMFC
+1982,Atlantic Croaker - Anomaly,-2.2337017670830335,NE,percentage points,ASMFC
+1983,Atlantic Croaker - Anomaly,4.712276274500425,NE,percentage points,ASMFC
+1984,Atlantic Croaker - Anomaly,-10.705823622556785,NE,percentage points,ASMFC
+1985,Atlantic Croaker - Anomaly,7.728464602181475,NE,percentage points,ASMFC
+1986,Atlantic Croaker - Anomaly,9.972568207166262,NE,percentage points,ASMFC
+1987,Atlantic Croaker - Anomaly,-6.3094639629782705,NE,percentage points,ASMFC
+1988,Atlantic Croaker - Anomaly,0.2870593217435129,NE,percentage points,ASMFC
+1989,Atlantic Croaker - Anomaly,-0.5195397994431517,NE,percentage points,ASMFC
+1990,Atlantic Croaker - Anomaly,3.461708299036374,NE,percentage points,ASMFC
+1991,Atlantic Croaker - Anomaly,2.641025114302977,NE,percentage points,ASMFC
+1992,Atlantic Croaker - Anomaly,3.2736686843241642,NE,percentage points,ASMFC
+1993,Atlantic Croaker - Anomaly,-16.158834486087194,NE,percentage points,ASMFC
+1994,Atlantic Croaker - Anomaly,0.4048496568229467,NE,percentage points,ASMFC
+1995,Atlantic Croaker - Anomaly,9.822492813398497,NE,percentage points,ASMFC
+1996,Atlantic Croaker - Anomaly,-18.96962224947947,NE,percentage points,ASMFC
+1997,Atlantic Croaker - Anomaly,-11.21524077377493,NE,percentage points,ASMFC
+1998,Atlantic Croaker - Anomaly,-15.39857081507229,NE,percentage points,ASMFC
+1999,Atlantic Croaker - Anomaly,22.409387814029998,NE,percentage points,ASMFC
+2000,Atlantic Croaker - Anomaly,-0.31546922555155277,NE,percentage points,ASMFC
+2001,Atlantic Croaker - Anomaly,10.13128669532243,NE,percentage points,ASMFC
+2002,Atlantic Croaker - Anomaly,9.386656492589438,NE,percentage points,ASMFC
+2003,Atlantic Croaker - Anomaly,-8.734512689849922,NE,percentage points,ASMFC
+2004,Atlantic Croaker - Anomaly,-9.838653773743971,NE,percentage points,ASMFC
+2005,Atlantic Croaker - Anomaly,-6.876953306839297,NE,percentage points,ASMFC
+2006,Atlantic Croaker - Anomaly,10.511236593302868,NE,percentage points,ASMFC
+2007,Atlantic Croaker - Anomaly,-10.27152437492424,NE,percentage points,ASMFC
+2008,Atlantic Croaker - Anomaly,1.1814113022326467,NE,percentage points,ASMFC
+2009,Atlantic Croaker - Anomaly,11.782911101605634,NE,percentage points,ASMFC
+2010,Atlantic Croaker - Anomaly,-8.623530122401277,NE,percentage points,ASMFC
+2011,Atlantic Croaker - Anomaly,18.464437997225545,NE,percentage points,ASMFC
+2012,Atlantic Croaker - Anomaly,1.443249499483187,NE,percentage points,ASMFC
+2013,Atlantic Croaker - Anomaly,-1.503246422293543,NE,percentage points,ASMFC
+2014,Atlantic Croaker - Anomaly,19.648204914388813,NE,percentage points,ASMFC
+2015,Atlantic Croaker - Anomaly,20.626847203903452,NE,percentage points,ASMFC
+2016,Atlantic Croaker - Anomaly,8.268349391545016,NE,percentage points,ASMFC
+2017,Atlantic Croaker - Anomaly,8.82042609964489,NE,percentage points,ASMFC
+2018,Atlantic Croaker - Anomaly,1.4755373164632033,NE,percentage points,ASMFC
+2019,Atlantic Croaker - Anomaly,17.206418179133507,NE,percentage points,ASMFC
+2020,Atlantic Croaker - Anomaly,13.246887229010412,NE,percentage points,ASMFC
+2021,Atlantic Croaker - Anomaly,6.164641008941885,NE,percentage points,ASMFC
+2022,Atlantic Croaker - Anomaly,12.821957078910913,NE,percentage points,ASMFC
+2023,Atlantic Croaker - Anomaly,13.65750795820037,NE,percentage points,ASMFC
+2024,Atlantic Croaker - Anomaly,7.288214220618073,NE,percentage points,ASMFC
+2025,Atlantic Croaker - Anomaly,15.814628932703954,NE,percentage points,ASMFC
+1959,Atlantic Croaker - Percent suitable,72.13447508620627,NE,percent,ASMFC
+1960,Atlantic Croaker - Percent suitable,75.81843527366817,NE,percent,ASMFC
+1961,Atlantic Croaker - Percent suitable,79.2216196901171,NE,percent,ASMFC
+1962,Atlantic Croaker - Percent suitable,76.5576572705679,NE,percent,ASMFC
+1963,Atlantic Croaker - Percent suitable,84.70946674999962,NE,percent,ASMFC
+1964,Atlantic Croaker - Percent suitable,85.07678890724402,NE,percent,ASMFC
+1965,Atlantic Croaker - Percent suitable,42.02476963206488,NE,percent,ASMFC
+1966,Atlantic Croaker - Percent suitable,55.41493213742308,NE,percent,ASMFC
+1967,Atlantic Croaker - Percent suitable,51.437293941227225,NE,percent,ASMFC
+1968,Atlantic Croaker - Percent suitable,58.79885676178395,NE,percent,ASMFC
+1969,Atlantic Croaker - Percent suitable,61.04453109840288,NE,percent,ASMFC
+1970,Atlantic Croaker - Percent suitable,64.79370275114577,NE,percent,ASMFC
+1971,Atlantic Croaker - Percent suitable,62.66157871301517,NE,percent,ASMFC
+1972,Atlantic Croaker - Percent suitable,62.19567257005227,NE,percent,ASMFC
+1973,Atlantic Croaker - Percent suitable,61.924952613584395,NE,percent,ASMFC
+1974,Atlantic Croaker - Percent suitable,73.4474325193962,NE,percent,ASMFC
+1975,Atlantic Croaker - Percent suitable,71.59537551897893,NE,percent,ASMFC
+1976,Atlantic Croaker - Percent suitable,49.55976453569733,NE,percent,ASMFC
+1977,Atlantic Croaker - Percent suitable,61.983053199657235,NE,percent,ASMFC
+1978,Atlantic Croaker - Percent suitable,72.61046364520982,NE,percent,ASMFC
+1979,Atlantic Croaker - Percent suitable,61.63629259556564,NE,percent,ASMFC
+1980,Atlantic Croaker - Percent suitable,41.87068472817666,NE,percent,ASMFC
+1981,Atlantic Croaker - Percent suitable,51.500376031839885,NE,percent,ASMFC
+1982,Atlantic Croaker - Percent suitable,70.60147781111158,NE,percent,ASMFC
+1983,Atlantic Croaker - Percent suitable,77.54745585269504,NE,percent,ASMFC
+1984,Atlantic Croaker - Percent suitable,62.12935595563783,NE,percent,ASMFC
+1985,Atlantic Croaker - Percent suitable,80.56364418037609,NE,percent,ASMFC
+1986,Atlantic Croaker - Percent suitable,82.80774778536087,NE,percent,ASMFC
+1987,Atlantic Croaker - Percent suitable,66.52571561521634,NE,percent,ASMFC
+1988,Atlantic Croaker - Percent suitable,73.12223889993813,NE,percent,ASMFC
+1989,Atlantic Croaker - Percent suitable,72.31563977875146,NE,percent,ASMFC
+1990,Atlantic Croaker - Percent suitable,76.29688787723099,NE,percent,ASMFC
+1991,Atlantic Croaker - Percent suitable,75.47620469249759,NE,percent,ASMFC
+1992,Atlantic Croaker - Percent suitable,76.10884826251878,NE,percent,ASMFC
+1993,Atlantic Croaker - Percent suitable,56.67634509210742,NE,percent,ASMFC
+1994,Atlantic Croaker - Percent suitable,73.24002923501756,NE,percent,ASMFC
+1995,Atlantic Croaker - Percent suitable,82.65767239159311,NE,percent,ASMFC
+1996,Atlantic Croaker - Percent suitable,53.86555732871514,NE,percent,ASMFC
+1997,Atlantic Croaker - Percent suitable,61.61993880441968,NE,percent,ASMFC
+1998,Atlantic Croaker - Percent suitable,57.43660876312232,NE,percent,ASMFC
+1999,Atlantic Croaker - Percent suitable,95.24456739222461,NE,percent,ASMFC
+2000,Atlantic Croaker - Percent suitable,72.51971035264306,NE,percent,ASMFC
+2001,Atlantic Croaker - Percent suitable,82.96646627351704,NE,percent,ASMFC
+2002,Atlantic Croaker - Percent suitable,82.22183607078405,NE,percent,ASMFC
+2003,Atlantic Croaker - Percent suitable,64.10066688834469,NE,percent,ASMFC
+2004,Atlantic Croaker - Percent suitable,62.99652580445064,NE,percent,ASMFC
+2005,Atlantic Croaker - Percent suitable,65.95822627135531,NE,percent,ASMFC
+2006,Atlantic Croaker - Percent suitable,83.34641617149748,NE,percent,ASMFC
+2007,Atlantic Croaker - Percent suitable,62.56365520327037,NE,percent,ASMFC
+2008,Atlantic Croaker - Percent suitable,74.01659088042726,NE,percent,ASMFC
+2009,Atlantic Croaker - Percent suitable,84.61809067980025,NE,percent,ASMFC
+2010,Atlantic Croaker - Percent suitable,64.21164945579334,NE,percent,ASMFC
+2011,Atlantic Croaker - Percent suitable,91.29961757542016,NE,percent,ASMFC
+2012,Atlantic Croaker - Percent suitable,74.2784290776778,NE,percent,ASMFC
+2013,Atlantic Croaker - Percent suitable,71.33193315590107,NE,percent,ASMFC
+2014,Atlantic Croaker - Percent suitable,92.48338449258343,NE,percent,ASMFC
+2015,Atlantic Croaker - Percent suitable,93.46202678209806,NE,percent,ASMFC
+2016,Atlantic Croaker - Percent suitable,81.10352896973963,NE,percent,ASMFC
+2017,Atlantic Croaker - Percent suitable,81.6556056778395,NE,percent,ASMFC
+2018,Atlantic Croaker - Percent suitable,74.31071689465782,NE,percent,ASMFC
+2019,Atlantic Croaker - Percent suitable,90.04159775732812,NE,percent,ASMFC
+2020,Atlantic Croaker - Percent suitable,86.08206680720502,NE,percent,ASMFC
+2021,Atlantic Croaker - Percent suitable,78.9998205871365,NE,percent,ASMFC
+2022,Atlantic Croaker - Percent suitable,85.65713665710553,NE,percent,ASMFC
+2023,Atlantic Croaker - Percent suitable,86.49268753639498,NE,percent,ASMFC
+2024,Atlantic Croaker - Percent suitable,80.12339379881269,NE,percent,ASMFC
+2025,Atlantic Croaker - Percent suitable,88.64980851089857,NE,percent,ASMFC
+1959,Blueback Herring - Anomaly,8.129437649149068,NE,percentage points,ASMFC
+1960,Blueback Herring - Anomaly,2.2068033875282964,NE,percentage points,ASMFC
+1961,Blueback Herring - Anomaly,6.919533448808721,NE,percentage points,ASMFC
+1962,Blueback Herring - Anomaly,-0.17770897441660338,NE,percentage points,ASMFC
+1963,Blueback Herring - Anomaly,1.6515573765627352,NE,percentage points,ASMFC
+1964,Blueback Herring - Anomaly,6.692449710762659,NE,percentage points,ASMFC
+1965,Blueback Herring - Anomaly,12.841276665840567,NE,percentage points,ASMFC
+1966,Blueback Herring - Anomaly,16.986808971316805,NE,percentage points,ASMFC
+1967,Blueback Herring - Anomaly,11.174569999512642,NE,percentage points,ASMFC
+1968,Blueback Herring - Anomaly,18.6566027479427,NE,percentage points,ASMFC
+1969,Blueback Herring - Anomaly,-5.9081303574932065,NE,percentage points,ASMFC
+1970,Blueback Herring - Anomaly,11.144200185127787,NE,percentage points,ASMFC
+1971,Blueback Herring - Anomaly,1.0136236093007227,NE,percentage points,ASMFC
+1972,Blueback Herring - Anomaly,-2.915269671970634,NE,percentage points,ASMFC
+1973,Blueback Herring - Anomaly,-4.984849470399368,NE,percentage points,ASMFC
+1974,Blueback Herring - Anomaly,-7.70064530064343,NE,percentage points,ASMFC
+1975,Blueback Herring - Anomaly,-5.524475030316069,NE,percentage points,ASMFC
+1976,Blueback Herring - Anomaly,0.9865570311202134,NE,percentage points,ASMFC
+1977,Blueback Herring - Anomaly,-4.6758628896008645,NE,percentage points,ASMFC
+1978,Blueback Herring - Anomaly,0.41932463267471576,NE,percentage points,ASMFC
+1979,Blueback Herring - Anomaly,4.6179010606904995,NE,percentage points,ASMFC
+1980,Blueback Herring - Anomaly,3.161892097170778,NE,percentage points,ASMFC
+1981,Blueback Herring - Anomaly,3.6235560696178197,NE,percentage points,ASMFC
+1982,Blueback Herring - Anomaly,-2.011963795526185,NE,percentage points,ASMFC
+1983,Blueback Herring - Anomaly,-2.90750835357035,NE,percentage points,ASMFC
+1984,Blueback Herring - Anomaly,5.545324373528587,NE,percentage points,ASMFC
+1985,Blueback Herring - Anomaly,-9.255084064729786,NE,percentage points,ASMFC
+1986,Blueback Herring - Anomaly,-7.295603148619335,NE,percentage points,ASMFC
+1987,Blueback Herring - Anomaly,0.045837581959006,NE,percentage points,ASMFC
+1988,Blueback Herring - Anomaly,1.5077637856204689,NE,percentage points,ASMFC
+1989,Blueback Herring - Anomaly,-0.06694228023879134,NE,percentage points,ASMFC
+1990,Blueback Herring - Anomaly,6.073717990086834,NE,percentage points,ASMFC
+1991,Blueback Herring - Anomaly,-6.956586551735981,NE,percentage points,ASMFC
+1992,Blueback Herring - Anomaly,0.9401893814923881,NE,percentage points,ASMFC
+1993,Blueback Herring - Anomaly,-1.795076583969177,NE,percentage points,ASMFC
+1994,Blueback Herring - Anomaly,-7.388779317158665,NE,percentage points,ASMFC
+1995,Blueback Herring - Anomaly,-5.695186925911628,NE,percentage points,ASMFC
+1996,Blueback Herring - Anomaly,19.50613253617223,NE,percentage points,ASMFC
+1997,Blueback Herring - Anomaly,-3.6124417320663724,NE,percentage points,ASMFC
+1998,Blueback Herring - Anomaly,14.91477490517407,NE,percentage points,ASMFC
+1999,Blueback Herring - Anomaly,-7.935291941549778,NE,percentage points,ASMFC
+2000,Blueback Herring - Anomaly,1.3658224625991835,NE,percentage points,ASMFC
+2001,Blueback Herring - Anomaly,-7.598023364036962,NE,percentage points,ASMFC
+2002,Blueback Herring - Anomaly,-2.864989541449276,NE,percentage points,ASMFC
+2003,Blueback Herring - Anomaly,-3.059503488220315,NE,percentage points,ASMFC
+2004,Blueback Herring - Anomaly,8.21354224695557,NE,percentage points,ASMFC
+2005,Blueback Herring - Anomaly,2.292938441462269,NE,percentage points,ASMFC
+2006,Blueback Herring - Anomaly,-6.432400223779581,NE,percentage points,ASMFC
+2007,Blueback Herring - Anomaly,18.45262947640147,NE,percentage points,ASMFC
+2008,Blueback Herring - Anomaly,5.70742036311502,NE,percentage points,ASMFC
+2009,Blueback Herring - Anomaly,-6.602449699804822,NE,percentage points,ASMFC
+2010,Blueback Herring - Anomaly,-4.191510117914731,NE,percentage points,ASMFC
+2011,Blueback Herring - Anomaly,1.1032475857147404,NE,percentage points,ASMFC
+2012,Blueback Herring - Anomaly,-4.20048774013182,NE,percentage points,ASMFC
+2013,Blueback Herring - Anomaly,-11.704922736516096,NE,percentage points,ASMFC
+2014,Blueback Herring - Anomaly,-9.423590325761083,NE,percentage points,ASMFC
+2015,Blueback Herring - Anomaly,-7.741908858732813,NE,percentage points,ASMFC
+2016,Blueback Herring - Anomaly,-10.480338460393327,NE,percentage points,ASMFC
+2017,Blueback Herring - Anomaly,-5.999162016844295,NE,percentage points,ASMFC
+2018,Blueback Herring - Anomaly,-2.6837862929643705,NE,percentage points,ASMFC
+2019,Blueback Herring - Anomaly,-10.63363227970919,NE,percentage points,ASMFC
+2020,Blueback Herring - Anomaly,-1.3611170172619893,NE,percentage points,ASMFC
+2021,Blueback Herring - Anomaly,-13.626450176327367,NE,percentage points,ASMFC
+2022,Blueback Herring - Anomaly,-9.134361375430302,NE,percentage points,ASMFC
+2023,Blueback Herring - Anomaly,3.2183335977439356,NE,percentage points,ASMFC
+2024,Blueback Herring - Anomaly,4.596680893239423,NE,percentage points,ASMFC
+2025,Blueback Herring - Anomaly,10.444043723357709,NE,percentage points,ASMFC
+1959,Blueback Herring - Percent suitable,86.35893628944072,NE,percent,ASMFC
+1960,Blueback Herring - Percent suitable,80.43630202781995,NE,percent,ASMFC
+1961,Blueback Herring - Percent suitable,85.14903208910037,NE,percent,ASMFC
+1962,Blueback Herring - Percent suitable,78.05178966587505,NE,percent,ASMFC
+1963,Blueback Herring - Percent suitable,79.88105601685439,NE,percent,ASMFC
+1964,Blueback Herring - Percent suitable,84.92194835105431,NE,percent,ASMFC
+1965,Blueback Herring - Percent suitable,91.07077530613222,NE,percent,ASMFC
+1966,Blueback Herring - Percent suitable,95.21630761160846,NE,percent,ASMFC
+1967,Blueback Herring - Percent suitable,89.4040686398043,NE,percent,ASMFC
+1968,Blueback Herring - Percent suitable,96.88610138823435,NE,percent,ASMFC
+1969,Blueback Herring - Percent suitable,72.32136828279845,NE,percent,ASMFC
+1970,Blueback Herring - Percent suitable,89.37369882541944,NE,percent,ASMFC
+1971,Blueback Herring - Percent suitable,79.24312224959237,NE,percent,ASMFC
+1972,Blueback Herring - Percent suitable,75.31422896832102,NE,percent,ASMFC
+1973,Blueback Herring - Percent suitable,73.24464916989228,NE,percent,ASMFC
+1974,Blueback Herring - Percent suitable,70.52885333964822,NE,percent,ASMFC
+1975,Blueback Herring - Percent suitable,72.70502360997558,NE,percent,ASMFC
+1976,Blueback Herring - Percent suitable,79.21605567141187,NE,percent,ASMFC
+1977,Blueback Herring - Percent suitable,73.55363575069079,NE,percent,ASMFC
+1978,Blueback Herring - Percent suitable,78.64882327296637,NE,percent,ASMFC
+1979,Blueback Herring - Percent suitable,82.84739970098215,NE,percent,ASMFC
+1980,Blueback Herring - Percent suitable,81.39139073746243,NE,percent,ASMFC
+1981,Blueback Herring - Percent suitable,81.85305470990947,NE,percent,ASMFC
+1982,Blueback Herring - Percent suitable,76.21753484476547,NE,percent,ASMFC
+1983,Blueback Herring - Percent suitable,75.3219902867213,NE,percent,ASMFC
+1984,Blueback Herring - Percent suitable,83.77482301382024,NE,percent,ASMFC
+1985,Blueback Herring - Percent suitable,68.97441457556187,NE,percent,ASMFC
+1986,Blueback Herring - Percent suitable,70.93389549167232,NE,percent,ASMFC
+1987,Blueback Herring - Percent suitable,78.27533622225066,NE,percent,ASMFC
+1988,Blueback Herring - Percent suitable,79.73726242591212,NE,percent,ASMFC
+1989,Blueback Herring - Percent suitable,78.16255636005286,NE,percent,ASMFC
+1990,Blueback Herring - Percent suitable,84.30321663037849,NE,percent,ASMFC
+1991,Blueback Herring - Percent suitable,71.27291208855567,NE,percent,ASMFC
+1992,Blueback Herring - Percent suitable,79.16968802178404,NE,percent,ASMFC
+1993,Blueback Herring - Percent suitable,76.43442205632248,NE,percent,ASMFC
+1994,Blueback Herring - Percent suitable,70.84071932313299,NE,percent,ASMFC
+1995,Blueback Herring - Percent suitable,72.53431171438002,NE,percent,ASMFC
+1996,Blueback Herring - Percent suitable,97.73563117646388,NE,percent,ASMFC
+1997,Blueback Herring - Percent suitable,74.61705690822528,NE,percent,ASMFC
+1998,Blueback Herring - Percent suitable,93.14427354546572,NE,percent,ASMFC
+1999,Blueback Herring - Percent suitable,70.29420669874187,NE,percent,ASMFC
+2000,Blueback Herring - Percent suitable,79.59532110289084,NE,percent,ASMFC
+2001,Blueback Herring - Percent suitable,70.63147527625469,NE,percent,ASMFC
+2002,Blueback Herring - Percent suitable,75.36450909884238,NE,percent,ASMFC
+2003,Blueback Herring - Percent suitable,75.16999515207134,NE,percent,ASMFC
+2004,Blueback Herring - Percent suitable,86.44304088724722,NE,percent,ASMFC
+2005,Blueback Herring - Percent suitable,80.52243708175392,NE,percent,ASMFC
+2006,Blueback Herring - Percent suitable,71.79709841651207,NE,percent,ASMFC
+2007,Blueback Herring - Percent suitable,96.68212811669312,NE,percent,ASMFC
+2008,Blueback Herring - Percent suitable,83.93691900340667,NE,percent,ASMFC
+2009,Blueback Herring - Percent suitable,71.62704894048683,NE,percent,ASMFC
+2010,Blueback Herring - Percent suitable,74.03798852237692,NE,percent,ASMFC
+2011,Blueback Herring - Percent suitable,79.33274622600639,NE,percent,ASMFC
+2012,Blueback Herring - Percent suitable,74.02901090015983,NE,percent,ASMFC
+2013,Blueback Herring - Percent suitable,66.52457590377556,NE,percent,ASMFC
+2014,Blueback Herring - Percent suitable,68.80590831453057,NE,percent,ASMFC
+2015,Blueback Herring - Percent suitable,70.48758978155884,NE,percent,ASMFC
+2016,Blueback Herring - Percent suitable,67.74916017989833,NE,percent,ASMFC
+2017,Blueback Herring - Percent suitable,72.23033662344736,NE,percent,ASMFC
+2018,Blueback Herring - Percent suitable,75.54571234732728,NE,percent,ASMFC
+2019,Blueback Herring - Percent suitable,67.59586636058246,NE,percent,ASMFC
+2020,Blueback Herring - Percent suitable,76.86838162302966,NE,percent,ASMFC
+2021,Blueback Herring - Percent suitable,64.60304846396429,NE,percent,ASMFC
+2022,Blueback Herring - Percent suitable,69.09513726486135,NE,percent,ASMFC
+2023,Blueback Herring - Percent suitable,81.44783223803559,NE,percent,ASMFC
+2024,Blueback Herring - Percent suitable,82.82617953353108,NE,percent,ASMFC
+2025,Blueback Herring - Percent suitable,88.67354236364936,NE,percent,ASMFC
+1959,Spot - Anomaly,-2.917068409758258,NE,percentage points,ASMFC
+1960,Spot - Anomaly,1.4432348496895884,NE,percentage points,ASMFC
+1961,Spot - Anomaly,8.253985370770003,NE,percentage points,ASMFC
+1962,Spot - Anomaly,3.5503640991465844,NE,percentage points,ASMFC
+1963,Spot - Anomaly,12.370427664041138,NE,percentage points,ASMFC
+1964,Spot - Anomaly,11.15083960871383,NE,percentage points,ASMFC
+1965,Spot - Anomaly,-29.504178952548287,NE,percentage points,ASMFC
+1966,Spot - Anomaly,-18.457579655906457,NE,percentage points,ASMFC
+1967,Spot - Anomaly,-20.30964297582424,NE,percentage points,ASMFC
+1968,Spot - Anomaly,-13.176432160442744,NE,percentage points,ASMFC
+1969,Spot - Anomaly,-9.540404418530372,NE,percentage points,ASMFC
+1970,Spot - Anomaly,-9.84152566190447,NE,percentage points,ASMFC
+1971,Spot - Anomaly,-7.307623757166745,NE,percentage points,ASMFC
+1972,Spot - Anomaly,-8.262054934147699,NE,percentage points,ASMFC
+1973,Spot - Anomaly,-8.823534573753257,NE,percentage points,ASMFC
+1974,Spot - Anomaly,-0.8684181674379943,NE,percentage points,ASMFC
+1975,Spot - Anomaly,4.48509708246754,NE,percentage points,ASMFC
+1976,Spot - Anomaly,-22.33195693229556,NE,percentage points,ASMFC
+1977,Spot - Anomaly,-7.26110026968631,NE,percentage points,ASMFC
+1978,Spot - Anomaly,-2.5375010728482152,NE,percentage points,ASMFC
+1979,Spot - Anomaly,-12.286352489802553,NE,percentage points,ASMFC
+1980,Spot - Anomaly,-27.80133229730749,NE,percentage points,ASMFC
+1981,Spot - Anomaly,-20.043759866110925,NE,percentage points,ASMFC
+1982,Spot - Anomaly,-1.4717096304618735,NE,percentage points,ASMFC
+1983,Spot - Anomaly,5.024173687109474,NE,percentage points,ASMFC
+1984,Spot - Anomaly,-9.144029472330757,NE,percentage points,ASMFC
+1985,Spot - Anomaly,11.598698255753241,NE,percentage points,ASMFC
+1986,Spot - Anomaly,9.176687896287426,NE,percentage points,ASMFC
+1987,Spot - Anomaly,-6.775448512218581,NE,percentage points,ASMFC
+1988,Spot - Anomaly,-2.0015022699888902,NE,percentage points,ASMFC
+1989,Spot - Anomaly,-1.0257819662685392,NE,percentage points,ASMFC
+1990,Spot - Anomaly,3.8909350198737727,NE,percentage points,ASMFC
+1991,Spot - Anomaly,0.7037792601725741,NE,percentage points,ASMFC
+1992,Spot - Anomaly,2.137902641939455,NE,percentage points,ASMFC
+1993,Spot - Anomaly,-14.639199794912088,NE,percentage points,ASMFC
+1994,Spot - Anomaly,1.4697429322175282,NE,percentage points,ASMFC
+1995,Spot - Anomaly,9.952710922477912,NE,percentage points,ASMFC
+1996,Spot - Anomaly,-15.668005416978396,NE,percentage points,ASMFC
+1997,Spot - Anomaly,-8.40773472319188,NE,percentage points,ASMFC
+1998,Spot - Anomaly,-13.92488469087241,NE,percentage points,ASMFC
+1999,Spot - Anomaly,20.75129720737994,NE,percentage points,ASMFC
+2000,Spot - Anomaly,-1.5228228071380556,NE,percentage points,ASMFC
+2001,Spot - Anomaly,10.41547299308288,NE,percentage points,ASMFC
+2002,Spot - Anomaly,7.935217840658886,NE,percentage points,ASMFC
+2003,Spot - Anomaly,-8.149838897369506,NE,percentage points,ASMFC
+2004,Spot - Anomaly,-9.226109804329063,NE,percentage points,ASMFC
+2005,Spot - Anomaly,-6.32363434915996,NE,percentage points,ASMFC
+2006,Spot - Anomaly,8.13818863018124,NE,percentage points,ASMFC
+2007,Spot - Anomaly,-8.565437148487412,NE,percentage points,ASMFC
+2008,Spot - Anomaly,0.8443266566563636,NE,percentage points,ASMFC
+2009,Spot - Anomaly,8.982117196355794,NE,percentage points,ASMFC
+2010,Spot - Anomaly,-9.385538556935437,NE,percentage points,ASMFC
+2011,Spot - Anomaly,15.210426900496266,NE,percentage points,ASMFC
+2012,Spot - Anomaly,0.8310768603543224,NE,percentage points,ASMFC
+2013,Spot - Anomaly,2.2343550547479865,NE,percentage points,ASMFC
+2014,Spot - Anomaly,22.09221658327464,NE,percentage points,ASMFC
+2015,Spot - Anomaly,26.36408424678178,NE,percentage points,ASMFC
+2016,Spot - Anomaly,10.350930089700192,NE,percentage points,ASMFC
+2017,Spot - Anomaly,8.886302916803494,NE,percentage points,ASMFC
+2018,Spot - Anomaly,0.5131583516780651,NE,percentage points,ASMFC
+2019,Spot - Anomaly,20.478405436535063,NE,percentage points,ASMFC
+2020,Spot - Anomaly,11.940115395876852,NE,percentage points,ASMFC
+2021,Spot - Anomaly,11.997309749198386,NE,percentage points,ASMFC
+2022,Spot - Anomaly,17.39681435103912,NE,percentage points,ASMFC
+2023,Spot - Anomaly,15.144704669032741,NE,percentage points,ASMFC
+2024,Spot - Anomaly,11.340624817642215,NE,percentage points,ASMFC
+2025,Spot - Anomaly,17.143303507142768,NE,percentage points,ASMFC
+1959,Spot - Percent suitable,59.56589361562428,NE,percent,ASMFC
+1960,Spot - Percent suitable,63.92619687507213,NE,percent,ASMFC
+1961,Spot - Percent suitable,70.73694739615254,NE,percent,ASMFC
+1962,Spot - Percent suitable,66.03332612452913,NE,percent,ASMFC
+1963,Spot - Percent suitable,74.85338968942368,NE,percent,ASMFC
+1964,Spot - Percent suitable,73.63380163409637,NE,percent,ASMFC
+1965,Spot - Percent suitable,32.978783072834254,NE,percent,ASMFC
+1966,Spot - Percent suitable,44.025382369476084,NE,percent,ASMFC
+1967,Spot - Percent suitable,42.1733190495583,NE,percent,ASMFC
+1968,Spot - Percent suitable,49.3065298649398,NE,percent,ASMFC
+1969,Spot - Percent suitable,52.94255760685217,NE,percent,ASMFC
+1970,Spot - Percent suitable,52.64143636347807,NE,percent,ASMFC
+1971,Spot - Percent suitable,55.175338268215796,NE,percent,ASMFC
+1972,Spot - Percent suitable,54.22090709123484,NE,percent,ASMFC
+1973,Spot - Percent suitable,53.659427451629284,NE,percent,ASMFC
+1974,Spot - Percent suitable,61.61454385794455,NE,percent,ASMFC
+1975,Spot - Percent suitable,66.96805910785008,NE,percent,ASMFC
+1976,Spot - Percent suitable,40.15100509308698,NE,percent,ASMFC
+1977,Spot - Percent suitable,55.22186175569623,NE,percent,ASMFC
+1978,Spot - Percent suitable,59.945460952534326,NE,percent,ASMFC
+1979,Spot - Percent suitable,50.19660953557999,NE,percent,ASMFC
+1980,Spot - Percent suitable,34.68162972807505,NE,percent,ASMFC
+1981,Spot - Percent suitable,42.439202159271616,NE,percent,ASMFC
+1982,Spot - Percent suitable,61.01125239492067,NE,percent,ASMFC
+1983,Spot - Percent suitable,67.50713571249202,NE,percent,ASMFC
+1984,Spot - Percent suitable,53.338932553051784,NE,percent,ASMFC
+1985,Spot - Percent suitable,74.08166028113578,NE,percent,ASMFC
+1986,Spot - Percent suitable,71.65964992166997,NE,percent,ASMFC
+1987,Spot - Percent suitable,55.70751351316396,NE,percent,ASMFC
+1988,Spot - Percent suitable,60.48145975539365,NE,percent,ASMFC
+1989,Spot - Percent suitable,61.457180059114,NE,percent,ASMFC
+1990,Spot - Percent suitable,66.37389704525631,NE,percent,ASMFC
+1991,Spot - Percent suitable,63.186741285555115,NE,percent,ASMFC
+1992,Spot - Percent suitable,64.620864667322,NE,percent,ASMFC
+1993,Spot - Percent suitable,47.84376223047045,NE,percent,ASMFC
+1994,Spot - Percent suitable,63.95270495760007,NE,percent,ASMFC
+1995,Spot - Percent suitable,72.43567294786045,NE,percent,ASMFC
+1996,Spot - Percent suitable,46.814956608404145,NE,percent,ASMFC
+1997,Spot - Percent suitable,54.07522730219066,NE,percent,ASMFC
+1998,Spot - Percent suitable,48.55807733451013,NE,percent,ASMFC
+1999,Spot - Percent suitable,83.23425923276248,NE,percent,ASMFC
+2000,Spot - Percent suitable,60.960139218244485,NE,percent,ASMFC
+2001,Spot - Percent suitable,72.89843501846542,NE,percent,ASMFC
+2002,Spot - Percent suitable,70.41817986604143,NE,percent,ASMFC
+2003,Spot - Percent suitable,54.333123128013035,NE,percent,ASMFC
+2004,Spot - Percent suitable,53.25685222105348,NE,percent,ASMFC
+2005,Spot - Percent suitable,56.15932767622258,NE,percent,ASMFC
+2006,Spot - Percent suitable,70.62115065556378,NE,percent,ASMFC
+2007,Spot - Percent suitable,53.91752487689513,NE,percent,ASMFC
+2008,Spot - Percent suitable,63.327288682038905,NE,percent,ASMFC
+2009,Spot - Percent suitable,71.46507922173834,NE,percent,ASMFC
+2010,Spot - Percent suitable,53.097423468447104,NE,percent,ASMFC
+2011,Spot - Percent suitable,77.693388925878807,NE,percent,ASMFC
+2012,Spot - Percent suitable,63.31403888573686,NE,percent,ASMFC
+2013,Spot - Percent suitable,64.71731708013053,NE,percent,ASMFC
+2014,Spot - Percent suitable,84.57517860865718,NE,percent,ASMFC
+2015,Spot - Percent suitable,88.84704627216432,NE,percent,ASMFC
+2016,Spot - Percent suitable,72.83389211508273,NE,percent,ASMFC
+2017,Spot - Percent suitable,71.36926494218604,NE,percent,ASMFC
+2018,Spot - Percent suitable,62.996120377060606,NE,percent,ASMFC
+2019,Spot - Percent suitable,82.9613674619176,NE,percent,ASMFC
+2020,Spot - Percent suitable,74.42307742125939,NE,percent,ASMFC
+2021,Spot - Percent suitable,74.48027177458093,NE,percent,ASMFC
+2022,Spot - Percent suitable,79.87977637642166,NE,percent,ASMFC
+2023,Spot - Percent suitable,77.62766669441528,NE,percent,ASMFC
+2024,Spot - Percent suitable,73.82358684302476,NE,percent,ASMFC
+2025,Spot - Percent suitable,79.62626553252531,NE,percent,ASMFC
+1959,Weakfish - Anomaly,-1.594572507150204,NE,percentage points,ASMFC
+1960,Weakfish - Anomaly,0.6980142059174881,NE,percentage points,ASMFC
+1961,Weakfish - Anomaly,1.9271591017093925,NE,percentage points,ASMFC
+1962,Weakfish - Anomaly,2.492919659571484,NE,percentage points,ASMFC
+1963,Weakfish - Anomaly,7.211752848641908,NE,percentage points,ASMFC
+1964,Weakfish - Anomaly,4.963885209686424,NE,percentage points,ASMFC
+1965,Weakfish - Anomaly,-27.52104443287176,NE,percentage points,ASMFC
+1966,Weakfish - Anomaly,-14.720070868842612,NE,percentage points,ASMFC
+1967,Weakfish - Anomaly,-17.125249132598462,NE,percentage points,ASMFC
+1968,Weakfish - Anomaly,-13.988710290153222,NE,percentage points,ASMFC
+1969,Weakfish - Anomaly,-1.8251515435118648,NE,percentage points,ASMFC
+1970,Weakfish - Anomaly,-4.475179144705791,NE,percentage points,ASMFC
+1971,Weakfish - Anomaly,-3.7408931205096962,NE,percentage points,ASMFC
+1972,Weakfish - Anomaly,-1.2119868830342568,NE,percentage points,ASMFC
+1973,Weakfish - Anomaly,-3.5518425671523772,NE,percentage points,ASMFC
+1974,Weakfish - Anomaly,5.0139597707656804,NE,percentage points,ASMFC
+1975,Weakfish - Anomaly,3.51339985071273,NE,percentage points,ASMFC
+1976,Weakfish - Anomaly,-16.933821581262137,NE,percentage points,ASMFC
+1977,Weakfish - Anomaly,-0.636299041952654,NE,percentage points,ASMFC
+1978,Weakfish - Anomaly,-0.8231263491414467,NE,percentage points,ASMFC
+1979,Weakfish - Anomaly,-9.133025174264333,NE,percentage points,ASMFC
+1980,Weakfish - Anomaly,-22.26926760680123,NE,percentage points,ASMFC
+1981,Weakfish - Anomaly,-14.164370090616174,NE,percentage points,ASMFC
+1982,Weakfish - Anomaly,4.030744431587621,NE,percentage points,ASMFC
+1983,Weakfish - Anomaly,6.110063062962681,NE,percentage points,ASMFC
+1984,Weakfish - Anomaly,-4.164117397019766,NE,percentage points,ASMFC
+1985,Weakfish - Anomaly,10.039288943861294,NE,percentage points,ASMFC
+1986,Weakfish - Anomaly,9.129527323913337,NE,percentage points,ASMFC
+1987,Weakfish - Anomaly,-3.8514492970077328,NE,percentage points,ASMFC
+1988,Weakfish - Anomaly,-1.0337782190923406,NE,percentage points,ASMFC
+1989,Weakfish - Anomaly,2.210436095639068,NE,percentage points,ASMFC
+1990,Weakfish - Anomaly,6.9399245859804495,NE,percentage points,ASMFC
+1991,Weakfish - Anomaly,5.8295632810496585,NE,percentage points,ASMFC
+1992,Weakfish - Anomaly,2.7389845983598917,NE,percentage points,ASMFC
+1993,Weakfish - Anomaly,-12.845357069074993,NE,percentage points,ASMFC
+1994,Weakfish - Anomaly,5.538289294571669,NE,percentage points,ASMFC
+1995,Weakfish - Anomaly,5.669754850779768,NE,percentage points,ASMFC
+1996,Weakfish - Anomaly,-16.237942645670174,NE,percentage points,ASMFC
+1997,Weakfish - Anomaly,-3.9683670364264145,NE,percentage points,ASMFC
+1998,Weakfish - Anomaly,-17.085518633365425,NE,percentage points,ASMFC
+1999,Weakfish - Anomaly,11.299218173742858,NE,percentage points,ASMFC
+2000,Weakfish - Anomaly,3.5767990337863296,NE,percentage points,ASMFC
+2001,Weakfish - Anomaly,7.397299321475003,NE,percentage points,ASMFC
+2002,Weakfish - Anomaly,2.150745432942884,NE,percentage points,ASMFC
+2003,Weakfish - Anomaly,-5.9675944424595,NE,percentage points,ASMFC
+2004,Weakfish - Anomaly,-7.443819970758412,NE,percentage points,ASMFC
+2005,Weakfish - Anomaly,-6.499473553579023,NE,percentage points,ASMFC
+2006,Weakfish - Anomaly,9.636341751287873,NE,percentage points,ASMFC
+2007,Weakfish - Anomaly,-14.996540046105146,NE,percentage points,ASMFC
+2008,Weakfish - Anomaly,-4.6809849316492915,NE,percentage points,ASMFC
+2009,Weakfish - Anomaly,5.362337227301637,NE,percentage points,ASMFC
+2010,Weakfish - Anomaly,-4.286060619161603,NE,percentage points,ASMFC
+2011,Weakfish - Anomaly,5.401686452127592,NE,percentage points,ASMFC
+2012,Weakfish - Anomaly,2.9329236172491875,NE,percentage points,ASMFC
+2013,Weakfish - Anomaly,4.579544982392761,NE,percentage points,ASMFC
+2014,Weakfish - Anomaly,11.399857874794861,NE,percentage points,ASMFC
+2015,Weakfish - Anomaly,10.914703369668317,NE,percentage points,ASMFC
+2016,Weakfish - Anomaly,6.425381390978075,NE,percentage points,ASMFC
+2017,Weakfish - Anomaly,5.230044714217087,NE,percentage points,ASMFC
+2018,Weakfish - Anomaly,-6.083154436668309,NE,percentage points,ASMFC
+2019,Weakfish - Anomaly,10.057013541519325,NE,percentage points,ASMFC
+2020,Weakfish - Anomaly,10.253217301976534,NE,percentage points,ASMFC
+2021,Weakfish - Anomaly,7.795185410701066,NE,percentage points,ASMFC
+2022,Weakfish - Anomaly,13.201410482278888,NE,percentage points,ASMFC
+2023,Weakfish - Anomaly,9.798122645112542,NE,percentage points,ASMFC
+2024,Weakfish - Anomaly,1.8319854116460448,NE,percentage points,ASMFC
+2025,Weakfish - Anomaly,9.002513903120388,NE,percentage points,ASMFC
+1959,Weakfish - Percent suitable,74.43446432607055,NE,percent,ASMFC
+1960,Weakfish - Percent suitable,76.72705103913825,NE,percent,ASMFC
+1961,Weakfish - Percent suitable,77.95619593493015,NE,percent,ASMFC
+1962,Weakfish - Percent suitable,78.52195649279224,NE,percent,ASMFC
+1963,Weakfish - Percent suitable,83.24078968186267,NE,percent,ASMFC
+1964,Weakfish - Percent suitable,80.99292204290718,NE,percent,ASMFC
+1965,Weakfish - Percent suitable,48.507992400348996,NE,percent,ASMFC
+1966,Weakfish - Percent suitable,61.308965964378146,NE,percent,ASMFC
+1967,Weakfish - Percent suitable,58.903787700622296,NE,percent,ASMFC
+1968,Weakfish - Percent suitable,62.040326543067536,NE,percent,ASMFC
+1969,Weakfish - Percent suitable,74.2038852897089,NE,percent,ASMFC
+1970,Weakfish - Percent suitable,71.55385768851497,NE,percent,ASMFC
+1971,Weakfish - Percent suitable,72.28814371271106,NE,percent,ASMFC
+1972,Weakfish - Percent suitable,74.8170499501865,NE,percent,ASMFC
+1973,Weakfish - Percent suitable,72.47719426606838,NE,percent,ASMFC
+1974,Weakfish - Percent suitable,81.04299660398644,NE,percent,ASMFC
+1975,Weakfish - Percent suitable,79.54243668393349,NE,percent,ASMFC
+1976,Weakfish - Percent suitable,59.09521525195862,NE,percent,ASMFC
+1977,Weakfish - Percent suitable,75.3927377912681,NE,percent,ASMFC
+1978,Weakfish - Percent suitable,75.20591048407931,NE,percent,ASMFC
+1979,Weakfish - Percent suitable,66.89601165895643,NE,percent,ASMFC
+1980,Weakfish - Percent suitable,53.75976922641953,NE,percent,ASMFC
+1981,Weakfish - Percent suitable,61.864666742604584,NE,percent,ASMFC
+1982,Weakfish - Percent suitable,80.05978126480838,NE,percent,ASMFC
+1983,Weakfish - Percent suitable,82.13909989618344,NE,percent,ASMFC
+1984,Weakfish - Percent suitable,71.86491943620099,NE,percent,ASMFC
+1985,Weakfish - Percent suitable,86.06832577708205,NE,percent,ASMFC
+1986,Weakfish - Percent suitable,85.1585641571341,NE,percent,ASMFC
+1987,Weakfish - Percent suitable,72.17758753621303,NE,percent,ASMFC
+1988,Weakfish - Percent suitable,74.99525861412842,NE,percent,ASMFC
+1989,Weakfish - Percent suitable,78.23947292885983,NE,percent,ASMFC
+1990,Weakfish - Percent suitable,82.96896141920121,NE,percent,ASMFC
+1991,Weakfish - Percent suitable,81.85860011427042,NE,percent,ASMFC
+1992,Weakfish - Percent suitable,78.76802143158065,NE,percent,ASMFC
+1993,Weakfish - Percent suitable,63.183679764145765,NE,percent,ASMFC
+1994,Weakfish - Percent suitable,81.56732612779243,NE,percent,ASMFC
+1995,Weakfish - Percent suitable,81.69879168400053,NE,percent,ASMFC
+1996,Weakfish - Percent suitable,59.791094187550584,NE,percent,ASMFC
+1997,Weakfish - Percent suitable,72.06066979679434,NE,percent,ASMFC
+1998,Weakfish - Percent suitable,58.94351819985533,NE,percent,ASMFC
+1999,Weakfish - Percent suitable,87.32825500696362,NE,percent,ASMFC
+2000,Weakfish - Percent suitable,79.60583586700709,NE,percent,ASMFC
+2001,Weakfish - Percent suitable,83.42633615469576,NE,percent,ASMFC
+2002,Weakfish - Percent suitable,78.17978226616364,NE,percent,ASMFC
+2003,Weakfish - Percent suitable,70.06144239076126,NE,percent,ASMFC
+2004,Weakfish - Percent suitable,68.58521686246235,NE,percent,ASMFC
+2005,Weakfish - Percent suitable,69.52956327964174,NE,percent,ASMFC
+2006,Weakfish - Percent suitable,85.66537858450863,NE,percent,ASMFC
+2007,Weakfish - Percent suitable,61.03249678711561,NE,percent,ASMFC
+2008,Weakfish - Percent suitable,71.34805190157147,NE,percent,ASMFC
+2009,Weakfish - Percent suitable,81.3913740605224,NE,percent,ASMFC
+2010,Weakfish - Percent suitable,71.74297621405915,NE,percent,ASMFC
+2011,Weakfish - Percent suitable,81.43072328534835,NE,percent,ASMFC
+2012,Weakfish - Percent suitable,78.96196045046995,NE,percent,ASMFC
+2013,Weakfish - Percent suitable,80.60858181561352,NE,percent,ASMFC
+2014,Weakfish - Percent suitable,87.42889470801562,NE,percent,ASMFC
+2015,Weakfish - Percent suitable,86.94374020288907,NE,percent,ASMFC
+2016,Weakfish - Percent suitable,82.45441822419883,NE,percent,ASMFC
+2017,Weakfish - Percent suitable,81.25908154743784,NE,percent,ASMFC
+2018,Weakfish - Percent suitable,69.94588239655245,NE,percent,ASMFC
+2019,Weakfish - Percent suitable,86.08605037474008,NE,percent,ASMFC
+2020,Weakfish - Percent suitable,86.28225413519729,NE,percent,ASMFC
+2021,Weakfish - Percent suitable,83.82422224392182,NE,percent,ASMFC
+2022,Weakfish - Percent suitable,89.23044731549965,NE,percent,ASMFC
+2023,Weakfish - Percent suitable,85.8271594783333,NE,percent,ASMFC
+2024,Weakfish - Percent suitable,77.8610222448668,NE,percent,ASMFC
+2025,Weakfish - Percent suitable,85.03155073634115,NE,percent,ASMFC
+1959,Managed species mean (incl. ASMFC) - Anomaly,4.394898039985643,NE,percentage points,All
+1960,Managed species mean (incl. ASMFC) - Anomaly,0.09866865740929001,NE,percentage points,All
+1961,Managed species mean (incl. ASMFC) - Anomaly,3.2375447862309836,NE,percentage points,All
+1962,Managed species mean (incl. ASMFC) - Anomaly,-0.7433009430262703,NE,percentage points,All
+1963,Managed species mean (incl. ASMFC) - Anomaly,1.6669998535142256,NE,percentage points,All
+1964,Managed species mean (incl. ASMFC) - Anomaly,5.567107953032982,NE,percentage points,All
+1965,Managed species mean (incl. ASMFC) - Anomaly,5.126338826415857,NE,percentage points,All
+1966,Managed species mean (incl. ASMFC) - Anomaly,7.103127864305117,NE,percentage points,All
+1967,Managed species mean (incl. ASMFC) - Anomaly,5.1672669786190015,NE,percentage points,All
+1968,Managed species mean (incl. ASMFC) - Anomaly,4.921537241305159,NE,percentage points,All
+1969,Managed species mean (incl. ASMFC) - Anomaly,-4.4678208835596305,NE,percentage points,All
+1970,Managed species mean (incl. ASMFC) - Anomaly,4.20208059730287,NE,percentage points,All
+1971,Managed species mean (incl. ASMFC) - Anomaly,0.22707561679687085,NE,percentage points,All
+1972,Managed species mean (incl. ASMFC) - Anomaly,-0.3308478311055365,NE,percentage points,All
+1973,Managed species mean (incl. ASMFC) - Anomaly,-2.3558765227753664,NE,percentage points,All
+1974,Managed species mean (incl. ASMFC) - Anomaly,-4.738676684559663,NE,percentage points,All
+1975,Managed species mean (incl. ASMFC) - Anomaly,-5.461215459601286,NE,percentage points,All
+1976,Managed species mean (incl. ASMFC) - Anomaly,-0.36599150525413177,NE,percentage points,All
+1977,Managed species mean (incl. ASMFC) - Anomaly,-3.348045175893519,NE,percentage points,All
+1978,Managed species mean (incl. ASMFC) - Anomaly,-1.5008185069096882,NE,percentage points,All
+1979,Managed species mean (incl. ASMFC) - Anomaly,3.3086730176164645,NE,percentage points,All
+1980,Managed species mean (incl. ASMFC) - Anomaly,0.992247765940223,NE,percentage points,All
+1981,Managed species mean (incl. ASMFC) - Anomaly,1.8835862830838155,NE,percentage points,All
+1982,Managed species mean (incl. ASMFC) - Anomaly,-1.0222409875143539,NE,percentage points,All
+1983,Managed species mean (incl. ASMFC) - Anomaly,0.46226919596247434,NE,percentage points,All
+1984,Managed species mean (incl. ASMFC) - Anomaly,2.75528218613111,NE,percentage points,All
+1985,Managed species mean (incl. ASMFC) - Anomaly,-6.482601210743117,NE,percentage points,All
+1986,Managed species mean (incl. ASMFC) - Anomaly,-5.764169518315355,NE,percentage points,All
+1987,Managed species mean (incl. ASMFC) - Anomaly,0.7067959724837661,NE,percentage points,All
+1988,Managed species mean (incl. ASMFC) - Anomaly,3.6468940055681403,NE,percentage points,All
+1989,Managed species mean (incl. ASMFC) - Anomaly,-1.1632082429050605,NE,percentage points,All
+1990,Managed species mean (incl. ASMFC) - Anomaly,2.458899963697278,NE,percentage points,All
+1991,Managed species mean (incl. ASMFC) - Anomaly,-5.870386442725935,NE,percentage points,All
+1992,Managed species mean (incl. ASMFC) - Anomaly,2.646053943326857,NE,percentage points,All
+1993,Managed species mean (incl. ASMFC) - Anomaly,0.008285292859033197,NE,percentage points,All
+1994,Managed species mean (incl. ASMFC) - Anomaly,-2.9124420161727334,NE,percentage points,All
+1995,Managed species mean (incl. ASMFC) - Anomaly,-3.4803106234688648,NE,percentage points,All
+1996,Managed species mean (incl. ASMFC) - Anomaly,9.162988512359814,NE,percentage points,All
+1997,Managed species mean (incl. ASMFC) - Anomaly,0.6027831767962629,NE,percentage points,All
+1998,Managed species mean (incl. ASMFC) - Anomaly,8.475919923349815,NE,percentage points,All
+1999,Managed species mean (incl. ASMFC) - Anomaly,-10.262099452937415,NE,percentage points,All
+2000,Managed species mean (incl. ASMFC) - Anomaly,2.1589141303804924,NE,percentage points,All
+2001,Managed species mean (incl. ASMFC) - Anomaly,-2.959488966034141,NE,percentage points,All
+2002,Managed species mean (incl. ASMFC) - Anomaly,-4.293973706038036,NE,percentage points,All
+2003,Managed species mean (incl. ASMFC) - Anomaly,1.5921945052091018,NE,percentage points,All
+2004,Managed species mean (incl. ASMFC) - Anomaly,5.411902750040455,NE,percentage points,All
+2005,Managed species mean (incl. ASMFC) - Anomaly,3.502058520215444,NE,percentage points,All
+2006,Managed species mean (incl. ASMFC) - Anomaly,-0.7242340102773196,NE,percentage points,All
+2007,Managed species mean (incl. ASMFC) - Anomaly,8.31272999618659,NE,percentage points,All
+2008,Managed species mean (incl. ASMFC) - Anomaly,2.7182920357688514,NE,percentage points,All
+2009,Managed species mean (incl. ASMFC) - Anomaly,-7.23950778028376,NE,percentage points,All
+2010,Managed species mean (incl. ASMFC) - Anomaly,-2.2854826209714014,NE,percentage points,All
+2011,Managed species mean (incl. ASMFC) - Anomaly,-0.16211853194802092,NE,percentage points,All
+2012,Managed species mean (incl. ASMFC) - Anomaly,-9.010868874595111,NE,percentage points,All
+2013,Managed species mean (incl. ASMFC) - Anomaly,-13.242245908388334,NE,percentage points,All
+2014,Managed species mean (incl. ASMFC) - Anomaly,-14.0854998611215,NE,percentage points,All
+2015,Managed species mean (incl. ASMFC) - Anomaly,-13.088624779392253,NE,percentage points,All
+2016,Managed species mean (incl. ASMFC) - Anomaly,-15.065375775110352,NE,percentage points,All
+2017,Managed species mean (incl. ASMFC) - Anomaly,-8.69157727541799,NE,percentage points,All
+2018,Managed species mean (incl. ASMFC) - Anomaly,-5.988120583180865,NE,percentage points,All
+2019,Managed species mean (incl. ASMFC) - Anomaly,-16.855977577490684,NE,percentage points,All
+2020,Managed species mean (incl. ASMFC) - Anomaly,-4.924447198573446,NE,percentage points,All
+2021,Managed species mean (incl. ASMFC) - Anomaly,-15.220439902770902,NE,percentage points,All
+2022,Managed species mean (incl. ASMFC) - Anomaly,-9.177665114314813,NE,percentage points,All
+2023,Managed species mean (incl. ASMFC) - Anomaly,0.3099671040409556,NE,percentage points,All
+2024,Managed species mean (incl. ASMFC) - Anomaly,3.313573910043358,NE,percentage points,All
+2025,Managed species mean (incl. ASMFC) - Anomaly,4.072758896559723,NE,percentage points,All
 1959,Managed species mean - Anomaly,4.85603313021097,NE,percentage points,Federal
 1960,Managed species mean - Anomaly,-0.19568684734303451,NE,percentage points,Federal
 1961,Managed species mean - Anomaly,2.542106876294307,NE,percentage points,Federal
