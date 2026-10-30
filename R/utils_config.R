@@ -64,6 +64,11 @@ params <- list(
   soe_reports    = list(NE = c("NEFMC", "JOINT"), MA = c("MAFMC", "JOINT")),
   soe_mean_label = "Managed species mean",
   soe_var_sep    = " - ",
+  soe_reports    = list(NE = c("NEFMC", "JOINT", "ASMFC"),
+                        MA = c("MAFMC", "JOINT", "ASMFC")),
+  soe_optional_managers = "ASMFC",   # exported, but plots can include or exclude
+  soe_mean_label = "Managed species mean",
+  soe_var_sep    = " - ",
   
   # --- Output ---------------------------------------------------------
   make_maps = TRUE

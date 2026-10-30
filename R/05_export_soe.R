@@ -4,21 +4,25 @@
 #          State of the Ecosystem (SOE) report, in ecodata's long format
 #          (issue #25). Plotting is done in ecodata.
 #
-# Logic:   1. Species: adequate footprint (same set scored for the Risk Policy),
-#             federally managed only. Report assignment by manager:
-#             New England = NEFMC + JOINT, Mid-Atlantic = MAFMC + JOINT.
+# Logic:   1. Species: adequate footprint (same set scored for the Risk Policy).
+#             Report assignment by manager (params$soe_reports):
+#             New England = NEFMC + JOINT, Mid-Atlantic = MAFMC + JOINT, plus
+#             ASMFC species in both. A Manager column lets plots include or
+#             exclude the optional (ASMFC) species.
 #          2. S is the whole-footprint indicator from 02 (identical to the
 #             Risk Policy input). Incomplete falls are dropped.
 #          3. Anomaly = S - species' mean S over params$baseline_years.
-#          4. Regional mean = unweighted mean of species anomalies in each
-#             report, by year.
+#          4. Regional means = unweighted mean of species anomalies in each
+#             report, by year: one for federal species only (Manager =
+#             "Federal") and one including ASMFC species (Manager = "All").
 #          5. Niches and footprints are recalculated with each annual update,
 #             so the full historical series can change between SOE years.
 #
 # Output (data/soe/):
-#   CSV/RDS : thermal_habitat_soe.csv / .rds    (ecodata long format)
+#   CSV/RDS : thermal_habitat_soe.csv / .rds    (Time, Var, Value, EPU, Units, Manager)
 #   TXT     : thermal_habitat_soe_run_info.txt  (species lists, years, run date)
-#   PNG     : draft_heatmap_<scaled|raw>_<EPU>.png, draft_spaghetti_<EPU>.png (drafts)
+#   PNG     : draft_heatmap_<scaled|raw>_<EPU>[_with_ASMFC].png,
+#             draft_spaghetti_<EPU>[_with_ASMFC].png (drafts)
 #
 # Dependencies: tidyverse, here
 
@@ -45,20 +49,25 @@ niche      <- readRDS(paths$niche)
 
 adequate <- names(keep(footprints, ~ isTRUE(.x$adequate_footprint)))
 
-# One row per species x report (JOINT species appear in both reports)
+# One row per species x report (JOINT and ASMFC species appear in both reports)
 report_species <- imap_dfr(params$soe_reports, function(managers, epu) {
   niche |>
     filter(included, COMNAME %in% adequate, manager %in% managers) |>
     transmute(species = COMNAME, manager, EPU = epu)
 })
 
-message("Species per report:")
-report_species |> count(EPU) |> pwalk(~ message("  ", .x, ": ", .y))
+optional_label <- paste(params$soe_optional_managers, collapse = "/")
 
-not_federal <- setdiff(intersect(adequate, unique(indicator$species)), report_species$species)
-if (length(not_federal) > 0) {
-  message("Scored but not federally managed (not exported): ",
-          paste(species_label(not_federal), collapse = ", "))
+message("Species per report (", optional_label, " in brackets):")
+report_species |>
+  group_by(EPU) |>
+  summarise(n = n(), n_opt = sum(manager %in% params$soe_optional_managers), .groups = "drop") |>
+  pwalk(function(EPU, n, n_opt) message("  ", EPU, ": ", n, " [", n_opt, "]"))
+
+not_exported <- setdiff(intersect(adequate, unique(indicator$species)), report_species$species)
+if (length(not_exported) > 0) {
+  message("Scored but not assigned to a report (not exported): ",
+          paste(species_label(not_exported), collapse = ", "))
 }
 
 
@@ -94,6 +103,7 @@ species_long <- report_species |>
     Time    = year,
     species = species_label(species),
     EPU,
+    Manager = manager,
     `Percent suitable` = perc_suitable,
     Anomaly            = anomaly
   ) |>
@@ -108,34 +118,44 @@ species_long <- report_species |>
 # 4. Regional mean of anomalies
 # -------------------------------------------------------------------
 
-regional_mean <- species_long |>
-  filter(metric == "Anomaly") |>
-  group_by(Time, EPU) |>
-  summarise(Value = mean(Value), n_species = n(), .groups = "drop")
-
-# Every year should include every species in the report
-n_check <- regional_mean |> distinct(EPU, n_species)
-if (any(duplicated(n_check$EPU))) {
-  warning("Number of species in the regional mean varies by year; check the indicator file.")
+# Two versions so plots can include or exclude the optional managers:
+#   Manager = "Federal": federally managed species only
+#   Manager = "All"    : including optional (ASMFC) species
+regional_mean <- function(df, manager_label, var_label) {
+  df |>
+    filter(metric == "Anomaly") |>
+    group_by(Time, EPU) |>
+    summarise(Value = mean(Value), n_species = n(), .groups = "drop") |>
+    mutate(Manager = manager_label,
+           Var     = paste(var_label, "Anomaly", sep = params$soe_var_sep),
+           Units   = "percentage points")
 }
 
-regional_long <- regional_mean |>
-  transmute(
-    Time, EPU, Value,
-    Var   = paste(params$soe_mean_label, "Anomaly", sep = params$soe_var_sep),
-    Units = "percentage points"
-  )
+regional_long <- bind_rows(
+  regional_mean(filter(species_long, !Manager %in% params$soe_optional_managers),
+                "Federal", params$soe_mean_label),
+  regional_mean(species_long, "All",
+                paste0(params$soe_mean_label, " (incl. ", optional_label, ")"))
+)
+
+# Every year should include every species in the report
+n_check <- regional_long |> distinct(EPU, Manager, n_species)
+if (any(duplicated(n_check[c("EPU", "Manager")]))) {
+  warning("Number of species in a regional mean varies by year; check the indicator file.")
+}
+
+regional_long <- regional_long |> select(-n_species)
 
 
 # -------------------------------------------------------------------
-# 5. Combine and save (ecodata format: Time, Var, Value, EPU, Units)
+# 5. Combine and save (ecodata format + Manager column)
 # -------------------------------------------------------------------
 
 soe <- bind_rows(
-  species_long |> select(Time, Var, Value, EPU, Units),
-  regional_long
+  species_long |> select(Time, Var, Value, EPU, Units, Manager),
+  regional_long |> select(Time, Var, Value, EPU, Units, Manager)
 ) |>
-  arrange(EPU, Var, Time)
+  arrange(EPU, Manager, Var, Time)
 
 saveRDS(soe, file.path(dir_soe, "thermal_habitat_soe.rds"))
 write_csv(soe, file.path(dir_soe, "thermal_habitat_soe.csv"))
@@ -158,8 +178,10 @@ run_info <- c(
   if (nrow(incomplete) > 0) paste("Dropped incomplete falls:", paste(incomplete$year, collapse = ", ")),
   "",
   imap_chr(split(report_species, report_species$EPU), function(d, epu) {
-    paste0(epu, " (", nrow(d), " species): ",
-           paste(species_label(sort(d$species)), collapse = ", "))
+    d <- arrange(d, species)
+    paste0(epu, " (", nrow(d), " species; ",
+           sum(d$manager %in% params$soe_optional_managers), " ", optional_label, "): ",
+           paste0(species_label(d$species), " [", d$manager, "]", collapse = ", "))
   })
 )
 writeLines(run_info, file.path(dir_soe, "thermal_habitat_soe_run_info.txt"))
@@ -173,6 +195,8 @@ writeLines(run_info, file.path(dir_soe, "thermal_habitat_soe_run_info.txt"))
 #              binned into quintiles across all species (as plot_condition).
 #              "raw"    = continuous percent suitable.
 #   Spaghetti: species anomalies (grey) + mean of managed species (bold).
+#   Each figure is drawn without and with the optional (ASMFC) species
+#   ("_with_ASMFC" in the file name), as the ecodata argument would.
 # Colour palettes are viridis / rocket-mako (colour-blind safe), as in
 # plot_condition. ecodata themes and GLS trend lines are used if ecodata is
 # installed; otherwise ggplot2 equivalents are used.
@@ -202,11 +226,20 @@ shade_layer <- function(epu, years) {
                     fill = fill, alpha = alpha)
 }
 
-plot_heatmap <- function(epu, plottype = c("scaled", "raw")) {
+keep_species <- function(df, include_optional) {
+  if (include_optional) df else filter(df, !Manager %in% params$soe_optional_managers)
+}
+
+title_suffix <- function(include_optional) {
+  if (include_optional) paste0(" (incl. ", optional_label, ")") else ""
+}
+
+plot_heatmap <- function(epu, plottype = c("scaled", "raw"), include_optional = FALSE) {
   
   plottype <- match.arg(plottype)
   
   fix <- species_long |>
+    keep_species(include_optional) |>
     filter(EPU == epu, metric == "Percent suitable") |>
     group_by(species) |>
     mutate(scaleVal = if (plottype == "scaled") as.numeric(scale(Value)) else Value) |>
@@ -258,14 +291,15 @@ plot_heatmap <- function(epu, plottype = c("scaled", "raw")) {
       panel.grid.major = element_blank(),
       panel.grid.minor = element_blank()
     ) +
-    ggtitle(paste0("Fall thermal habitat suitability for species managed in ", report_long[[epu]])) +
+    ggtitle(paste0("Fall thermal habitat suitability for species managed in ", report_long[[epu]],
+                   title_suffix(include_optional))) +
     soe_theme()
 }
 
-plot_spaghetti <- function(epu, add_gls = TRUE) {
+plot_spaghetti <- function(epu, add_gls = TRUE, include_optional = FALSE) {
   
-  anom      <- species_long |> filter(EPU == epu, metric == "Anomaly")
-  mean_line <- regional_long |> filter(EPU == epu)
+  anom      <- species_long |> keep_species(include_optional) |> filter(EPU == epu, metric == "Anomaly")
+  mean_line <- regional_long |> filter(EPU == epu, Manager == if (include_optional) "All" else "Federal")
   
   p <- ggplot(anom, aes(x = Time, y = Value)) +
     shade_layer(epu, anom$Time) +
@@ -280,7 +314,8 @@ plot_spaghetti <- function(epu, add_gls = TRUE) {
   p +
     labs(
       y = "Anomaly (percentage points)",
-      title = paste0("Fall thermal habitat anomaly, species managed in ", report_long[[epu]])
+      title = paste0("Fall thermal habitat anomaly, species managed in ", report_long[[epu]],
+                     title_suffix(include_optional))
     ) +
     theme_bw() +
     theme(axis.title.x = element_blank(),
@@ -292,20 +327,26 @@ save_plot <- function(p, file, width, height) {
   ggsave(file.path(dir_soe, file), p, width = width, height = height, dpi = 300, bg = "white")
 }
 
+opt_tag <- paste0("_with_", gsub("[^A-Za-z0-9]+", "_", optional_label))
+
 walk(unique(soe$EPU), function(epu) {
-  
-  n_sp <- n_distinct(species_long$species[species_long$EPU == epu])
-  
-  for (pt in c("scaled", "raw")) {
-    save_plot(plot_heatmap(epu, pt), paste0("draft_heatmap_", pt, "_", epu, ".png"),
-              width = 9, height = max(3, 0.2 * n_sp + 1.5))
+  for (inc in c(FALSE, TRUE)) {
+    
+    tag  <- if (inc) opt_tag else ""
+    sp   <- keep_species(species_long, inc)
+    n_sp <- n_distinct(sp$species[sp$EPU == epu])
+    
+    for (pt in c("scaled", "raw")) {
+      save_plot(plot_heatmap(epu, pt, inc), paste0("draft_heatmap_", pt, "_", epu, tag, ".png"),
+                width = 9, height = max(3, 0.2 * n_sp + 1.5))
+    }
+    
+    # Fall back to no trend line if the GLS layer fails
+    f_spag <- paste0("draft_spaghetti_", epu, tag, ".png")
+    ok <- tryCatch({ save_plot(plot_spaghetti(epu, TRUE, inc), f_spag, 8, 4.5); TRUE },
+                   error = function(e) { message("  GLS trend skipped (", conditionMessage(e), ")"); FALSE })
+    if (!ok) save_plot(plot_spaghetti(epu, FALSE, inc), f_spag, 8, 4.5)
   }
-  
-  # Fall back to no trend line if the GLS layer fails
-  p_spag <- plot_spaghetti(epu, add_gls = TRUE)
-  ok <- tryCatch({ save_plot(p_spag, paste0("draft_spaghetti_", epu, ".png"), 8, 4.5); TRUE },
-                 error = function(e) { message("  GLS trend skipped (", conditionMessage(e), ")"); FALSE })
-  if (!ok) save_plot(plot_spaghetti(epu, add_gls = FALSE), paste0("draft_spaghetti_", epu, ".png"), 8, 4.5)
 })
 
 message("Draft figures saved to: ", dir_soe,

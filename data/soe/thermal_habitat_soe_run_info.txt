@@ -5,5 +5,5 @@ Niche seasons: all
 Minimum positive tows: 50
 Minimum % of tows in footprint: 75
 
-MA (10 species): Atlantic Mackerel, Black Sea Bass, Bluefish, Butterfish, Goosefish, Longfin Squid, Northern Shortfin Squid, Scup, Spiny Dogfish, Summer Flounder
-NE (24 species): Acadian Redfish, American Plaice, Atlantic Cod, Atlantic Herring, Barndoor Skate, Clearnose Skate, Goosefish, Haddock, Little Skate, Ocean Pout, Pollock, Red Hake, Rosette Skate, Sea Scallop, Silver Hake, Smooth Skate, Spiny Dogfish, Thorny Skate, White Hake, Windowpane, Winter Flounder, Winter Skate, Witch Flounder, Yellowtail Flounder
+MA (10 species; 0 ASMFC): Atlantic Mackerel [MAFMC], Black Sea Bass [MAFMC], Bluefish [MAFMC], Butterfish [MAFMC], Goosefish [JOINT], Longfin Squid [MAFMC], Northern Shortfin Squid [MAFMC], Scup [MAFMC], Spiny Dogfish [JOINT], Summer Flounder [MAFMC]
+NE (24 species; 0 ASMFC): Acadian Redfish [NEFMC], American Plaice [NEFMC], Atlantic Cod [NEFMC], Atlantic Herring [NEFMC], Barndoor Skate [NEFMC], Clearnose Skate [NEFMC], Goosefish [JOINT], Haddock [NEFMC], Little Skate [NEFMC], Ocean Pout [NEFMC], Pollock [NEFMC], Red Hake [NEFMC], Rosette Skate [NEFMC], Sea Scallop [NEFMC], Silver Hake [NEFMC], Smooth Skate [NEFMC], Spiny Dogfish [JOINT], Thorny Skate [NEFMC], White Hake [NEFMC], Windowpane [NEFMC], Winter Flounder [NEFMC], Winter Skate [NEFMC], Witch Flounder [NEFMC], Yellowtail Flounder [NEFMC]
