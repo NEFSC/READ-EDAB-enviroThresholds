@@ -7,19 +7,19 @@
 # Logic:   1. Species: adequate footprint (same set scored for the Risk Policy).
 #             Report assignment by manager (params$soe_reports):
 #             New England = NEFMC + JOINT, Mid-Atlantic = MAFMC + JOINT, plus
-#             ASMFC species in both. A Manager column lets plots include or
+#             ASMFC species in both. A Jurisdiction column lets plots include or
 #             exclude the optional (ASMFC) species.
 #          2. S is the whole-footprint indicator from 02 (identical to the
 #             Risk Policy input). Incomplete falls are dropped.
 #          3. Anomaly = S - species' mean S over params$baseline_years.
 #          4. Regional means = unweighted mean of species anomalies in each
-#             report, by year: one for federal species only (Manager =
-#             "Federal") and one including ASMFC species (Manager = "All").
+#             report, by year: one for federal species only (Jurisdiction =
+#             "Federal") and one including ASMFC species (Jurisdiction = "All").
 #          5. Niches and footprints are recalculated with each annual update,
 #             so the full historical series can change between SOE years.
 #
 # Output (data/soe/):
-#   CSV/RDS : thermal_habitat_soe.csv / .rds    (Time, Var, Value, EPU, Units, Manager)
+#   CSV/RDS : thermal_habitat_soe.csv / .rds    (Time, Var, Value, EPU, Units, Jurisdiction)
 #   TXT     : thermal_habitat_soe_run_info.txt  (species lists, years, run date)
 #   PNG     : draft_heatmap_<scaled|raw>_<EPU>[_with_ASMFC].png,
 #             draft_spaghetti_<EPU>[_with_ASMFC].png (drafts)
@@ -103,7 +103,7 @@ species_long <- report_species |>
     Time    = year,
     species = species_label(species),
     EPU,
-    Manager = manager,
+    Jurisdiction = manager,
     `Percent suitable` = perc_suitable,
     Anomaly            = anomaly
   ) |>
@@ -119,28 +119,28 @@ species_long <- report_species |>
 # -------------------------------------------------------------------
 
 # Two versions so plots can include or exclude the optional managers:
-#   Manager = "Federal": federally managed species only
-#   Manager = "All"    : including optional (ASMFC) species
+#   Jurisdiction = "Federal": federally managed species only
+#   Jurisdiction = "All"    : including optional (ASMFC) species
 regional_mean <- function(df, manager_label, var_label) {
   df |>
     filter(metric == "Anomaly") |>
     group_by(Time, EPU) |>
     summarise(Value = mean(Value), n_species = n(), .groups = "drop") |>
-    mutate(Manager = manager_label,
+    mutate(Jurisdiction = manager_label,
            Var     = paste(var_label, "Anomaly", sep = params$soe_var_sep),
            Units   = "percentage points")
 }
 
 regional_long <- bind_rows(
-  regional_mean(filter(species_long, !Manager %in% params$soe_optional_managers),
+  regional_mean(filter(species_long, !Jurisdiction %in% params$soe_optional_managers),
                 "Federal", params$soe_mean_label),
   regional_mean(species_long, "All",
                 paste0(params$soe_mean_label, " (incl. ", optional_label, ")"))
 )
 
 # Every year should include every species in the report
-n_check <- regional_long |> distinct(EPU, Manager, n_species)
-if (any(duplicated(n_check[c("EPU", "Manager")]))) {
+n_check <- regional_long |> distinct(EPU, Jurisdiction, n_species)
+if (any(duplicated(n_check[c("EPU", "Jurisdiction")]))) {
   warning("Number of species in a regional mean varies by year; check the indicator file.")
 }
 
@@ -148,14 +148,14 @@ regional_long <- regional_long |> select(-n_species)
 
 
 # -------------------------------------------------------------------
-# 5. Combine and save (ecodata format + Manager column)
+# 5. Combine and save (ecodata format + Jurisdiction column)
 # -------------------------------------------------------------------
 
 soe <- bind_rows(
-  species_long |> select(Time, Var, Value, EPU, Units, Manager),
-  regional_long |> select(Time, Var, Value, EPU, Units, Manager)
+  species_long |> select(Time, Var, Value, EPU, Units, Jurisdiction),
+  regional_long |> select(Time, Var, Value, EPU, Units, Jurisdiction)
 ) |>
-  arrange(EPU, Manager, Var, Time)
+  arrange(EPU, Jurisdiction, Var, Time)
 
 saveRDS(soe, file.path(dir_soe, "thermal_habitat_soe.rds"))
 write_csv(soe, file.path(dir_soe, "thermal_habitat_soe.csv"))
@@ -227,7 +227,7 @@ shade_layer <- function(epu, years) {
 }
 
 keep_species <- function(df, include_optional) {
-  if (include_optional) df else filter(df, !Manager %in% params$soe_optional_managers)
+  if (include_optional) df else filter(df, !Jurisdiction %in% params$soe_optional_managers)
 }
 
 title_suffix <- function(include_optional) {
@@ -299,7 +299,7 @@ plot_heatmap <- function(epu, plottype = c("scaled", "raw"), include_optional = 
 plot_spaghetti <- function(epu, add_gls = TRUE, include_optional = FALSE) {
   
   anom      <- species_long |> keep_species(include_optional) |> filter(EPU == epu, metric == "Anomaly")
-  mean_line <- regional_long |> filter(EPU == epu, Manager == if (include_optional) "All" else "Federal")
+  mean_line <- regional_long |> filter(EPU == epu, Jurisdiction == if (include_optional) "All" else "Federal")
   
   p <- ggplot(anom, aes(x = Time, y = Value)) +
     shade_layer(epu, anom$Time) +

@@ -1,4 +1,4 @@
-Run date: 2026-10-30
+Run date: 2026-11-05
 Years: 1959 - 2025
 Baseline for anomalies: 1982 - 2011
 Niche seasons: all
