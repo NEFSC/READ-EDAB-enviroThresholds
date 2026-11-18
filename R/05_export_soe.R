@@ -7,19 +7,19 @@
 # Logic:   1. Species: adequate footprint (same set scored for the Risk Policy).
 #             Report assignment by manager (params$soe_reports):
 #             New England = NEFMC + JOINT, Mid-Atlantic = MAFMC + JOINT, plus
-#             ASMFC species in both. A Jurisdiction column lets plots include or
-#             exclude the optional (ASMFC) species.
+#             ASMFC species in both. Jurisdiction is added in ecodata
+#             (get_thermal_suitability.R), not exported here.
 #          2. S is the whole-footprint indicator from 02 (identical to the
 #             Risk Policy input). Incomplete falls are dropped.
 #          3. Anomaly = S - species' mean S over params$baseline_years.
 #          4. Regional means = unweighted mean of species anomalies in each
-#             report, by year: one for federal species only (Jurisdiction =
-#             "Federal") and one including ASMFC species (Jurisdiction = "All").
+#             report, by year: one for federal species only and one including
+#             ASMFC species (distinguished by Var).
 #          5. Niches and footprints are recalculated with each annual update,
 #             so the full historical series can change between SOE years.
 #
 # Output (data/soe/):
-#   CSV/RDS : thermal_habitat_soe.csv / .rds    (Time, Var, Value, EPU, Units, Jurisdiction)
+#   CSV/RDS : thermal_habitat_soe.csv / .rds    (Time, Var, Value, EPU, Units)
 #   TXT     : thermal_habitat_soe_run_info.txt  (species lists, years, run date)
 #   PNG     : draft_heatmap_<scaled|raw>_<EPU>[_with_ASMFC].png,
 #             draft_spaghetti_<EPU>[_with_ASMFC].png (drafts)
@@ -110,7 +110,7 @@ species_long <- report_species |>
   pivot_longer(c(`Percent suitable`, Anomaly), names_to = "metric", values_to = "Value") |>
   mutate(
     Var   = paste(species, metric, sep = params$soe_var_sep),
-    Units = if_else(metric == "Anomaly", "percentage points", "percent")
+    Units = "%"
   )
 
 
@@ -128,7 +128,7 @@ regional_mean <- function(df, manager_label, var_label) {
     summarise(Value = mean(Value), n_species = n(), .groups = "drop") |>
     mutate(Jurisdiction = manager_label,
            Var     = paste(var_label, "Anomaly", sep = params$soe_var_sep),
-           Units   = "percentage points")
+           Units   = "%")
 }
 
 regional_long <- bind_rows(
@@ -148,14 +148,16 @@ regional_long <- regional_long |> select(-n_species)
 
 
 # -------------------------------------------------------------------
-# 5. Combine and save (ecodata format + Jurisdiction column)
+# 5. Combine and save (ecodata format)
 # -------------------------------------------------------------------
+# Jurisdiction is kept internally for the draft figures (section 7) but is
+# not exported; ecodata adds it from species_groupings.
 
 soe <- bind_rows(
-  species_long |> select(Time, Var, Value, EPU, Units, Jurisdiction),
-  regional_long |> select(Time, Var, Value, EPU, Units, Jurisdiction)
+  species_long |> select(Time, Var, Value, EPU, Units),
+  regional_long |> select(Time, Var, Value, EPU, Units)
 ) |>
-  arrange(EPU, Jurisdiction, Var, Time)
+  arrange(EPU, Var, Time)
 
 saveRDS(soe, file.path(dir_soe, "thermal_habitat_soe.rds"))
 write_csv(soe, file.path(dir_soe, "thermal_habitat_soe.csv"))
