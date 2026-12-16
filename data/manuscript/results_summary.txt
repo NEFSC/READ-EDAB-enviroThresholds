@@ -1,0 +1,759 @@
+
+
+==============================================================================
+0. RUN INFORMATION
+==============================================================================
+Date: 2026-12-15 15:32:37 
+Git commit: fa61a26 
+Git branch: dev 
+R: R version 4.6.0 (2026-04-24 ucrt) 
+Package versions: terra 1.8.70 | exactextractr 0.10.1 | sf 1.1.1 
+
+Key parameters:
+List of 10
+ $ season_days                  : num 91
+ $ niche_seasons                : NULL
+ $ min_positive_tows            : num 50
+ $ min_stations_per_stratum_year: num 3
+ $ min_pct_tows_in_footprint    : num 75
+ $ footprint_years              : NULL
+ $ erddap_last_year             : num 2020
+ $ baseline_years               : int [1:30] 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 ...
+ $ min_baseline_sd              : num 3
+ $ low_sd_flag                  : num 3
+
+
+==============================================================================
+1. THERMAL NICHES
+==============================================================================
+Columns: COMNAME, SCINAME, manager, n_tows, n_tows_fall, n_tows_nefsc, n_tows_massdmf, n_years, tmin, tmax, included, source 
+
+Species in niche table: 51 
+Included (enough positive tows): 48 
+Excluded:
+# A tibble: 3 × 12
+  COMNAME           SCINAME              manager n_tows n_tows_fall n_tows_nefsc n_tows_massdmf n_years  tmin  tmax included source                                    
+  <chr>             <fct>                <chr>    <int>       <int>        <int>          <int>   <int> <dbl> <dbl> <lgl>    <chr>                                     
+1 AMERICAN EEL      ANGUILLA ROSTRATA    ASMFC       27          10           16             11      19  7.52  19.8 FALSE    Survey (all seasons, 10th-90th percentile)
+2 ATLANTIC SALMON   SALMO SALAR          NEFMC        1           1            1              0       1  8.7    8.7 FALSE    Survey (all seasons, 10th-90th percentile)
+3 BLUELINE TILEFISH CAULOLATILUS MICROPS MAFMC       44          23           44              0      22  9.98  14.9 FALSE    Survey (all seasons, 10th-90th percentile)
+
+Full niche table:
+# A tibble: 51 × 12
+   COMNAME                 SCINAME                          manager n_tows n_tows_fall n_tows_nefsc n_tows_massdmf n_years  tmin  tmax included source                                    
+   <chr>                   <fct>                            <chr>    <int>       <int>        <int>          <int>   <int> <dbl> <dbl> <lgl>    <chr>                                     
+ 1 ACADIAN REDFISH         "SEBASTES FASCIATUS"             NEFMC     6989        3975         6760            229      63  4.7   9.6  TRUE     Survey (all seasons, 10th-90th percentile)
+ 2 ALEWIFE                 "ALOSA PSEUDOHARENGUS"           ASMFC    11195        2715         9284           1911      64  4.2  10.9  TRUE     Survey (all seasons, 10th-90th percentile)
+ 3 AMERICAN EEL            "ANGUILLA ROSTRATA"              ASMFC       27          10           16             11      19  7.52 19.8  FALSE    Survey (all seasons, 10th-90th percentile)
+ 4 AMERICAN PLAICE         "HIPPOGLOSSOIDES PLATESSOIDES"   NEFMC    10102        4867         8377           1725      63  4.2   9.51 TRUE     Survey (all seasons, 10th-90th percentile)
+ 5 AMERICAN SHAD           "ALOSA SAPIDISSIMA"              ASMFC     3852        1075         3144            708      64  4.59 12.0  TRUE     Survey (all seasons, 10th-90th percentile)
+ 6 ATLANTIC COD            "GADUS MORHUA"                   NEFMC    12932        4660         8787           4145      64  4.3  11.4  TRUE     Survey (all seasons, 10th-90th percentile)
+ 7 ATLANTIC CROAKER        "MICROPOGONIAS UNDULATUS"        ASMFC     2262        1958         2261              1      58 13.5  25.1  TRUE     Survey (all seasons, 10th-90th percentile)
+ 8 ATLANTIC HALIBUT        "HIPPOGLOSSUS HIPPOGLOSSUS"      NEFMC      887         414          845             42      63  4.25 10.6  TRUE     Survey (all seasons, 10th-90th percentile)
+ 9 ATLANTIC HERRING        "CLUPEA HARENGUS"                NEFMC    11826        3869        10078           1748      64  4.26 10.4  TRUE     Survey (all seasons, 10th-90th percentile)
+10 ATLANTIC MACKEREL       "SCOMBER SCOMBRUS"               MAFMC     5579        1859         5370            209      64  5.35 12.8  TRUE     Survey (all seasons, 10th-90th percentile)
+11 ATLANTIC SALMON         "SALMO SALAR"                    NEFMC        1           1            1              0       1  8.7   8.7  FALSE    Survey (all seasons, 10th-90th percentile)
+12 ATLANTIC STURGEON       "ACIPENSER OXYRHYNCHUS"          ASMFC      104          30          100              4      45  4.48 20.1  TRUE     Survey (all seasons, 10th-90th percentile)
+13 ATLANTIC SURFCLAM       "SPISULA SOLIDISSIMA"            MAFMC      423         179           80            343      50  6.49 19.1  TRUE     Survey (all seasons, 10th-90th percentile)
+14 BARNDOOR SKATE          "DIPTURUS LAEVIS"                NEFMC     2005        1074         1984             21      57  5.80 13.7  TRUE     Survey (all seasons, 10th-90th percentile)
+15 BLACK SEA BASS          "CENTROPRISTIS STRIATA"          MAFMC     6492        3966         3760           2732      63  8.59 21.6  TRUE     Survey (all seasons, 10th-90th percentile)
+16 BLUEBACK HERRING        "ALOSA AESTIVALIS"               ASMFC     5381         916         4499            882      63  3.99 10.7  TRUE     Survey (all seasons, 10th-90th percentile)
+17 BLUEFISH                "POMATOMUS SALTATRIX"            MAFMC     3661        3398         3161            500      61 12.6  23.3  TRUE     Survey (all seasons, 10th-90th percentile)
+18 BLUELINE TILEFISH       "CAULOLATILUS MICROPS"           MAFMC       44          23           44              0      22  9.98 14.9  FALSE    Survey (all seasons, 10th-90th percentile)
+19 BUTTERFISH              "PEPRILUS TRIACANTHUS"           MAFMC    18581       13578        14085           4496      64  8    20.4  TRUE     Survey (all seasons, 10th-90th percentile)
+20 CLEARNOSE SKATE         "RAJA EGLANTERIA"                NEFMC     2677        1617         2593             84      60  7.4  22.6  TRUE     Survey (all seasons, 10th-90th percentile)
+21 CRAB,RED DEEPSEA        "CHACEON QUINQUEDENS"            NEFMC      487         261          487              0      55  5.47 10.3  TRUE     Survey (all seasons, 10th-90th percentile)
+22 GOOSEFISH               "LOPHIUS AMERICANUS"             JOINT     8334        4761         7509            825      64  5.4  12.5  TRUE     Survey (all seasons, 10th-90th percentile)
+23 HADDOCK                 "MELANOGRAMMUS AEGLEFINUS"       NEFMC    10374        5732         9535            839      63  4.65 11.2  TRUE     Survey (all seasons, 10th-90th percentile)
+24 HORSESHOE CRAB          "LIMULUS POLYPHEMUS"             ASMFC     2920        1421         2162            758      53  5.2  21.8  TRUE     Survey (all seasons, 10th-90th percentile)
+25 LITTLE SKATE            "LEUCORAJA ERINACEA"             NEFMC    20423        9257        14252           6171      64  4.6  16.9  TRUE     Survey (all seasons, 10th-90th percentile)
+26 LONGFIN SQUID           "LOLIGO PEALEII"                 MAFMC    22867       15147        16948           5919      64  7.83 20.5  TRUE     Survey (all seasons, 10th-90th percentile)
+27 NORTHERN SHORTFIN SQUID "ILLEX ILLECEBROSUS"             MAFMC    10415        8425         9895            520      64  7.01 14.0  TRUE     Survey (all seasons, 10th-90th percentile)
+28 OCEAN POUT              "ZOARCES AMERICANUS"             NEFMC     8823        2857         6116           2707      64  4.05 10.5  TRUE     Survey (all seasons, 10th-90th percentile)
+29 OCEAN QUAHOG            "ARCTICA ISLANDICA"              MAFMC      316         151           43            273      48  5    14.4  TRUE     Survey (all seasons, 10th-90th percentile)
+30 OFFSHORE HAKE           "MERLUCCIUS ALBIDUS"             NEFMC     1151         603         1150              1      63  7.4  12.9  TRUE     Survey (all seasons, 10th-90th percentile)
+31 POLLOCK                 "POLLACHIUS VIRENS"              NEFMC     4913        2083         4280            633      63  4.5  10.6  TRUE     Survey (all seasons, 10th-90th percentile)
+32 RED HAKE                "UROPHYCIS CHUSS"                NEFMC    18714        9172        14969           3745      64  4.82 12.8  TRUE     Survey (all seasons, 10th-90th percentile)
+33 ROSETTE SKATE           "LEUCORAJA GARMANI"              NEFMC     1437         831         1437              0      63  9.12 14.3  TRUE     Survey (all seasons, 10th-90th percentile)
+34 SCUP                    "STENOTOMUS CHRYSOPS"            MAFMC     8949        6250         5481           3468      64 10    22.3  TRUE     Survey (all seasons, 10th-90th percentile)
+35 SEA SCALLOP             "PLACOPECTEN MAGELLANICUS"       NEFMC     8753        4817         7546           1207      64  4.9  13.4  TRUE     Survey (all seasons, 10th-90th percentile)
+36 SILVER HAKE             "MERLUCCIUS BILINEARIS"          NEFMC    25710       13194        21590           4120      64  5    13.6  TRUE     Survey (all seasons, 10th-90th percentile)
+37 SMOOTH SKATE            "MALACORAJA SENTA"               NEFMC     2999        1535         2984             15      62  5     9.35 TRUE     Survey (all seasons, 10th-90th percentile)
+38 SPINY DOGFISH           "SQUALUS ACANTHIAS"              JOINT    17868        8025        15955           1913      64  5.28 13.5  TRUE     Survey (all seasons, 10th-90th percentile)
+39 SPOT                    "LEIOSTOMUS XANTHURUS"           ASMFC     2368        2053         2319             49      56 13.8  25    TRUE     Survey (all seasons, 10th-90th percentile)
+40 STRIPED BASS            "MORONE SAXATILIS"               ASMFC      786         191          625            161      49  4.63 17.4  TRUE     Survey (all seasons, 10th-90th percentile)
+41 SUMMER FLOUNDER         "PARALICHTHYS DENTATUS"          MAFMC    10797        5588         7612           3185      64  6.43 21.1  TRUE     Survey (all seasons, 10th-90th percentile)
+42 TAUTOG                  "TAUTOGA ONITIS"                 ASMFC     1274         554          213           1061      55  8.9  20.5  TRUE     Survey (all seasons, 10th-90th percentile)
+43 THORNY SKATE            "AMBLYRAJA RADIATA"              NEFMC     5477        3047         5063            414      62  4.32  9.6  TRUE     Survey (all seasons, 10th-90th percentile)
+44 TILEFISH                "LOPHOLATILUS CHAMAELEONTICEPS"  MAFMC      212          94          212              0      46  9.18 14.1  TRUE     Survey (all seasons, 10th-90th percentile)
+45 WEAKFISH                "CYNOSCION REGALIS"              ASMFC     2650        2205         2493            157      60 12.1  24.0  TRUE     Survey (all seasons, 10th-90th percentile)
+46 WHITE HAKE              "UROPHYCIS TENUIS"               NEFMC     9673        5791         8216           1457      63  5.3  11.5  TRUE     Survey (all seasons, 10th-90th percentile)
+47 WINDOWPANE              "SCOPHTHALMUS AQUOSUS"           NEFMC    14932        6742         9565           5367      64  4.6  18.5  TRUE     Survey (all seasons, 10th-90th percentile)
+48 WINTER FLOUNDER         "PSEUDOPLEURONECTES AMERICANUS " NEFMC    15002        6389         8351           6651      64  4.3  15    TRUE     Survey (all seasons, 10th-90th percentile)
+49 WINTER SKATE            "LEUCORAJA OCELLATA"             NEFMC    12439        5322         8618           3821      64  4.52 16.4  TRUE     Survey (all seasons, 10th-90th percentile)
+50 WITCH FLOUNDER          "GLYPTOCEPHALUS CYNOGLOSSUS"     NEFMC     7026        3332         6479            547      63  4.7  10.2  TRUE     Survey (all seasons, 10th-90th percentile)
+51 YELLOWTAIL FLOUNDER     "LIMANDA FERRUGINEA "            NEFMC    11208        4878         7725           3483      63  4.2  12.5  TRUE     Survey (all seasons, 10th-90th percentile)
+wrote 1.80kB in  0s, 40.96MB/s                                                                                                                                                                                                      wrote 2.15GB in  0s, 2.15GB/s                                                                                                                                                                                                      
+Niche width (tmax - tmin) among included species:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  4.352   6.326   8.100   9.075  12.023  16.580 
+Narrowest:
+# A tibble: 3 × 4
+  COMNAME           tmin  tmax width
+  <chr>            <dbl> <dbl> <dbl>
+1 SMOOTH SKATE      5     9.35  4.35
+2 CRAB,RED DEEPSEA  5.47 10.3   4.8 
+3 TILEFISH          9.18 14.1   4.88
+Widest:
+# A tibble: 3 × 4
+  COMNAME            tmin  tmax width
+  <chr>             <dbl> <dbl> <dbl>
+1 HORSESHOE CRAB     5.2   21.8  16.6
+2 ATLANTIC STURGEON  4.48  20.1  15.7
+3 CLEARNOSE SKATE    7.4   22.6  15.2
+
+
+==============================================================================
+2. HISTORIC FOOTPRINTS
+==============================================================================
+Columns: species, n_tows, n_tows_in_strata, n_tows_in_footprint, n_strata, area_km2, pct_tows_in_footprint, adequate_footprint, geometry 
+
+# A tibble: 47 × 9
+   species                 n_tows n_tows_in_strata n_tows_in_footprint n_strata area_km2 pct_tows_in_footprint adequate_footprint
+   <chr>                    <int>            <int>               <int>    <int>    <dbl>                 <dbl> <lgl>             
+ 1 ACADIAN REDFISH           4492             4269                4208       26  110286.                  93.7 TRUE              
+ 2 ALEWIFE                   2977             2940                2812       38  159143.                  94.5 TRUE              
+ 3 AMERICAN PLAICE           5433             5230                5131       34  149685.                  94.4 TRUE              
+ 4 AMERICAN SHAD             1179             1174                1005       26  117263.                  85.2 TRUE              
+ 5 ATLANTIC COD              5182             5019                4916       40  154400.                  94.9 TRUE              
+ 6 ATLANTIC CROAKER          2181             2156                1939       37   54410.                  88.9 TRUE              
+ 7 ATLANTIC HALIBUT           464              433                 269        8   30215.                  58.0 FALSE             
+ 8 ATLANTIC HERRING          4343             4332                4144       38  158950.                  95.4 TRUE              
+ 9 ATLANTIC MACKEREL         2045             2014                1822       38  165745.                  89.1 TRUE              
+10 ATLANTIC SURFCLAM          184              184                 100        3    1939.                  54.3 FALSE             
+11 BARNDOOR SKATE            1153             1147                 973       19   96624.                  84.4 TRUE              
+12 BLACK SEA BASS            4270             4250                3672       47   99816.                  86.0 TRUE              
+13 BLUEBACK HERRING           996              993                 785       19   69095.                  78.8 TRUE              
+14 BLUEFISH                  3854             3830                3383       57  129103.                  87.8 TRUE              
+15 BUTTERFISH               15009            14932               14276      104  259054.                  95.1 TRUE              
+16 CLEARNOSE SKATE           1790             1770                1400       36   66493.                  78.2 TRUE              
+17 CRAB,RED DEEPSEA           312              279                 165        7   35536.                  52.9 FALSE             
+18 GOOSEFISH                 5302             5181                4813       51  212704.                  90.8 TRUE              
+19 HADDOCK                   6317             6114                6042       46  201832.                  95.6 TRUE              
+20 HORSESHOE CRAB            1557             1545                1108       27   36951.                  71.2 FALSE             
+21 LITTLE SKATE             10018             9988                9663       67  167420.                  96.5 TRUE              
+22 LONGFIN SQUID            16786            16625               16289      123  273183.                  97.0 TRUE              
+23 NORTHERN SHORTFIN SQUID   9589             9313                9234       70  243212.                  96.3 TRUE              
+24 OCEAN POUT                3154             3125                2988       36  156465.                  94.7 TRUE              
+25 OCEAN QUAHOG               151              151                  50        2     661.                  33.1 FALSE             
+26 OFFSHORE HAKE              774              682                 509       11    6711.                  65.8 FALSE             
+27 POLLOCK                   2334             2281                2084       26  103319.                  89.3 TRUE              
+28 RED HAKE                 10206            10109                9821       70  232649.                  96.2 TRUE              
+29 ROSETTE SKATE              969              941                 799       18   30071.                  82.5 TRUE              
+30 SCUP                      6912             6896                6591       76  156894.                  95.4 TRUE              
+31 SEA SCALLOP               5298             5293                5053       44  181953.                  95.4 TRUE              
+32 SILVER HAKE              14817            14553               14323       89  248163.                  96.7 TRUE              
+33 SMOOTH SKATE              1735             1700                1556       17   88120.                  89.7 TRUE              
+34 SPINY DOGFISH             8951             8912                8608       79  235392.                  96.2 TRUE              
+35 SPOT                      2326             2287                1987       44   65224.                  85.4 TRUE              
+36 STRIPED BASS               201              201                  32        4    2716.                  15.9 FALSE             
+37 SUMMER FLOUNDER           6115             6101                5628       62  139281.                  92.0 TRUE              
+38 TAUTOG                     576              574                 429        7    3659.                  74.5 FALSE             
+39 THORNY SKATE              3455             3313                3240       29  120269.                  93.8 TRUE              
+40 TILEFISH                   103              102                  66        3    5809.                  64.1 FALSE             
+41 WEAKFISH                  2489             2462                2157       47   61461.                  86.7 TRUE              
+42 WHITE HAKE                6538             6385                6295       52  182722.                  96.3 TRUE              
+43 WINDOWPANE                7368             7341                7012       69  125802.                  95.2 TRUE              
+44 WINTER FLOUNDER           6934             6927                6556       47  139146.                  94.5 TRUE              
+45 WINTER SKATE              5794             5784                5531       46  131021.                  95.5 TRUE              
+46 WITCH FLOUNDER            3742             3612                3343       25  113900.                  89.3 TRUE              
+47 YELLOWTAIL FLOUNDER       5305             5276                5102       35  130413.                  96.2 TRUE              
+                                                                                               geometry
+                                                                                         <GEOMETRY [°]>
+ 1 POLYGON ((-70.24106 42.09121, -70.20352 42.10103, -70.18563 42.09943, -70.18555 42.09943, -70.183...
+ 2 MULTIPOLYGON (((-70.65965 41.59134, -70.6599 41.59326, -70.66037 41.59504, -70.66085 41.59683, -7...
+ 3 POLYGON ((-70.15233 42.05219, -70.15365 42.05245, -70.15592 42.05245, -70.15782 42.05245, -70.159...
+ 4 MULTIPOLYGON (((-70.15233 42.05219, -70.15365 42.05245, -70.15592 42.05245, -70.15782 42.05245, -...
+ 5 POLYGON ((-70.81818 42.84975, -70.81783 42.8487, -70.81699 42.84592, -70.81533 42.84231, -70.8128...
+ 6 MULTIPOLYGON (((-72.43847 40.82228, -72.44258 40.82072, -72.45447 40.81711, -72.46518 40.8153, -7...
+ 7 MULTIPOLYGON (((-70.7665 42.87443, -70.76825 42.87305, -70.76919 42.87226, -70.76991 42.87156, -7...
+ 8 POLYGON ((-70.73828 42.22886, -70.73663 42.22629, -70.73421 42.22503, -70.7335 42.22442, -70.7317...
+ 9 POLYGON ((-70.15233 42.05219, -70.15365 42.05245, -70.15592 42.05245, -70.15782 42.05245, -70.159...
+10 MULTIPOLYGON (((-70.43674 41.76255, -70.43491 41.76183, -70.4317 41.76094, -70.42753 41.75916, -7...
+11 POLYGON ((-70.24106 42.09121, -70.20352 42.10103, -70.18563 42.09943, -70.18555 42.09943, -70.183...
+12 MULTIPOLYGON (((-70.43674 41.76255, -70.43491 41.76183, -70.4317 41.76094, -70.42753 41.75916, -7...
+13 MULTIPOLYGON (((-70.65965 41.59134, -70.6599 41.59326, -70.66037 41.59504, -70.66085 41.59683, -7...
+14 MULTIPOLYGON (((-77.09446 34.63037, -77.10279 34.62841, -77.11113 34.62546, -77.11945 34.62152, -...
+15 MULTIPOLYGON (((-76.72187 34.68211, -76.72577 34.68238, -76.72993 34.68294, -76.73382 34.68321, -...
+16 MULTIPOLYGON (((-69.94791 41.67877, -69.94779 41.67845, -69.94696 41.67595, -69.94641 41.67372, -...
+17 MULTIPOLYGON (((-68.53831 42.44754, -68.48205 42.75421, -68.47879 42.75654, -68.47642 42.75793, -...
+18 MULTIPOLYGON (((-74.85983 35.50354, -74.85983 35.5056, -74.85864 35.50851, -74.85864 35.50948, -7...
+19 POLYGON ((-70.73828 42.22886, -70.73663 42.22629, -70.73421 42.22503, -70.7335 42.22442, -70.7317...
+20 MULTIPOLYGON (((-70.43674 41.76255, -70.43491 41.76183, -70.4317 41.76094, -70.42753 41.75916, -7...
+21 MULTIPOLYGON (((-65.45428 43.16543, -65.45719 43.16298, -65.46008 43.16052, -65.46298 43.15807, -...
+22 MULTIPOLYGON (((-67.26284 44.21237, -67.26284 44.21066, -67.26284 44.20895, -67.26403 44.20638, -...
+23 POLYGON ((-70.73828 42.22886, -70.73663 42.22629, -70.73421 42.22503, -70.7335 42.22442, -70.7317...
+24 POLYGON ((-70.73828 42.22886, -70.73663 42.22629, -70.73421 42.22503, -70.7335 42.22442, -70.7317...
+25 POLYGON ((-70.43674 41.76255, -70.43491 41.76183, -70.4317 41.76094, -70.42753 41.75916, -70.4263...
+26 MULTIPOLYGON (((-71.65437 39.86585, -71.64898 39.86668, -71.64065 39.86668, -71.63232 39.8676, -7...
+27 POLYGON ((-70.24106 42.09121, -70.20352 42.10103, -70.18563 42.09943, -70.18555 42.09943, -70.183...
+28 MULTIPOLYGON (((-70.81818 42.84975, -70.81783 42.8487, -70.81699 42.84592, -70.81533 42.84231, -7...
+29 MULTIPOLYGON (((-72.73364 39.16571, -72.73049 39.16614, -72.72692 39.16558, -72.72216 39.16521, -...
+30 MULTIPOLYGON (((-67.49137 44.48558, -67.49248 44.48391, -67.49367 44.48306, -67.49367 44.48221, -...
+31 MULTIPOLYGON (((-67.26284 44.21237, -67.26284 44.21066, -67.26284 44.20895, -67.26403 44.20638, -...
+32 MULTIPOLYGON (((-70.81818 42.84975, -70.81783 42.8487, -70.81699 42.84592, -70.81533 42.84231, -7...
+33 POLYGON ((-70.24106 42.09121, -70.20352 42.10103, -70.18563 42.09943, -70.18555 42.09943, -70.183...
+34 MULTIPOLYGON (((-70.81818 42.84975, -70.81783 42.8487, -70.81699 42.84592, -70.81533 42.84231, -7...
+35 MULTIPOLYGON (((-70.65965 41.59134, -70.6599 41.59326, -70.66037 41.59504, -70.66085 41.59683, -7...
+36 MULTIPOLYGON (((-72.00664 40.9953, -72.00949 40.99314, -72.01068 40.99314, -72.01544 40.99134, -7...
+37 MULTIPOLYGON (((-76.72187 34.68211, -76.72577 34.68238, -76.72993 34.68294, -76.73382 34.68321, -...
+38 MULTIPOLYGON (((-69.94791 41.67877, -69.94779 41.67845, -69.94696 41.67595, -69.94641 41.67372, -...
+39 POLYGON ((-70.24106 42.09121, -70.20352 42.10103, -70.18563 42.09943, -70.18555 42.09943, -70.183...
+40 POLYGON ((-70.52536 40.25637, -70.53015 40.25613, -70.53665 40.25692, -70.54402 40.25782, -70.548...
+41 MULTIPOLYGON (((-70.84893 41.18238, -70.72854 40.83413, -70.7257 40.83521, -70.72371 40.83581, -7...
+42 POLYGON ((-70.81818 42.84975, -70.81783 42.8487, -70.81699 42.84592, -70.81533 42.84231, -70.8128...
+43 MULTIPOLYGON (((-76.72187 34.68211, -76.72577 34.68238, -76.72993 34.68294, -76.73382 34.68321, -...
+44 MULTIPOLYGON (((-65.29044 42.71102, -65.29119 42.71317, -65.29173 42.71471, -65.29251 42.71697, -...
+45 MULTIPOLYGON (((-67.49137 44.48558, -67.49248 44.48391, -67.49367 44.48306, -67.49367 44.48221, -...
+46 MULTIPOLYGON (((-70.47355 40.08983, -70.47543 40.08965, -70.48177 40.0876, -70.48431 40.0866, -70...
+47 MULTIPOLYGON (((-65.45428 43.16543, -65.45719 43.16298, -65.46008 43.16052, -65.46298 43.15807, -...
+wrote 2.11MB in  0s, 2.15GB/swrote 2.15GB in  0s, 2.15GB/s                                                                                                                                                                                                      
+Included species: 48 
+No footprint (no qualifying stratum): 1 - ATLANTIC STURGEON 
+Footprint but inadequate coverage: ATLANTIC HALIBUT, ATLANTIC SURFCLAM, CRAB,RED DEEPSEA, HORSESHOE CRAB, OCEAN QUAHOG, OFFSHORE HAKE, STRIPED BASS, TAUTOG, TILEFISH 
+Scored (adequate footprint): 38 
+
+Summary of numeric footprint fields (scored species):
+     n_tows      n_tows_in_strata n_tows_in_footprint    n_strata         area_km2      pct_tows_in_footprint
+ Min.   :  969   Min.   :  941    Min.   :  785       Min.   : 17.00   Min.   : 30071   Min.   :78.21        
+ 1st Qu.: 2373   1st Qu.: 2331    1st Qu.: 2102       1st Qu.: 34.25   1st Qu.:105061   1st Qu.:88.95        
+ Median : 4837   Median : 4676    Median : 4510       Median : 44.00   Median :139214   Median :94.45        
+ Mean   : 5457   Mean   : 5384    Mean   : 5136       Mean   : 48.08   Mean   :145544   Mean   :91.67        
+ 3rd Qu.: 6818   3rd Qu.: 6768    3rd Qu.: 6491       3rd Qu.: 60.75   3rd Qu.:178320   3rd Qu.:95.45        
+ Max.   :16786   Max.   :16625    Max.   :16289       Max.   :123.00   Max.   :273183   Max.   :97.04        
+
+Other files in data/historic_habitat/:
+
+-- historic_habitat_summary.csv --
+indexing historic_habitat_summary.csv [===========================================================================================================================================] 131.65MB/s, eta:  0s                                                                                                                                                                                                        # A tibble: 47 × 10
+   species                 n_tows n_tows_in_strata n_tows_in_footprint n_strata area_km2 pct_tows_in_footprint adequate_footprint n_tows_massdmf n_massdmf_in_strata
+   <chr>                    <dbl>            <dbl>               <dbl>    <dbl>    <dbl>                 <dbl> <lgl>                       <dbl>               <dbl>
+ 1 STRIPED BASS               201              201                  32        4    2716.                  15.9 FALSE                          47                  47
+ 2 OCEAN QUAHOG               151              151                  50        2     661.                  33.1 FALSE                         137                 137
+ 3 CRAB,RED DEEPSEA           312              279                 165        7   35536.                  52.9 FALSE                           0                   0
+ 4 ATLANTIC SURFCLAM          184              184                 100        3    1939.                  54.3 FALSE                         159                 159
+ 5 ATLANTIC HALIBUT           464              433                 269        8   30215.                  58.0 FALSE                          16                  16
+ 6 TILEFISH                   103              102                  66        3    5809.                  64.1 FALSE                           0                   0
+ 7 OFFSHORE HAKE              774              682                 509       11    6711.                  65.8 FALSE                           1                   1
+ 8 HORSESHOE CRAB            1557             1545                1108       27   36951.                  71.2 FALSE                         372                 371
+ 9 TAUTOG                     576              574                 429        7    3659.                  74.5 FALSE                         428                 428
+10 CLEARNOSE SKATE           1790             1770                1400       36   66493.                  78.2 TRUE                           59                  59
+11 BLUEBACK HERRING           996              993                 785       19   69095.                  78.8 TRUE                          203                 203
+12 ROSETTE SKATE              969              941                 799       18   30071.                  82.5 TRUE                            0                   0
+13 BARNDOOR SKATE            1153             1147                 973       19   96624.                  84.4 TRUE                           14                  14
+14 AMERICAN SHAD             1179             1174                1005       26  117263.                  85.2 TRUE                          160                 160
+15 SPOT                      2326             2287                1987       44   65224.                  85.4 TRUE                           46                  46
+16 BLACK SEA BASS            4270             4250                3672       47   99816.                  86.0 TRUE                         1591                1591
+17 WEAKFISH                  2489             2462                2157       47   61461.                  86.7 TRUE                          156                 156
+18 BLUEFISH                  3854             3830                3383       57  129103.                  87.8 TRUE                          506                 506
+19 ATLANTIC CROAKER          2181             2156                1939       37   54410.                  88.9 TRUE                            1                   1
+20 ATLANTIC MACKEREL         2045             2014                1822       38  165745.                  89.1 TRUE                           93                  93
+21 POLLOCK                   2334             2281                2084       26  103319.                  89.3 TRUE                          124                 124
+22 WITCH FLOUNDER            3742             3612                3343       25  113900.                  89.3 TRUE                          308                 308
+23 SMOOTH SKATE              1735             1700                1556       17   88120.                  89.7 TRUE                           12                  12
+24 GOOSEFISH                 5302             5181                4813       51  212704.                  90.8 TRUE                          481                 481
+25 SUMMER FLOUNDER           6115             6101                5628       62  139281.                  92.0 TRUE                         1693                1693
+26 ACADIAN REDFISH           4492             4269                4208       26  110286.                  93.7 TRUE                          131                 131
+27 THORNY SKATE              3455             3313                3240       29  120269.                  93.8 TRUE                          234                 234
+28 AMERICAN PLAICE           5433             5230                5131       34  149685.                  94.4 TRUE                          794                 794
+29 ALEWIFE                   2977             2940                2812       38  159143.                  94.5 TRUE                          534                 534
+30 WINTER FLOUNDER           6934             6927                6556       47  139146.                  94.5 TRUE                         2596                2593
+31 OCEAN POUT                3154             3125                2988       36  156465.                  94.7 TRUE                          914                 914
+32 ATLANTIC COD              5182             5019                4916       40  154400.                  94.9 TRUE                          946                 946
+33 BUTTERFISH               15009            14932               14276      104  259054.                  95.1 TRUE                         3537                3537
+34 WINDOWPANE                7368             7341                7012       69  125802.                  95.2 TRUE                         2160                2158
+35 SCUP                      6912             6896                6591       76  156894.                  95.4 TRUE                         2196                2195
+36 SEA SCALLOP               5298             5293                5053       44  181953.                  95.4 TRUE                          647                 647
+37 ATLANTIC HERRING          4343             4332                4144       38  158950.                  95.4 TRUE                          620                 620
+38 WINTER SKATE              5794             5784                5531       46  131021.                  95.5 TRUE                         1805                1804
+39 HADDOCK                   6317             6114                6042       46  201832.                  95.6 TRUE                          526                 526
+40 SPINY DOGFISH             8951             8912                8608       79  235392.                  96.2 TRUE                         1175                1175
+41 YELLOWTAIL FLOUNDER       5305             5276                5102       35  130413.                  96.2 TRUE                         1476                1475
+42 RED HAKE                 10206            10109                9821       70  232649.                  96.2 TRUE                         1725                1725
+43 WHITE HAKE                6538             6385                6295       52  182722.                  96.3 TRUE                          968                 967
+44 NORTHERN SHORTFIN SQUID   9589             9313                9234       70  243212.                  96.3 TRUE                          507                 507
+45 LITTLE SKATE             10018             9988                9663       67  167420.                  96.5 TRUE                         2956                2953
+46 SILVER HAKE              14817            14553               14323       89  248163.                  96.7 TRUE                         1976                1976
+47 LONGFIN SQUID            16786            16625               16289      123  273183.                  97.0 TRUE                         3887                3884
+
+-- strata_coverage_by_survey.csv --
+indexing strata_coverage_by_survey.csv [============================================================================================================================================] 3.59MB/s, eta:  0s                                                                                                                                                                                                        # A tibble: 2 × 4
+  SURVEY  n_stations n_in_strata pct_in_strata
+  <chr>        <dbl>       <dbl>         <dbl>
+1 MassDMF       4297        4294          99.9
+2 NEFSC        20925       20374          97.4
+
+
+==============================================================================
+3. FOOTPRINT SENSITIVITY
+==============================================================================
+indexing footprint_threshold.csv [================================================================================================================================================] 882.25MB/s, eta:  0s                                                                                                                                                                                                        Station threshold: median (10th-90th pct) across species
+# A tibble: 6 × 7
+  min_stations rel_area_med rel_area_p10 rel_area_p90 pct_tows_in_footprint_med pct_tows_in_footprint_p10 pct_tows_in_footprint_p90
+         <dbl>        <dbl>        <dbl>        <dbl>                     <dbl>                     <dbl>                     <dbl>
+1            1        1           1             1                          99.0                      96.1                      99.9
+2            2        0.779       0.410         0.933                      96.2                      80.2                      98.8
+3            3        0.617       0.136         0.888                      90.8                      61.6                      96.2
+4            4        0.539       0.0637        0.785                      83.0                      26.1                      91.7
+5            5        0.439       0             0.701                      70.3                       0                        85.5
+6            6        0.320       0             0.624                      52.4                       0                        80.0
+
+Full-series vs baseline-only footprints:
+indexing footprint_period.csv [===================================================================================================================================================] 138.07MB/s, eta:  0s                                                                                                                                                                                                        # A tibble: 47 × 6
+   species                 area_full_km2 area_baseline_km2 strata_full strata_baseline pct_area_only_outside_baseline
+   <chr>                           <dbl>             <dbl>       <dbl>           <dbl>                          <dbl>
+ 1 TILEFISH                        5809.                0            3               0                         100   
+ 2 BLUEBACK HERRING               69095.            18499.          19               9                          73.2 
+ 3 OFFSHORE HAKE                   6711.             2166.          11               4                          67.7 
+ 4 ATLANTIC HALIBUT               30215.            13533.           8               4                          55.2 
+ 5 ROSETTE SKATE                  30071.            14267.          18               8                          52.6 
+ 6 ATLANTIC SURFCLAM               1939.              989.           3               2                          49.0 
+ 7 CLEARNOSE SKATE                66493.            38015.          36              17                          42.8 
+ 8 SPOT                           65224.            41448.          44              26                          36.5 
+ 9 STRIPED BASS                    2716.             1734.           4               2                          36.2 
+10 BARNDOOR SKATE                 96624.            62191.          19              11                          35.6 
+11 AMERICAN SHAD                 117263.            76485.          26              19                          34.8 
+12 ALEWIFE                       159143.           105722.          38              25                          33.6 
+13 BLACK SEA BASS                 99817.            66337.          47              33                          33.5 
+14 WEAKFISH                       61461.            41752.          47              33                          32.1 
+15 ATLANTIC COD                  154400.           106898.          40              32                          30.8 
+16 AMERICAN PLAICE               149685.           104769.          34              24                          30.0 
+17 CRAB,RED DEEPSEA               35536.            24904.           7               4                          29.9 
+18 SCUP                          156895.           111212.          76              65                          29.1 
+19 POLLOCK                       103319.            74415.          26              19                          28.0 
+20 HORSESHOE CRAB                 36951.            28522.          27              20                          22.8 
+21 ACADIAN REDFISH               110286.            88064.          26              21                          20.1 
+22 GOOSEFISH                     212704.           174679.          51              37                          17.9 
+23 WINTER SKATE                  131021.           107912.          46              42                          17.6 
+24 WHITE HAKE                    182722.           153820.          52              39                          15.8 
+25 OCEAN POUT                    156465.           134524.          36              31                          14.0 
+26 ATLANTIC MACKEREL             165745.           143290.          38              30                          13.5 
+27 SMOOTH SKATE                   88120.            77593.          17              13                          11.9 
+28 SEA SCALLOP                   181953.           161183.          44              39                          11.4 
+29 YELLOWTAIL FLOUNDER           130413.           116628.          35              32                          10.6 
+30 LONGFIN SQUID                 273183.           244498.         123             111                          10.5 
+31 SPINY DOGFISH                 235392.           212415.          79              56                           9.76
+32 WINDOWPANE                    125802.           114013.          69              57                           9.37
+33 TAUTOG                          3659.             3332.           7               6                           8.92
+34 SUMMER FLOUNDER               139281.           127087.          62              56                           8.76
+35 THORNY SKATE                  120269.           109909.          29              26                           8.61
+36 BLUEFISH                      129103.           118473.          57              50                           8.23
+37 BUTTERFISH                    259054.           237948.         104              94                           8.15
+38 WITCH FLOUNDER                113901.           105108.          25              23                           7.72
+39 WINTER FLOUNDER               139146.           128623.          47              40                           7.56
+40 ATLANTIC HERRING              158950.           148863.          38              34                           6.35
+41 HADDOCK                       201832.           189213.          46              42                           6.25
+42 ATLANTIC CROAKER               54410.            51044.          37              31                           6.19
+43 NORTHERN SHORTFIN SQUID       243212.           228543.          70              62                           6.03
+44 SILVER HAKE                   248164.           241262.          89              75                           2.78
+45 RED HAKE                      232649.           226689.          70              60                           2.56
+46 LITTLE SKATE                  167420.           164073.          67              59                           2.00
+47 OCEAN QUAHOG                     661.              661.           2               2                           0   
+Median % of full-series area outside baseline-only footprint: 15.8 
+
+
+==============================================================================
+4. TEMPERATURE-DOMAIN COVERAGE OF FOOTPRINTS
+==============================================================================
+indexing footprint_temperature_domain.csv [=======================================================================================================================================] 101.47MB/s, eta:  0s                                                                                                                                                                                                        # A tibble: 38 × 4
+   species                 footprint_km2 in_domain_km2 pct_in_domain
+   <chr>                           <dbl>         <dbl>         <dbl>
+ 1 ATLANTIC CROAKER               54410.        35989.          66.1
+ 2 SPOT                           65224.        43183.          66.2
+ 3 BLACK SEA BASS                 99816.        68864.          69.0
+ 4 SCUP                          156894.       112886.          72.0
+ 5 CLEARNOSE SKATE                66493.        48631.          73.1
+ 6 WEAKFISH                       61461.        45091.          73.4
+ 7 LONGFIN SQUID                 273183.       204319.          74.8
+ 8 ROSETTE SKATE                  30071.        24756.          82.3
+ 9 BUTTERFISH                    259054.       221098.          85.3
+10 BLUEFISH                      129103.       110402.          85.5
+11 WINDOWPANE                    125802.       107917.          85.8
+12 SUMMER FLOUNDER               139281.       120724.          86.7
+13 NORTHERN SHORTFIN SQUID       243212.       211599.          87.0
+14 LITTLE SKATE                  167420.       145827.          87.1
+15 ACADIAN REDFISH               110286.        96063.          87.1
+16 WINTER SKATE                  131021.       114169.          87.1
+17 THORNY SKATE                  120269.       105630.          87.8
+18 SILVER HAKE                   248163.       218219.          87.9
+19 POLLOCK                       103319.        91053.          88.1
+20 ATLANTIC COD                  154400.       136936.          88.7
+21 SPINY DOGFISH                 235392.       209437.          89.0
+22 WHITE HAKE                    182722.       163301.          89.4
+23 AMERICAN PLAICE               149685.       134143.          89.6
+24 SMOOTH SKATE                   88120.        79496.          90.2
+25 RED HAKE                      232649.       210262.          90.4
+26 YELLOWTAIL FLOUNDER           130413.       117948.          90.4
+27 WINTER FLOUNDER               139146.       126237.          90.7
+28 ATLANTIC MACKEREL             165745.       151025.          91.1
+29 HADDOCK                       201832.       184137.          91.2
+30 ALEWIFE                       159143.       145313.          91.3
+31 BARNDOOR SKATE                 96624.        88376.          91.5
+32 ATLANTIC HERRING              158950.       145660.          91.6
+33 GOOSEFISH                     212704.       196980.          92.6
+34 BLUEBACK HERRING               69095.        64323.          93.1
+35 AMERICAN SHAD                 117263.       109957.          93.8
+36 OCEAN POUT                    156465.       147288.          94.1
+37 SEA SCALLOP                   181953.       172155.          94.6
+38 WITCH FLOUNDER                113900.       108221.          95.0
+
+Summary of pct_in_domain :
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  66.14   85.58   88.41   86.08   91.20   95.01 
+
+
+==============================================================================
+5. INDICATOR: PERCENT SUITABLE THERMAL HABITAT
+==============================================================================
+Columns: species, year, season, perc_suitable, n_days, footprint_km2_with_temp, bt_source, tmin, tmax 
+Incomplete falls (not scored): 2026 (85 d) 
+Years: 1959 - 2025 | baseline: 1982 - 2011 | post-baseline: 2012 - 2025 
+# A tibble: 38 × 11
+   species                 mean_all mean_pre1982 mean_baseline sd_baseline mean_post change_post mean_last5_erddap mean_glorys trend_1982_end_per_decade trend_1982_end_p
+   <chr>                      <dbl>        <dbl>         <dbl>       <dbl>     <dbl>       <dbl>             <dbl>       <dbl>                     <dbl>            <dbl>
+ 1 SMOOTH SKATE                84.8         88.4          91.2        5.89      65.5     -25.6                55.0        77.2                    -6.70     0.000354     
+ 2 ACADIAN REDFISH             81.7         85.5          85.6        6.40      67.1     -18.6                59.1        78.9                    -4.61     0.00254      
+ 3 YELLOWTAIL FLOUNDER         60.3         68.8          61.5       14.5       43.9     -17.6                42.0        52.9                    -4.17     0.0302       
+ 4 ROSETTE SKATE               75.6         79.3          79.2       13.0       61.7     -17.5                64.6        63.4                    -4.24     0.0266       
+ 5 THORNY SKATE                76.4         81.2          79.5        6.97      62.0     -17.5                54.1        74.1                    -4.30     0.00448      
+ 6 AMERICAN PLAICE             61.3         66.4          63.7        7.77      47.6     -16.1                40.5        58.4                    -3.79     0.00935      
+ 7 BARNDOOR SKATE              81.2         83.0          84.5        7.78      71.3     -13.2                69.4        80.6                    -2.61     0.0514       
+ 8 WINTER FLOUNDER             89.5         94.3          91.1        4.25      78.4     -12.8                79.5        81.0                    -3.68     0.0000153    
+ 9 SEA SCALLOP                 74.8         79.4          76.5        8.01      63.8     -12.7                63.6        68.6                    -3.10     0.00837      
+10 RED HAKE                    72.4         77.2          73.5        8.64      62.2     -11.2                61.1        67.4                    -2.71     0.0213       
+11 SILVER HAKE                 77.5         81.3          79.0        6.60      67.9     -11.0                67.9        71.7                    -2.71     0.00668      
+12 SPINY DOGFISH               76.7         79.4          78.7        6.83      68.3     -10.4                68.0        72.3                    -2.38     0.0171       
+13 GOOSEFISH                   69.6         72.2          71.2        9.26      62.0      -9.15               60.8        67.7                    -1.87     0.119        
+14 OCEAN POUT                  62.0         67.0          62.3        9.50      53.3      -8.97               51.3        59.8                    -1.83     0.128        
+15 WITCH FLOUNDER              76.2         79.0          77.4        6.50      68.9      -8.51               65.9        76.3                    -1.74     0.0785       
+16 HADDOCK                     64.2         68.5          64.6        9.09      56.3      -8.35               54.8        61.7                    -1.83     0.108        
+17 ATLANTIC MACKEREL           80.9         81.7          83.1        7.65      74.8      -8.23               73.3        81.0                    -1.45     0.176        
+18 ATLANTIC HERRING            65.8         69.6          66.1        7.65      58.8      -7.28               56.2        65.7                    -1.51     0.137        
+19 LITTLE SKATE                92.9         95.8          93.4        2.30      86.9      -6.57               86.9        87.5                    -2.16     0.000000645  
+20 ATLANTIC COD                74.9         78.1          75.3        6.32      68.9      -6.43               68.6        72.4                    -1.44     0.0760       
+21 WHITE HAKE                  69.0         70.6          70.2        9.20      63.8      -6.43               61.9        70.2                    -1.09     0.348        
+22 ALEWIFE                     67.8         71.3          67.9        8.39      61.6      -6.35               60.0        67.3                    -1.24     0.237        
+23 WINTER SKATE                96.8         99.0          97.6        1.43      91.4      -6.18               91.7        92.5                    -1.99     0.000000131  
+24 AMERICAN SHAD               82.1         83.7          82.9        7.74      77.5      -5.42               77.0        81.0                    -0.670    0.496        
+25 WINDOWPANE                  93.2         96.1          93.2        2.50      88.0      -5.20               87.5        88.9                    -1.96     0.0000000332 
+26 POLLOCK                     92.2         93.5          93.1        2.21      88.0      -5.02               87.2        90.2                    -1.38     0.000495     
+27 BLUEBACK HERRING            78.4         81.6          78.2        7.58      73.3      -4.91               72.0        77.3                    -0.732    0.429        
+28 CLEARNOSE SKATE             95.8         97.4          96.0        2.67      92.9      -3.09               92.3        94.3                    -1.36     0.0000267    
+29 SUMMER FLOUNDER             97.0         99.0          96.9        1.80      94.1      -2.77               93.7        94.8                    -1.25     0.00000000908
+30 BLACK SEA BASS              92.4         92.0          92.9        3.81      92.0      -0.937              91.5        92.8                    -0.811    0.0455       
+31 NORTHERN SHORTFIN SQUID     70.3         66.1          72.5        8.43      72.3      -0.180              73.6        74.9                     0.625    0.518        
+32 SCUP                        81.7         77.6          81.9        9.46      88.0       6.08               88.7        84.9                     0.886    0.408        
+33 WEAKFISH                    75.6         70.5          76.0        8.12      83.0       6.95               81.2        84.4                     1.48     0.117        
+34 ATLANTIC CROAKER            72.1         64.3          72.8       10.4       83.2      10.4                82.6        84.0                     3.49     0.00399      
+35 SPOT                        62.4         54.7          62.5        9.40      75.1      12.6                72.9        77.1                     3.99     0.000958     
+36 LONGFIN SQUID               78.3         73.0          76.9        6.53      90.1      13.2                92.9        87.0                     3.60     0.000515     
+37 BUTTERFISH                  74.7         67.9          73.4        8.07      88.6      15.2                92.6        83.6                     3.98     0.00172      
+38 BLUEFISH                    53.0         45.4          52.1       12.5       67.5      15.4                68.4        60.5                     3.62     0.0275       
+wrote 2.78kB in  0s, 111.21MB/s                                                                                                                                                                                                      wrote 2.15GB in  0s, 2.15GB/s                                                                                                                                                                                                      
+Across species:
+  Median baseline mean S: 77.8 %
+  Median change, post-baseline vs baseline: -6.5 pct points
+  Species with lower S post-baseline: 31 of 38 
+  Species with significant (p<0.05) 1982-end trend: declining 18 | increasing 5 
+  Median change at product switch (GLORYS years minus last 5 ERDDAP years): 4.1 pct points
+
+Cross-species median S by year:
+# A tibble: 67 × 5
+    year median_S   q25   q75     n
+   <int>    <dbl> <dbl> <dbl> <int>
+ 1  1959     81.3  72.6  88.9    38
+ 2  1960     76.3  68.9  85.5    38
+ 3  1961     78.1  72    90.5    38
+ 4  1962     75.1  68.4  84.2    38
+ 5  1963     78    70.6  88.8    38
+ 6  1964     80.4  76    91.2    38
+ 7  1965     86.6  79.5  91.4    38
+ 8  1966     86.5  79    94.3    38
+ 9  1967     85.3  76.5  89.9    38
+10  1968     83.6  77    87.8    38
+11  1969     72.1  63.2  80.3    38
+12  1970     83    72.7  89.8    38
+13  1971     77.2  66.8  86.8    38
+14  1972     76.5  67.4  87.6    38
+15  1973     73.9  65.2  87.7    38
+16  1974     75.2  65.5  84.7    38
+17  1975     72.1  66.6  84.1    38
+18  1976     84.5  68.6  91.7    38
+19  1977     73.9  64.8  85.8    38
+20  1978     75.2  66.4  82.9    38
+21  1979     82.6  72.5  88.6    38
+22  1980     80.8  73.2  89.1    38
+23  1981     80.4  72.1  87.9    38
+24  1982     74.5  66.5  88      38
+25  1983     77.3  68.4  87.7    38
+26  1984     80.9  73.1  88.6    38
+27  1985     71.6  64.5  82.2    38
+28  1986     72.1  62.9  86.2    38
+29  1987     78    71.7  89.2    38
+30  1988     79.8  74.6  92.6    38
+31  1989     76.5  68.9  84.6    38
+32  1990     80.7  75    88.6    38
+33  1991     72.6  64.6  81.6    38
+34  1992     78.9  70.2  90.9    38
+35  1993     79.6  69.3  88.3    38
+36  1994     78.7  65.6  89.1    38
+37  1995     77.1  66    85.7    38
+38  1996     89.5  85.2  95.8    38
+39  1997     80.9  69.4  91.8    38
+40  1998     88.8  79.4  95.2    38
+41  1999     69.8  56.3  86.3    38
+42  2000     81.1  75.2  92      38
+43  2001     73.6  65.6  88.3    38
+44  2002     77.9  66    84.4    38
+45  2003     80.2  71.4  90.5    38
+46  2004     83.8  76.4  91.4    38
+47  2005     80.6  72    93.2    38
+48  2006     79.2  70.7  89.5    38
+49  2007     87.5  80.9  93.9    38
+50  2008     80.1  70.2  90.1    38
+51  2009     70.4  60    83.6    38
+52  2010     79.4  65    89.6    38
+53  2011     79.8  69.7  89.7    38
+54  2012     69.7  62.7  83.6    38
+55  2013     67.3  57.3  82.7    38
+56  2014     62.5  55.4  83.7    38
+57  2015     67.9  56.3  87.2    38
+58  2016     65.3  54.4  84      38
+59  2017     71.8  61.3  84.8    38
+60  2018     73.5  65.8  85.5    38
+61  2019     66.8  54.1  86.1    38
+62  2020     75.9  67.5  88.4    38
+63  2021     64.1  54.1  84.5    38
+64  2022     72.1  62.7  86.4    38
+65  2023     80    73.6  87.8    38
+66  2024     79.7  75.3  89.1    38
+67  2025     80.8  75.3  89.9    38
+
+
+==============================================================================
+6. RISK SCORES
+==============================================================================
+Scoring function: z_to_risk_score() from utils_pipeline.R 
+z -> score check:
+# A tibble: 17 × 2
+       z score
+   <dbl> <dbl>
+ 1 -2.6      4
+ 2 -2        4
+ 3 -1.99     3
+ 4 -1.5      3
+ 5 -1.49     2
+ 6 -1        2
+ 7 -0.99     1
+ 8 -0.5      1
+ 9 -0.49     0
+10  0        0
+11  0.49     0
+12  0.5     -1
+13  0.99    -1
+14  1       -2
+15  1.5     -3
+16  2       -4
+17  2.6     -4
+wrote 2.97kB in  0s, 114.09MB/swrote 156.09kB in  0s, 758.41kB/swrote 159.03kB in  1s, 302.76kB/swrote 162.01kB in  1s, 304.86kB/swrote 164.93kB in  1s, 306.05kB/swrote 167.84kB in  1s, 309.48kB/swrote 170.79kB in  1s, 310.12kB/swrote 173.66kB in  1s, 313.62kB/swrote 176.57kB in  1s, 313.67kB/swrote 179.43kB in  1s, 317.59kB/swrote 182.29kB in  1s, 315.35kB/swrote 185.15kB in  1s, 318.13kB/swrote 187.89kB in  1s, 319.88kB/swrote 190.64kB in  1s, 320.93kB/swrote 193.33kB in  1s, 322.88kB/swrote 196.02kB in  1s, 324.81kB/swrote 198.71kB in  1s, 326.18kB/swrote 201.64kB in  1s, 328.72kB/swrote 204.55kB in  1s, 329.73kB/swrote 207.41kB in  1s, 332.56kB/swrote 210.30kB in  1s, 333.70kB/swrote 213.15kB in  1s, 335.82kB/swrote 216.07kB in  1s, 337.37kB/swrote 218.95kB in  1s, 340.62kB/swrote 221.81kB in  1s, 341.24kB/swrote 224.69kB in  1s, 344.60kB/swrote 227.61kB in  1s, 345.20kB/swrote 230.73kB in  1s, 349.20kB/swrote 233.80kB in  1s, 349.87kB/swrote 236.85kB in  1s, 352.74kB/swrote 239.95kB in  1s, 354.13kB/swrote 242.91kB in  1s, 357.45kB/swrote 245.91kB in  1s, 358.13kB/swrote 248.85kB in  1s, 361.49kB/swrote 251.79kB in  1s, 361.85kB/swrote 254.72kB in  1s, 365.02kB/swrote 257.81kB in  1s, 365.87kB/swrote 260.94kB in  1s, 369.22kB/swrote 264.01kB in  1s, 369.41kB/swrote 267.09kB in  1s, 372.79kB/swrote 270.17kB in  1s, 373.17kB/swrote 273.31kB in  1s, 376.22kB/swrote 276.44kB in  1s, 376.45kB/swrote 279.54kB in  1s, 379.25kB/swrote 282.66kB in  1s, 379.93kB/swrote 285.59kB in  1s, 382.57kB/swrote 288.22kB in  1s, 381.74kB/swrote 290.80kB in  1s, 384.25kB/swrote 293.38kB in  1s, 383.93kB/swrote 295.99kB in  1s, 386.07kB/swrote 298.68kB in  1s, 386.17kB/swrote 301.58kB in  1s, 389.02kB/swrote 304.42kB in  1s, 388.99kB/swrote 307.26kB in  1s, 391.82kB/swrote 310.13kB in  1s, 390.91kB/swrote 313.07kB in  1s, 393.82kB/swrote 316.11kB in  1s, 393.75kB/swrote 319.09kB in  1s, 396.53kB/swrote 322.07kB in  1s, 396.64kB/swrote 325.05kB in  1s, 399.49kB/swrote 327.89kB in  1s, 399.23kB/swrote 330.72kB in  1s, 401.42kB/swrote 333.51kB in  1s, 400.72kB/swrote 336.32kB in  1s, 403.25kB/swrote 339.11kB in  1s, 402.33kB/swrote 342.04kB in  1s, 403.78kB/swrote 344.93kB in  1s, 404.33kB/swrote 347.80kB in  1s, 407.00kB/swrote 350.68kB in  1s, 406.62kB/swrote 353.53kB in  1s, 409.01kB/swrote 356.42kB in  1s, 409.06kB/swrote 359.27kB in  1s, 411.34kB/swrote 362.11kB in  1s, 411.46kB/swrote 364.98kB in  1s, 413.39kB/swrote 367.93kB in  1s, 414.66kB/swrote 371.02kB in  1s, 415.86kB/swrote 374.06kB in  1s, 417.43kB/swrote 377.10kB in  1s, 418.76kB/swrote 380.14kB in  1s, 421.40kB/swrote 383.05kB in  1s, 421.12kB/swrote 385.99kB in  1s, 423.87kB/swrote 388.88kB in  1s, 424.02kB/swrote 391.76kB in  1s, 426.26kB/swrote 394.63kB in  1s, 426.04kB/swrote 397.65kB in  1s, 428.55kB/swrote 400.66kB in  1s, 428.98kB/swrote 403.63kB in  1s, 430.64kB/swrote 406.60kB in  1s, 432.35kB/swrote 409.50kB in  1s, 432.77kB/swrote 412.28kB in  1s, 434.07kB/swrote 415.02kB in  1s, 436.37kB/swrote 417.74kB in  1s, 436.14kB/swrote 420.50kB in  1s, 438.23kB/swrote 423.36kB in  1s, 438.50kB/swrote 426.48kB in  1s, 441.29kB/swrote 429.55kB in  1s, 441.51kB/swrote 432.62kB in  1s, 444.07kB/swrote 435.72kB in  1s, 444.81kB/swrote 438.60kB in  1s, 446.08kB/swrote 441.46kB in  1s, 447.58kB/swrote 444.26kB in  1s, 448.99kB/swrote 447.05kB in  1s, 449.74kB/swrote 449.86kB in  1s, 452.06kB/swrote 452.73kB in  1s, 451.80kB/swrote 455.63kB in  1s, 453.72kB/swrote 458.48kB in  1s, 454.36kB/swrote 461.34kB in  1s, 456.38kB/swrote 464.19kB in  1s, 456.91kB/swrote 467.10kB in  1s, 459.00kB/swrote 469.98kB in  1s, 459.63kB/swrote 472.84kB in  1s, 461.19kB/swrote 475.71kB in  1s, 461.18kB/swrote 478.56kB in  1s, 463.21kB/swrote 481.51kB in  1s, 463.03kB/swrote 484.43kB in  1s, 464.54kB/swrote 487.33kB in  1s, 465.22kB/swrote 490.26kB in  1s, 467.20kB/swrote 493.13kB in  1s, 467.36kB/swrote 496.05kB in  1s, 469.55kB/swrote 498.92kB in  1s, 469.83kB/swrote 501.79kB in  1s, 471.77kB/swrote 504.68kB in  1s, 472.29kB/swrote 507.72kB in  1s, 473.92kB/swrote 510.88kB in  1s, 474.28kB/swrote 513.99kB in  1s, 476.58kB/swrote 517.09kB in  1s, 477.08kB/swrote 520.20kB in  1s, 479.52kB/swrote 523.25kB in  1s, 479.53kB/swrote 526.29kB in  1s, 481.05kB/swrote 529.30kB in  1s, 482.04kB/swrote 532.31kB in  1s, 484.36kB/s                                                                                                                                                                                                      wrote 2.15GB in  1s, 2.15GB/s                                                                                                                                                                                                      
+Species with SD floor applied:
+# A tibble: 6 × 4
+  species         base_mean base_sd floored
+  <chr>               <dbl>   <dbl> <lgl>  
+1 CLEARNOSE SKATE      96.0    2.67 TRUE   
+2 LITTLE SKATE         93.4    2.3  TRUE   
+3 POLLOCK              93.1    2.21 TRUE   
+4 SUMMER FLOUNDER      96.9    1.8  TRUE   
+5 WINDOWPANE           93.2    2.5  TRUE   
+6 WINTER SKATE         97.6    1.43 TRUE   
+
+Score distribution by period (% of species-years):
+# A tibble: 3 × 10
+  period         `-4`  `-3`  `-2`  `-1`   `0`   `1`   `2`   `3`   `4`
+  <chr>         <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl> <dbl>
+1 baseline        2.3   3.2   6.2  20    38    16.8   7     4.5   2.1
+2 post-baseline   4.7   3     6.6   8.3  14.8  10.9  14.5  14.7  22.6
+3 pre-baseline    1     3.9  14.2  18.8  35.5  12.1   8     2.9   3.7
+wrote 284.00B in  0s, 9.84MB/s                                                                                                                                                                                                      wrote 2.15GB in  0s, 2.15GB/s                                                                                                                                                                                                      
+Summary by period:
+# A tibble: 3 × 6
+  period        n_species_years pct_ge_plus2 pct_le_minus2 pct_plus4 mean_score
+  <chr>                   <int>        <dbl>         <dbl>     <dbl>      <dbl>
+1 baseline                 1140         13.6          11.7       2.1       0.02
+2 post-baseline             532         51.7          14.3      22.6       1.25
+3 pre-baseline              874         14.5          19.1       3.7      -0.12
+
+Mean score and share of species at >= +2, by year:
+# A tibble: 67 × 5
+    year mean_score n_ge_plus2 n_le_minus2     n
+   <int>      <dbl>      <int>       <int> <int>
+ 1  1959      -0.55          2           5    38
+ 2  1960       0.21          5           0    38
+ 3  1961      -0.29          3           9    38
+ 4  1962       0.37          7           1    38
+ 5  1963      -0.18          2           5    38
+ 6  1964      -0.76          3          13    38
+ 7  1965      -0.53         10          21    38
+ 8  1966      -0.97          8          23    38
+ 9  1967      -0.61          8          19    38
+10  1968      -0.53          8          12    38
+11  1969       0.87         11           0    38
+12  1970      -0.47          3           8    38
+13  1971       0.16          2           0    38
+14  1972      -0.05          1           1    38
+15  1973       0.34          5           0    38
+16  1974       0.58         12           3    38
+17  1975       0.63         10           5    38
+18  1976      -0.29          9          16    38
+19  1977       0.21          2           2    38
+20  1978      -0.05          2           2    38
+21  1979      -0.39          4           6    38
+22  1980      -0.13          6           8    38
+23  1981      -0.21          4           8    38
+24  1982       0.05          3           1    38
+25  1983      -0.16          1           2    38
+26  1984      -0.5           1           2    38
+27  1985       1.05         20           3    38
+28  1986       0.68         13           4    38
+29  1987      -0.11          0           0    38
+30  1988      -0.66          0           2    38
+31  1989      -0.03          0           0    38
+32  1990      -0.21          0           1    38
+33  1991       0.82          9           0    38
+34  1992      -0.16          2           1    38
+35  1993      -0.05          4           5    38
+36  1994       0.18          5           3    38
+37  1995       0.71         10           3    38
+38  1996      -1.47          7          22    38
+39  1997      -0.24          1           2    38
+40  1998      -1.11          9          22    38
+41  1999       2            29           5    38
+42  2000      -0.47          0           2    38
+43  2001       0.42          4           1    38
+44  2002       0.61          3           0    38
+45  2003      -0.26          0           3    38
+46  2004      -0.34          7          14    38
+47  2005      -0.42          0           3    38
+48  2006      -0.03          0           2    38
+49  2007      -1.05          7          21    38
+50  2008      -0.05          2           0    38
+51  2009       1.34         18           2    38
+52  2010       0.08          0           3    38
+53  2011      -0.16          0           4    38
+54  2012       1.45         23           3    38
+55  2013       1.63         24           4    38
+56  2014       2.26         31           6    38
+57  2015       2.11         29           6    38
+58  2016       2.29         29           4    38
+59  2017       1.55         25           3    38
+60  2018       0.76          7           2    38
+61  2019       1.95         27           6    38
+62  2020       0.66         13           7    38
+63  2021       1.97         26           5    38
+64  2022       1.45         25           7    38
+65  2023      -0.03          5           5    38
+66  2024      -0.32          5           8    38
+67  2025      -0.26          6          10    38
+
+Terminal year (2025) scores:
+# A tibble: 38 × 6
+   species                 score_terminal S_terminal mean_score_last3 score_terminal_nofloor floored
+   <chr>                            <dbl>      <dbl>            <dbl>                  <dbl> <lgl>  
+ 1 LITTLE SKATE                         4       86.3             3.33                      4 TRUE   
+ 2 WINDOWPANE                           4       86.5             3                         4 TRUE   
+ 3 WINTER FLOUNDER                      3       83.2             2.67                      3 FALSE  
+ 4 WINTER SKATE                         3       92.3             2.33                      4 TRUE   
+ 5 BUTTERFISH                           2       63.8            -0.67                      2 FALSE  
+ 6 SUMMER FLOUNDER                      2       92.9             1.33                      4 TRUE   
+ 7 BLACK SEA BASS                       1       90.7             0.67                      1 FALSE  
+ 8 LONGFIN SQUID                        1       70.5            -1                         1 FALSE  
+ 9 ROSETTE SKATE                        1       69.1             1.33                      1 FALSE  
+10 BLUEFISH                             0       51               0                         0 FALSE  
+11 CLEARNOSE SKATE                      0       95.6             0.67                      0 TRUE   
+12 NORTHERN SHORTFIN SQUID              0       74.4            -0.67                      0 FALSE  
+13 POLLOCK                              0       93.7             0                         0 TRUE   
+14 RED HAKE                             0       75.3             0                         0 FALSE  
+15 SCUP                                 0       77.9             0.33                      0 FALSE  
+16 SEA SCALLOP                          0       75.3             0                         0 FALSE  
+17 SILVER HAKE                          0       77.5             0                         0 FALSE  
+18 SPINY DOGFISH                        0       78.3             0                         0 FALSE  
+19 YELLOWTAIL FLOUNDER                  0       66.5             0                         0 FALSE  
+20 ACADIAN REDFISH                     -1       91              -0.67                     -1 FALSE  
+21 AMERICAN SHAD                       -1       90.4            -0.67                     -1 FALSE  
+22 ATLANTIC COD                        -1       79.1            -0.67                     -1 FALSE  
+23 ATLANTIC MACKEREL                   -1       90.6            -1                        -1 FALSE  
+24 BARNDOOR SKATE                      -1       91.1            -1                        -1 FALSE  
+25 GOOSEFISH                           -1       76.8            -0.67                     -1 FALSE  
+26 HADDOCK                             -1       71.5            -0.67                     -1 FALSE  
+27 OCEAN POUT                          -1       69.8            -0.67                     -1 FALSE  
+28 SMOOTH SKATE                        -1       96.4             0.33                     -1 FALSE  
+29 ALEWIFE                             -2       77.6            -1.33                     -2 FALSE  
+30 AMERICAN PLAICE                     -2       72.5            -1                        -2 FALSE  
+31 ATLANTIC HERRING                    -2       75.3            -1.67                     -2 FALSE  
+32 BLUEBACK HERRING                    -2       88.7            -1                        -2 FALSE  
+33 THORNY SKATE                        -2       86.6            -1.33                     -2 FALSE  
+34 WEAKFISH                            -2       85              -1.33                     -2 FALSE  
+35 WHITE HAKE                          -2       82.1            -1.67                     -2 FALSE  
+36 WITCH FLOUNDER                      -2       85.5            -1.33                     -2 FALSE  
+37 ATLANTIC CROAKER                    -3       88.6            -2                        -3 FALSE  
+38 SPOT                                -3       79.6            -2.67                     -3 FALSE  
+wrote 449.00B in  0s, 9.76MB/s                                                                                                                                                                                                      wrote 2.15GB in  0s, 2.15GB/s                                                                                                                                                                                                      
+Terminal year: positive 9 | zero 10 | negative 19 
+3-year mean (2023-2025): positive10| negative21
+
+Files saved by 03 in data/scoring/ (for cross-checking):
+indexing baseline_diagnostics.csv [===============================================================================================================================================] 128.41MB/s, eta:  0s                                                                                                                                                                                                         - baseline_diagnostics.csv : 38 rows x 8 cols
+indexing risk_scores_hindcast_fall.csv [============================================================================================================================================] 2.15GB/s, eta:  0s                                                                                                                                                                                                         - risk_scores_hindcast_fall.csv : 2546 rows x 9 cols
+
+baseline_diagnostics.csv:
+indexing baseline_diagnostics.csv [================================================================================================================================================] 92.69MB/s, eta:  0s                                                                                                                                                                                                        # A tibble: 38 × 8
+   species                 n_baseline baseline_mean baseline_sd sd_used incomplete_baseline low_sd near_bound
+   <chr>                        <dbl>         <dbl>       <dbl>   <dbl> <lgl>               <lgl>  <lgl>     
+ 1 WINTER SKATE                    30          97.6        1.43    3    FALSE               TRUE   TRUE      
+ 2 SUMMER FLOUNDER                 30          96.9        1.80    3    FALSE               TRUE   TRUE      
+ 3 POLLOCK                         30          93.1        2.21    3    FALSE               TRUE   FALSE     
+ 4 LITTLE SKATE                    30          93.4        2.30    3    FALSE               TRUE   FALSE     
+ 5 WINDOWPANE                      30          93.2        2.50    3    FALSE               TRUE   FALSE     
+ 6 CLEARNOSE SKATE                 30          96.0        2.67    3    FALSE               TRUE   TRUE      
+ 7 BLACK SEA BASS                  30          92.9        3.81    3.81 FALSE               FALSE  FALSE     
+ 8 WINTER FLOUNDER                 30          91.1        4.25    4.25 FALSE               FALSE  FALSE     
+ 9 SMOOTH SKATE                    30          91.2        5.89    5.89 FALSE               FALSE  FALSE     
+10 ATLANTIC COD                    30          75.3        6.32    6.32 FALSE               FALSE  FALSE     
+11 ACADIAN REDFISH                 30          85.6        6.40    6.40 FALSE               FALSE  FALSE     
+12 WITCH FLOUNDER                  30          77.4        6.50    6.50 FALSE               FALSE  FALSE     
+13 LONGFIN SQUID                   30          76.9        6.53    6.53 FALSE               FALSE  FALSE     
+14 SILVER HAKE                     30          79.0        6.60    6.60 FALSE               FALSE  FALSE     
+15 SPINY DOGFISH                   30          78.7        6.83    6.83 FALSE               FALSE  FALSE     
+16 THORNY SKATE                    30          79.5        6.97    6.97 FALSE               FALSE  FALSE     
+17 BLUEBACK HERRING                30          78.2        7.58    7.58 FALSE               FALSE  FALSE     
+18 ATLANTIC MACKEREL               30          83.1        7.65    7.65 FALSE               FALSE  FALSE     
+19 ATLANTIC HERRING                30          66.1        7.65    7.65 FALSE               FALSE  FALSE     
+20 AMERICAN SHAD                   30          82.9        7.74    7.74 FALSE               FALSE  FALSE     
+21 AMERICAN PLAICE                 30          63.7        7.77    7.77 FALSE               FALSE  FALSE     
+22 BARNDOOR SKATE                  30          84.5        7.78    7.78 FALSE               FALSE  FALSE     
+23 SEA SCALLOP                     30          76.5        8.01    8.01 FALSE               FALSE  FALSE     
+24 BUTTERFISH                      30          73.4        8.07    8.07 FALSE               FALSE  FALSE     
+25 WEAKFISH                        30          76.0        8.12    8.12 FALSE               FALSE  FALSE     
+26 ALEWIFE                         30          67.9        8.39    8.39 FALSE               FALSE  FALSE     
+27 NORTHERN SHORTFIN SQUID         30          72.5        8.43    8.43 FALSE               FALSE  FALSE     
+28 RED HAKE                        30          73.5        8.64    8.64 FALSE               FALSE  FALSE     
+29 HADDOCK                         30          64.6        9.09    9.09 FALSE               FALSE  FALSE     
+30 WHITE HAKE                      30          70.2        9.20    9.20 FALSE               FALSE  FALSE     
+31 GOOSEFISH                       30          71.2        9.26    9.26 FALSE               FALSE  FALSE     
+32 SPOT                            30          62.5        9.40    9.40 FALSE               FALSE  FALSE     
+33 SCUP                            30          81.9        9.46    9.46 FALSE               FALSE  FALSE     
+34 OCEAN POUT                      30          62.3        9.50    9.50 FALSE               FALSE  FALSE     
+35 ATLANTIC CROAKER                30          72.8       10.4    10.4  FALSE               FALSE  FALSE     
+36 BLUEFISH                        30          52.1       12.5    12.5  FALSE               FALSE  FALSE     
+37 ROSETTE SKATE                   30          79.2       13.0    13.0  FALSE               FALSE  FALSE     
+38 YELLOWTAIL FLOUNDER             30          61.5       14.5    14.5  FALSE               FALSE  FALSE     
