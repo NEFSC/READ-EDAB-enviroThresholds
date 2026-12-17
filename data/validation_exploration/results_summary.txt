@@ -1,0 +1,409 @@
+
+== PART A: drivers of current y-axis (median r) ==
+# A tibble: 3 × 3
+  driver                     median_r  n_sp
+  <chr>                         <dbl> <dbl>
+1 Thermal indicator              0.04    47
+2 Tows per stratum (effort)      0.1     47
+3 log mean catch (abundance)     0.59    47
+# A tibble: 47 × 4
+   species                 `Thermal indicator` `Tows per stratum (effort)` `log mean catch (abundance)`
+   <chr>                                 <dbl>                       <dbl>                        <dbl>
+ 1 ACADIAN REDFISH                        0.04                        0.09                         0.38
+ 2 ALEWIFE                               -0.2                         0.15                         0.65
+ 3 AMERICAN PLAICE                        0.32                        0.09                         0.15
+ 4 AMERICAN SHAD                         -0.33                        0.33                         0.58
+ 5 ATLANTIC COD                           0.24                        0.28                         0.39
+ 6 ATLANTIC CROAKER                       0.42                        0.07                         0.44
+ 7 ATLANTIC HALIBUT                       0.2                         0.34                         0.59
+ 8 ATLANTIC HERRING                       0.02                       -0.17                         0.84
+ 9 ATLANTIC MACKEREL                     -0.1                         0.36                         0.63
+10 ATLANTIC SURFCLAM                      0.3                        -0.03                         0.66
+11 BARNDOOR SKATE                        -0.3                        -0.1                          0.89
+12 BLACK SEA BASS                        -0.1                         0.1                          0.34
+13 BLUEBACK HERRING                      -0.35                        0.43                         0.69
+14 BLUEFISH                               0.18                       -0.31                         0.44
+15 BUTTERFISH                             0.6                         0.3                          0.6 
+16 CLEARNOSE SKATE                       -0.36                        0.01                         0.5 
+17 CRAB,RED DEEPSEA                       0.15                        0                            0.33
+18 GOOSEFISH                             -0.35                        0.42                         0.61
+19 HADDOCK                               -0.03                        0.28                         0.74
+20 HORSESHOE CRAB                         0.14                       -0.05                         0.65
+21 LITTLE SKATE                          -0.28                       -0.07                         0.47
+22 LONGFIN SQUID                          0.51                        0                            0.85
+23 NORTHERN SHORTFIN SQUID                0.29                        0.41                         0.72
+24 OCEAN POUT                             0.25                        0.29                         0.31
+25 OCEAN QUAHOG                           0.06                        0.1                          0.78
+26 OFFSHORE HAKE                         -0.5                         0.63                         0.67
+27 POLLOCK                                0.18                        0.37                         0.43
+28 RED HAKE                              -0.17                        0.38                         0.32
+29 ROSETTE SKATE                         -0.42                        0.4                          0.87
+30 SCUP                                   0.29                        0.06                         0.17
+31 SEA SCALLOP                           -0.32                        0.33                         0.7 
+32 SILVER HAKE                            0.17                        0                           -0.15
+33 SMOOTH SKATE                          -0.37                        0.26                         0.65
+34 SPINY DOGFISH                         -0.24                        0.4                          0.11
+35 SPOT                                   0.39                        0.06                         0.46
+36 STRIPED BASS                          -0.24                       -0.01                         0.7 
+37 SUMMER FLOUNDER                       -0.32                       -0.17                         0.6 
+38 TAUTOG                                 0.17                       -0.25                         0.58
+39 THORNY SKATE                           0.29                        0.06                         0.9 
+40 TILEFISH                              -0.12                        0.27                         0.8 
+41 WEAKFISH                               0.23                       -0.13                         0.33
+42 WHITE HAKE                             0.04                        0.27                         0.63
+43 WINDOWPANE                             0.12                        0.18                         0.38
+44 WINTER FLOUNDER                        0.38                        0.33                         0.04
+45 WINTER SKATE                          -0.1                        -0.01                         0.34
+46 WITCH FLOUNDER                         0.03                        0.31                         0.62
+47 YELLOWTAIL FLOUNDER                    0.44                        0.08                         0.41
+
+== PART B: niche stability (baseline - current) ==
+# A tibble: 40 × 3
+   species                 d_tmin d_tmax
+   <chr>                    <dbl>  <dbl>
+ 1 ACADIAN REDFISH          -0.2   -0.3 
+ 2 ALEWIFE                  -0.27  -0.43
+ 3 AMERICAN PLAICE          -0.1   -0.14
+ 4 AMERICAN SHAD            -0.38  -0.29
+ 5 ATLANTIC CROAKER         -0.34  -0.22
+ 6 ATLANTIC MACKEREL        -0.18  -0.07
+ 7 ATLANTIC SURFCLAM         1.6   -0.1 
+ 8 BARNDOOR SKATE           -0.42   0.17
+ 9 BLACK SEA BASS            0.1   -0.21
+10 BLUEBACK HERRING         -0.27  -0.82
+11 BLUEFISH                  0.1    0   
+12 BUTTERFISH                0      0.32
+13 CLEARNOSE SKATE          -0.56   0.24
+14 CRAB,RED DEEPSEA         -0.11  -0.22
+15 GOOSEFISH                -0.2   -0.21
+16 HADDOCK                  -0.17  -0.22
+17 HORSESHOE CRAB           -0.09   0.15
+18 LITTLE SKATE             -0.25   0.6 
+19 LONGFIN SQUID             0.11   0.18
+20 NORTHERN SHORTFIN SQUID  -0.11   0.05
+21 OCEAN POUT               -0.02  -0.3 
+22 OCEAN QUAHOG             -0.32   0   
+23 POLLOCK                  -0.18   0.4 
+24 RED HAKE                 -0.24  -0.14
+25 ROSETTE SKATE            -0.91   0.04
+26 SCUP                      0.37   0.72
+27 SILVER HAKE              -0.3    0.3 
+28 SMOOTH SKATE             -0.09  -0.48
+29 SPINY DOGFISH            -0.3   -0.13
+30 SPOT                      0.23   0   
+31 STRIPED BASS             -0.18   0.64
+32 SUMMER FLOUNDER          -0.23   0.02
+33 TAUTOG                   -0.18  -0.25
+34 TILEFISH                  0.11  -0.31
+35 WEAKFISH                 -0.21   0.08
+36 WHITE HAKE               -0.1    0.1 
+37 WINDOWPANE               -0.14   0.43
+38 WINTER SKATE             -0.19   0.57
+39 WITCH FLOUNDER           -0.1   -0.24
+40 YELLOWTAIL FLOUNDER      -0.1   -0.1 
+
+== PART B: classification metrics ==
+# A tibble: 91 × 9
+   species                 niche                                n_tows n_present sensitivity specificity   tss p_pres_in p_pres_out
+   <chr>                   <chr>                                 <dbl>     <dbl>       <dbl>       <dbl> <dbl>     <dbl>      <dbl>
+ 1 ACADIAN REDFISH         Baseline-derived (out-of-sample)       1438       845        0.64        0.67  0.31      0.73       0.43
+ 2 ACADIAN REDFISH         Current niche, all years (in-sample)   6807      3710        0.85        0.41  0.26      0.63       0.31
+ 3 ALEWIFE                 Baseline-derived (out-of-sample)       2700       885        0.62        0.68  0.3       0.49       0.21
+ 4 ALEWIFE                 Current niche, all years (in-sample)  11468      2553        0.75        0.47  0.22      0.29       0.13
+ 5 AMERICAN PLAICE         Baseline-derived (out-of-sample)       2157       757        0.67        0.76  0.43      0.61       0.19
+ 6 AMERICAN PLAICE         Current niche, all years (in-sample)   9726      4579        0.8         0.67  0.47      0.68       0.21
+ 7 AMERICAN SHAD           Baseline-derived (out-of-sample)       1895       401        0.73        0.33  0.06      0.23       0.18
+ 8 AMERICAN SHAD           Current niche, all years (in-sample)   7842       915        0.8         0.22  0.02      0.12       0.11
+ 9 ATLANTIC COD            Baseline-derived (out-of-sample)       2428       489        0.76        0.43  0.19      0.25       0.12
+10 ATLANTIC COD            Current niche, all years (in-sample)  10825      4387        0.85        0.43  0.28      0.5        0.2 
+11 ATLANTIC CROAKER        Baseline-derived (out-of-sample)        832       452        0.89        0.4   0.29      0.64       0.24
+12 ATLANTIC CROAKER        Current niche, all years (in-sample)   3791      1694        0.87        0.36  0.23      0.52       0.22
+13 ATLANTIC HALIBUT        Baseline-derived (out-of-sample)        278        38        0.61        0.42  0.03      0.14       0.13
+14 ATLANTIC HALIBUT        Current niche, all years (in-sample)   1551       245        0.75        0.18 -0.07      0.15       0.2 
+15 ATLANTIC HERRING        Baseline-derived (out-of-sample)       2611       946        0.73        0.69  0.42      0.57       0.18
+16 ATLANTIC HERRING        Current niche, all years (in-sample)  11352      3680        0.8         0.53  0.33      0.45       0.15
+17 ATLANTIC MACKEREL       Baseline-derived (out-of-sample)       2463       642        0.75        0.33  0.08      0.28       0.21
+18 ATLANTIC MACKEREL       Current niche, all years (in-sample)  10965      1654        0.77        0.25  0.02      0.15       0.14
+19 ATLANTIC SURFCLAM       Current niche, all years (in-sample)   1146        94        0.73        0.42  0.15      0.1        0.05
+20 BARNDOOR SKATE          Baseline-derived (out-of-sample)       1344       411        0.76        0.33  0.09      0.33       0.24
+21 BARNDOOR SKATE          Current niche, all years (in-sample)   6250       912        0.78        0.26  0.04      0.15       0.13
+22 BLACK SEA BASS          Baseline-derived (out-of-sample)       2126      1144        0.78        0.19 -0.03      0.53       0.57
+23 BLACK SEA BASS          Current niche, all years (in-sample)   8350      3387        0.86        0.17  0.03      0.42       0.35
+24 BLUEBACK HERRING        Baseline-derived (out-of-sample)       1393       344        0.36        0.55 -0.09      0.21       0.28
+25 BLUEBACK HERRING        Current niche, all years (in-sample)   5555       717        0.65        0.29 -0.06      0.12       0.15
+26 BLUEFISH                Baseline-derived (out-of-sample)       2541       492        0.86        0.3   0.16      0.23       0.1 
+27 BLUEFISH                Current niche, all years (in-sample)  10927      2959        0.85        0.39  0.24      0.34       0.12
+28 BUTTERFISH              Baseline-derived (out-of-sample)       4810      3618        0.83        0.25  0.08      0.77       0.68
+29 BUTTERFISH              Current niche, all years (in-sample)  20418     12842        0.82        0.39  0.21      0.69       0.44
+30 CLEARNOSE SKATE         Baseline-derived (out-of-sample)       1296       406        0.85        0.14 -0.01      0.31       0.32
+31 CLEARNOSE SKATE         Current niche, all years (in-sample)   5301      1234        0.85        0.11 -0.05      0.22       0.3 
+32 CRAB,RED DEEPSEA        Baseline-derived (out-of-sample)        401        41        0.85        0.17  0.02      0.1        0.09
+33 CRAB,RED DEEPSEA        Current niche, all years (in-sample)   1829       146        0.93        0.19  0.12      0.09       0.03
+34 GOOSEFISH               Baseline-derived (out-of-sample)       3169      1071        0.85        0.47  0.31      0.45       0.14
+35 GOOSEFISH               Current niche, all years (in-sample)  14017      4358        0.85        0.35  0.2       0.37       0.16
+36 HADDOCK                 Baseline-derived (out-of-sample)       2991      1454        0.71        0.66  0.36      0.66       0.3 
+37 HADDOCK                 Current niche, all years (in-sample)  13255      5466        0.82        0.49  0.31      0.53       0.21
+38 HORSESHOE CRAB          Baseline-derived (out-of-sample)       1093       283        0.69        0.22 -0.09      0.24       0.33
+39 HORSESHOE CRAB          Current niche, all years (in-sample)   4460      1002        0.83        0.14 -0.03      0.22       0.26
+40 LITTLE SKATE            Baseline-derived (out-of-sample)       3490      2248        0.8         0.45  0.26      0.73       0.44
+41 LITTLE SKATE            Current niche, all years (in-sample)  14890      8853        0.78        0.3   0.09      0.62       0.51
+42 LONGFIN SQUID           Baseline-derived (out-of-sample)       4871      4146        0.82        0.28  0.1       0.87       0.79
+43 LONGFIN SQUID           Current niche, all years (in-sample)  20593     14608        0.82        0.41  0.23      0.77       0.51
+44 NORTHERN SHORTFIN SQUID Baseline-derived (out-of-sample)       3640      2031        0.81        0.33  0.14      0.6        0.42
+45 NORTHERN SHORTFIN SQUID Current niche, all years (in-sample)  15768      8119        0.8         0.34  0.14      0.56       0.39
+46 OCEAN POUT              Baseline-derived (out-of-sample)       2520       492        0.63        0.61  0.24      0.28       0.13
+47 OCEAN POUT              Current niche, all years (in-sample)  11025      2708        0.75        0.46  0.21      0.31       0.15
+48 OCEAN QUAHOG            Current niche, all years (in-sample)    518        50        0.9         0.32  0.22      0.12       0.03
+49 OFFSHORE HAKE           Baseline-derived (out-of-sample)        283       155        0.79        0.45  0.24      0.64       0.36
+50 OFFSHORE HAKE           Current niche, all years (in-sample)    947       392        0.85        0.34  0.19      0.48       0.24
+51 POLLOCK                 Baseline-derived (out-of-sample)       1487       232        0.86        0.23  0.09      0.17       0.1 
+52 POLLOCK                 Current niche, all years (in-sample)   6946      1854        0.92        0.2   0.12      0.29       0.13
+53 RED HAKE                Baseline-derived (out-of-sample)       4006      2230        0.79        0.71  0.5       0.78       0.27
+54 RED HAKE                Current niche, all years (in-sample)  17113      8800        0.82        0.52  0.35      0.65       0.26
+55 ROSETTE SKATE           Baseline-derived (out-of-sample)        693       401        0.84        0.29  0.13      0.62       0.43
+56 ROSETTE SKATE           Current niche, all years (in-sample)   2531       690        0.81        0.27  0.08      0.29       0.21
+57 SCUP                    Baseline-derived (out-of-sample)       3083      1582        0.88        0.35  0.22      0.59       0.27
+58 SCUP                    Current niche, all years (in-sample)  12902      5884        0.84        0.37  0.21      0.53       0.26
+59 SEA SCALLOP             Baseline-derived (out-of-sample)       2898      1209        0.78        0.38  0.15      0.47       0.3 
+60 SEA SCALLOP             Current niche, all years (in-sample)  12702      4595        0.83        0.29  0.12      0.4        0.25
+61 SILVER HAKE             Baseline-derived (out-of-sample)       4536      2836        0.8         0.67  0.47      0.8        0.33
+62 SILVER HAKE             Current niche, all years (in-sample)  19136     12741        0.81        0.61  0.42      0.81       0.38
+63 SMOOTH SKATE            Baseline-derived (out-of-sample)       1053       385        0.58        0.56  0.14      0.43       0.3 
+64 SMOOTH SKATE            Current niche, all years (in-sample)   4932      1377        0.83        0.27  0.1       0.3        0.2 
+65 SPINY DOGFISH           Baseline-derived (out-of-sample)       3957      1706        0.73        0.48  0.21      0.52       0.3 
+66 SPINY DOGFISH           Current niche, all years (in-sample)  17393      7725        0.79        0.42  0.21      0.52       0.29
+67 SPOT                    Baseline-derived (out-of-sample)       1168       453        0.91        0.24  0.15      0.43       0.19
+68 SPOT                    Current niche, all years (in-sample)   5018      1706        0.88        0.28  0.16      0.39       0.18
+69 STRIPED BASS            Current niche, all years (in-sample)    443        30        0.7         0.19 -0.11      0.06       0.1 
+70 SUMMER FLOUNDER         Baseline-derived (out-of-sample)       2794      1291        0.76        0.09 -0.15      0.42       0.7 
+71 SUMMER FLOUNDER         Current niche, all years (in-sample)  11752      5053        0.82        0.06 -0.11      0.4        0.67
+72 TAUTOG                  Baseline-derived (out-of-sample)        617       121        0.49        0.4  -0.12      0.16       0.24
+73 TAUTOG                  Current niche, all years (in-sample)   2076       398        0.74        0.2  -0.06      0.18       0.23
+74 THORNY SKATE            Baseline-derived (out-of-sample)       1676       209        0.74        0.51  0.25      0.18       0.07
+75 THORNY SKATE            Current niche, all years (in-sample)   7748      2846        0.84        0.42  0.26      0.46       0.18
+76 TILEFISH                Baseline-derived (out-of-sample)        135        38        0.63        0.33 -0.04      0.27       0.3 
+77 TILEFISH                Current niche, all years (in-sample)    479        60        0.82        0.13 -0.05      0.12       0.16
+78 WEAKFISH                Baseline-derived (out-of-sample)       1113       405        0.92        0.16  0.08      0.38       0.22
+79 WEAKFISH                Current niche, all years (in-sample)   5193      1851        0.89        0.21  0.1       0.38       0.22
+80 WHITE HAKE              Baseline-derived (out-of-sample)       3358       962        0.86        0.63  0.49      0.48       0.08
+81 WHITE HAKE              Current niche, all years (in-sample)  14112      5556        0.85        0.57  0.42      0.56       0.15
+82 WINDOWPANE              Baseline-derived (out-of-sample)       3145      1554        0.81        0.37  0.18      0.56       0.34
+83 WINDOWPANE              Current niche, all years (in-sample)  13131      6316        0.79        0.28  0.07      0.5        0.41
+84 WINTER FLOUNDER         Baseline-derived (out-of-sample)       3024      1312        0.8         0.55  0.35      0.58       0.22
+85 WINTER FLOUNDER         Current niche, all years (in-sample)  12536      5977        0.78        0.38  0.16      0.53       0.34
+86 WINTER SKATE            Baseline-derived (out-of-sample)       2949      1146        0.81        0.33  0.13      0.43       0.27
+87 WINTER SKATE            Current niche, all years (in-sample)  12150      5004        0.78        0.22 -0.01      0.41       0.42
+88 WITCH FLOUNDER          Baseline-derived (out-of-sample)       1733       632        0.8         0.56  0.36      0.51       0.17
+89 WITCH FLOUNDER          Current niche, all years (in-sample)   7528      3002        0.89        0.39  0.29      0.49       0.15
+90 YELLOWTAIL FLOUNDER     Baseline-derived (out-of-sample)       2273       860        0.77        0.59  0.35      0.53       0.19
+91 YELLOWTAIL FLOUNDER     Current niche, all years (in-sample)   9950      4674        0.77        0.46  0.23      0.56       0.31
+
+== PART B: GLMM odds ratios (out-of-sample) ==
+# A tibble: 44 × 6
+   species                 log_or    se    or or_lo or_hi
+   <chr>                    <dbl> <dbl> <dbl> <dbl> <dbl>
+ 1 ACADIAN REDFISH           0.51  0.18  1.66  1.16  2.37
+ 2 ALEWIFE                  -0.79  0.17  0.45  0.32  0.63
+ 3 AMERICAN PLAICE           0.77  0.17  2.16  1.55  3.02
+ 4 AMERICAN SHAD            -0.29  0.19  0.75  0.52  1.08
+ 5 ATLANTIC COD              0.29  0.16  1.33  0.98  1.82
+ 6 ATLANTIC CROAKER          1.77  0.27  5.88  3.48  9.93
+ 7 ATLANTIC HALIBUT         -0.05  0.41  0.95  0.42  2.14
+ 8 ATLANTIC HERRING         -0.37  0.16  0.69  0.5   0.94
+ 9 ATLANTIC MACKEREL        -0.08  0.17  0.92  0.66  1.29
+10 BARNDOOR SKATE            0.68  0.19  1.97  1.35  2.89
+11 BLACK SEA BASS            0.17  0.17  1.19  0.86  1.65
+12 BLUEBACK HERRING         -1.43  0.18  0.24  0.17  0.34
+13 BLUEFISH                  0.73  0.19  2.08  1.43  3.05
+14 BUTTERFISH                0.35  0.11  1.42  1.14  1.78
+15 CLEARNOSE SKATE           0.88  0.25  2.4   1.47  3.93
+16 CRAB,RED DEEPSEA         -0.03  0.49  0.97  0.37  2.54
+17 GOOSEFISH                 0.86  0.15  2.37  1.76  3.19
+18 HADDOCK                   0.7   0.14  2.02  1.54  2.64
+19 HORSESHOE CRAB            0.34  0.24  1.41  0.88  2.25
+20 LITTLE SKATE              1.71  0.2   5.5   3.71  8.16
+21 LONGFIN SQUID             0.41  0.21  1.51  1.01  2.26
+22 NORTHERN SHORTFIN SQUID   0.66  0.14  1.94  1.48  2.53
+23 OCEAN POUT                0.96  0.14  2.61  1.98  3.44
+24 OFFSHORE HAKE             0.62  0.33  1.86  0.98  3.54
+25 POLLOCK                   0.19  0.25  1.21  0.74  1.99
+26 RED HAKE                  1.04  0.13  2.83  2.19  3.67
+27 ROSETTE SKATE             0.33  0.25  1.4   0.86  2.28
+28 SCUP                      0.82  0.16  2.26  1.67  3.08
+29 SEA SCALLOP               1.41  0.14  4.09  3.12  5.36
+30 SILVER HAKE               1.54  0.15  4.64  3.48  6.19
+31 SMOOTH SKATE              0.4   0.22  1.49  0.97  2.27
+32 SPINY DOGFISH             0.45  0.14  1.56  1.2   2.05
+33 SPOT                      1.58  0.28  4.88  2.84  8.38
+34 SUMMER FLOUNDER          -0.4   0.18  0.67  0.48  0.95
+35 TAUTOG                   -0.62  0.25  0.54  0.33  0.88
+36 THORNY SKATE              0.84  0.22  2.32  1.51  3.57
+37 TILEFISH                  0.18  0.55  1.2   0.41  3.55
+38 WEAKFISH                  0.65  0.29  1.91  1.08  3.38
+39 WHITE HAKE                0.31  0.17  1.37  0.98  1.91
+40 WINDOWPANE                0.71  0.14  2.03  1.56  2.65
+41 WINTER FLOUNDER           0.85  0.19  2.33  1.6   3.4 
+42 WINTER SKATE              1.18  0.19  3.25  2.24  4.74
+43 WITCH FLOUNDER            1.06  0.22  2.89  1.89  4.42
+44 YELLOWTAIL FLOUNDER       0.62  0.16  1.86  1.37  2.52
+
+== PART B: shifted-window null ==
+# A tibble: 44 × 5
+   species                 tss_actual best_shift rank_actual n_windows
+   <chr>                        <dbl>      <dbl>       <dbl>     <dbl>
+ 1 ACADIAN REDFISH               0.31        0.5           2        25
+ 2 ALEWIFE                       0.3         2             7        25
+ 3 AMERICAN PLAICE               0.43        0.5           3        25
+ 4 AMERICAN SHAD                 0.06        5            13        25
+ 5 ATLANTIC COD                  0.19        1.5           4        25
+ 6 ATLANTIC CROAKER              0.29        5.5          13        25
+ 7 ATLANTIC HALIBUT              0.03       -0.5           6        25
+ 8 ATLANTIC HERRING              0.42        1             4        25
+ 9 ATLANTIC MACKEREL             0.08        4            10        25
+10 BARNDOOR SKATE                0.09        1.5           5        25
+11 BLACK SEA BASS               -0.03        6            13        25
+12 BLUEBACK HERRING             -0.09        4.5          25        25
+13 BLUEFISH                      0.16        4.5          13        25
+14 BUTTERFISH                    0.08        2            13        25
+15 CLEARNOSE SKATE              -0.01        6            13        25
+16 CRAB,RED DEEPSEA              0.02        2             9        25
+17 GOOSEFISH                     0.31       -1             4        25
+18 HADDOCK                       0.36        0.5           2        25
+19 HORSESHOE CRAB               -0.09        6            23        25
+20 LITTLE SKATE                  0.26        1             7        25
+21 LONGFIN SQUID                 0.1         3            13        25
+22 NORTHERN SHORTFIN SQUID       0.14        0.5           4        25
+23 OCEAN POUT                    0.24        2             5        25
+24 OFFSHORE HAKE                 0.24       -1             3        25
+25 POLLOCK                       0.09        1             2        25
+26 RED HAKE                      0.5         0             1        25
+27 ROSETTE SKATE                 0.13        1             5        25
+28 SCUP                          0.22        5            13        25
+29 SEA SCALLOP                   0.15        3.5           4        25
+30 SILVER HAKE                   0.47       -1             4        25
+31 SMOOTH SKATE                  0.14       -0.5           4        25
+32 SPINY DOGFISH                 0.21       -1             9        25
+33 SPOT                          0.15        6            13        25
+34 SUMMER FLOUNDER              -0.15        6            13        25
+35 TAUTOG                       -0.12        5            19        25
+36 THORNY SKATE                  0.25        0             1        25
+37 TILEFISH                     -0.04        0.5          22        25
+38 WEAKFISH                      0.08        6            13        25
+39 WHITE HAKE                    0.49       -0.5           2        25
+40 WINDOWPANE                    0.18        0             1        25
+41 WINTER FLOUNDER               0.35       -2             2        25
+42 WINTER SKATE                  0.13        2             8        25
+43 WITCH FLOUNDER                0.36        0.5           2        25
+44 YELLOWTAIL FLOUNDER           0.35        0.5           2        25
+
+== PART C: model comparison ==
+# A tibble: 3 × 5
+  model                AIC beta_ind se_ind p_ind
+  <chr>              <dbl>    <dbl>  <dbl> <dbl>
+1 C0_indicator_only 37417.     0.01   0.03  0.8 
+2 C1_plus_abund_era 27520.     0.03   0.02  0.05
+3 C2_plus_ar1       19482      0.03   0.01  0   
+
+== PART C: species slopes ==
+# A tibble: 47 × 2
+   species                 slope
+   <chr>                   <dbl>
+ 1 SPINY DOGFISH           -0.01
+ 2 WINDOWPANE              -0.01
+ 3 SILVER HAKE             -0.01
+ 4 LITTLE SKATE             0   
+ 5 SUMMER FLOUNDER          0   
+ 6 WINTER FLOUNDER          0   
+ 7 ACADIAN REDFISH          0   
+ 8 THORNY SKATE             0   
+ 9 GOOSEFISH                0   
+10 SMOOTH SKATE             0.01
+11 RED HAKE                 0.01
+12 YELLOWTAIL FLOUNDER      0.01
+13 WINTER SKATE             0.01
+14 WITCH FLOUNDER           0.02
+15 CLEARNOSE SKATE          0.02
+16 OFFSHORE HAKE            0.02
+17 BLACK SEA BASS           0.02
+18 AMERICAN PLAICE          0.03
+19 SEA SCALLOP              0.03
+20 BUTTERFISH               0.03
+21 WHITE HAKE               0.03
+22 SPOT                     0.03
+23 NORTHERN SHORTFIN SQUID  0.03
+24 ATLANTIC CROAKER         0.04
+25 SCUP                     0.04
+26 POLLOCK                  0.04
+27 AMERICAN SHAD            0.04
+28 BARNDOOR SKATE           0.04
+29 TILEFISH                 0.04
+30 ATLANTIC COD             0.04
+31 HORSESHOE CRAB           0.05
+32 ATLANTIC HERRING         0.05
+33 ALEWIFE                  0.05
+34 STRIPED BASS             0.05
+35 ATLANTIC HALIBUT         0.05
+36 ATLANTIC MACKEREL        0.05
+37 BLUEFISH                 0.05
+38 TAUTOG                   0.05
+39 ROSETTE SKATE            0.05
+40 BLUEBACK HERRING         0.05
+41 LONGFIN SQUID            0.05
+42 ATLANTIC SURFCLAM        0.05
+43 OCEAN POUT               0.06
+44 OCEAN QUAHOG             0.06
+45 CRAB,RED DEEPSEA         0.06
+46 HADDOCK                  0.06
+47 WEAKFISH                 0.07
+
+== PART C: raw vs first-difference r ==
+# A tibble: 47 × 3
+   species                 r_raw  r_fd
+   <fct>                   <dbl> <dbl>
+ 1 ACADIAN REDFISH         -0.08 -0.11
+ 2 ALEWIFE                 -0.08  0.22
+ 3 AMERICAN PLAICE          0.59  0.25
+ 4 AMERICAN SHAD           -0.33  0.03
+ 5 ATLANTIC COD             0.5   0.27
+ 6 ATLANTIC CROAKER         0.39  0.16
+ 7 ATLANTIC HALIBUT         0.14  0.12
+ 8 ATLANTIC HERRING         0.04  0.07
+ 9 ATLANTIC MACKEREL       -0.22  0.12
+10 ATLANTIC SURFCLAM        0.34 -0.02
+11 BARNDOOR SKATE          -0.27  0.05
+12 BLACK SEA BASS           0     0.23
+13 BLUEBACK HERRING        -0.33  0.07
+14 BLUEFISH                 0.18  0.26
+15 BUTTERFISH               0.62  0.2 
+16 CLEARNOSE SKATE         -0.36 -0.02
+17 CRAB,RED DEEPSEA         0.35  0.13
+18 GOOSEFISH               -0.32 -0.26
+19 HADDOCK                  0.09  0.3 
+20 HORSESHOE CRAB           0     0.16
+21 LITTLE SKATE            -0.43 -0.07
+22 LONGFIN SQUID            0.6   0.22
+23 NORTHERN SHORTFIN SQUID  0.36  0.29
+24 OCEAN POUT               0.26  0.3 
+25 OCEAN QUAHOG             0.26  0.03
+26 OFFSHORE HAKE           -0.4  -0.02
+27 POLLOCK                  0.42  0.28
+28 RED HAKE                -0.36 -0.22
+29 ROSETTE SKATE           -0.47  0.15
+30 SCUP                     0.46  0.35
+31 SEA SCALLOP             -0.37 -0.06
+32 SILVER HAKE              0.13 -0.28
+33 SMOOTH SKATE            -0.33 -0.01
+34 SPINY DOGFISH           -0.09 -0.26
+35 SPOT                     0.2  -0.05
+36 STRIPED BASS            -0.2  -0.07
+37 SUMMER FLOUNDER         -0.4  -0.02
+38 TAUTOG                   0.13  0.1 
+39 THORNY SKATE             0.37 -0.06
+40 TILEFISH                -0.25 -0.03
+41 WEAKFISH                 0.29  0.23
+42 WHITE HAKE               0.14 -0.09
+43 WINDOWPANE              -0.07 -0.13
+44 WINTER FLOUNDER          0.09 -0.2 
+45 WINTER SKATE            -0.02 -0.09
+46 WITCH FLOUNDER           0.17  0.03
+47 YELLOWTAIL FLOUNDER      0.4  -0.07
