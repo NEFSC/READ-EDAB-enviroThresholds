@@ -62,9 +62,8 @@ params <- list(
   # --- SOE export (issue #25) -----------------------------------------
   # Report assignment by manager (whole-footprint S). JOINT and ASMFC species
   # appear in both reports; ASMFC species can be included or excluded in plots.
-  soe_reports    = list(NE = c("NEFMC", "JOINT", "ASMFC"),
-                        MA = c("MAFMC", "JOINT", "ASMFC")),
-  soe_optional_managers = "ASMFC",   # exported, but plots can include or exclude
+  soe_reports    = list(NE = c("NEFMC", "JOINT"),
+                        MA = c("MAFMC", "JOINT")),
   soe_mean_label = "Managed species mean",
   soe_var_sep    = " - ",
   
@@ -100,3 +99,29 @@ paths <- list(
   scoring_dir  = here::here("data/scoring"),
   images_dir   = here::here("images")
 )
+
+if (on_windows) {
+  paths$survdat <- "//nefscdata/EDAB_Datasets/Workflows/Survey_Data/survey_no_lengths_data.rds"
+  paths$inshore <- "//nefscdata/EDAB_Datasets/Workflows/Survey_Data/mass_inshore_data.rds"
+  paths$species <- "//nefscdata/EDAB_Resources/static_workflow_inputs/SOE_species_list_24.rds"
+  paths$strata  <- "C:/Users/maxwell.grezlik/Documents/gis/rstudio-export/survey_strata.shp"
+}
+
+# -------------------------------------------------------------------
+# Sensitivity run: niches from fall tows only (Section 2.1.2 / Figure 6)
+# Sys.setenv(THERMAL_VARIANT = "fall_niche") before sourcing 00, 02, 03.
+# -------------------------------------------------------------------
+
+paths_fall_niche <- list(
+  niche       = here::here("data-raw/thermal_niche_fall_only.rds"),
+  niche_dir   = here::here("data/sensitivity/fall_niche/thermal_niche"),
+  indicator   = here::here("data/sensitivity/fall_niche/perc_suitable_thermal_habitat_fall.rds"),
+  scoring_dir = here::here("data/sensitivity/fall_niche/scoring"),
+  images_dir  = here::here("images/sensitivity/fall_niche")
+)
+
+if (Sys.getenv("THERMAL_VARIANT") == "fall_niche") {
+  params$niche_seasons <- "FALL"
+  paths[names(paths_fall_niche)] <- paths_fall_niche
+  message("*** Fall-only niche sensitivity run: outputs go to data/sensitivity/fall_niche ***")
+}
